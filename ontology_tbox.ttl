@@ -1,0 +1,991 @@
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ex: <http://example.org/konservasi#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://example.org/konservasi> a owl:Ontology ;
+    rdfs:label "Indonesian Endangered Wildlife Conservation and Taxonomy Ontology"@en,
+        "Ontologi Konservasi dan Taksonomi Satwa Terancam Punah Indonesia"@id ;
+    dcterms:description "Single-root T-Box ontology covering biological taxonomy, IUCN conservation assessments, population estimates, threats, protected areas, legal instruments, evidence provenance, and SDG 14/15 alignment." ;
+    dcterms:title "Ontology T-Box: Konservasi & Taksonomi Satwa Terancam Punah (Topik 16)" ;
+    rdfs:comment "Skema ontologi T-Box terpusat untuk mendukung GraphRAG pengetahuan konservasi, taksonomi satwa terancam punah, kawasan lindung, ancaman, regulasi, provenans sumber, serta pemetaan target SDG 14 (Ekosistem Laut) dan SDG 15 (Ekosistem Darat)."@id ;
+    owl:versionInfo "1.0.0" .
+
+ex:ConservationOrganization a owl:Class ;
+    rdfs:label "Conservation Organization"@en,
+        "Organisasi Konservasi"@id ;
+    rdfs:comment "Organisasi yang melakukan penilaian status konservasi atau pengelolaan satwa (mis. IUCN)."@id ;
+    rdfs:subClassOf ex:Organization .
+
+ex:IUCNAssessment a owl:Class ;
+    rdfs:label "IUCN Red List Assessment"@en,
+        "Penilaian Daftar Merah IUCN"@id ;
+    rdfs:comment "Rekaman penilaian status risiko kepunahan takson oleh IUCN pada tahun tertentu."@id ;
+    rdfs:subClassOf ex:ConservationAssessment .
+
+ex:NationalPark a owl:Class ;
+    rdfs:label "National Park"@en,
+        "Taman Nasional"@id ;
+    rdfs:comment "Kawasan pelestarian alam dengan ekosistem asli yang dikelola dengan sistem zonasi."@id ;
+    rdfs:subClassOf ex:TerrestrialProtectedArea .
+
+ex:amends a owl:ObjectProperty ;
+    rdfs:label "amends legal instrument"@en,
+        "mengubah regulasi"@id ;
+    rdfs:comment "Relasi kebalikan dari ex:amendedBy yang menunjuk regulasi terdahulu yang diubah."@id ;
+    rdfs:domain ex:LegalInstrument ;
+    rdfs:range ex:LegalInstrument ;
+    owl:inverseOf ex:amendedBy .
+
+ex:areaNameId a owl:DatatypeProperty ;
+    rdfs:label "Indonesian protected area name"@en,
+        "nama kawasan (Bahasa Indonesia)"@id ;
+    rdfs:comment "Nama resmi kawasan konservasi dalam Bahasa Indonesia."@id ;
+    rdfs:domain ex:ProtectedArea ;
+    rdfs:range xsd:string ;
+    rdfs:subPropertyOf ex:hasName .
+
+ex:assessedBy a owl:ObjectProperty ;
+    rdfs:label "assessed by organization"@en,
+        "dinilai oleh organisasi"@id ;
+    rdfs:comment "Menunjukkan lembaga penilai (mis. IUCN) yang menerbitkan penilaian status."@id ;
+    rdfs:domain ex:ConservationAssessment ;
+    rdfs:range ex:Organization .
+
+ex:assessesTaxon a owl:ObjectProperty ;
+    rdfs:label "assesses taxon"@en,
+        "menilai takson"@id ;
+    rdfs:comment "Relasi dari rekaman penilaian status konservasi menuju takson yang dinilai."@id ;
+    rdfs:domain ex:ConservationAssessment ;
+    rdfs:range ex:Taxon ;
+    rdfs:subPropertyOf ex:aboutTaxon ;
+    owl:inverseOf ex:hasAssessment .
+
+ex:assessmentYear a owl:DatatypeProperty ;
+    rdfs:label "assessment year"@en,
+        "tahun penilaian"@id ;
+    rdfs:comment "Tahun pelaksanaan atau publikasi penilaian status IUCN."@id ;
+    rdfs:domain ex:ConservationAssessment ;
+    rdfs:range xsd:integer ;
+    rdfs:subPropertyOf ex:hasYear .
+
+ex:assignsStatus a owl:ObjectProperty ;
+    rdfs:label "assigns IUCN status"@en,
+        "menetapkan status IUCN"@id ;
+    rdfs:comment "Menghubungkan rekaman penilaian konservasi ke kategori Daftar Merah IUCN yang ditetapkan."@id ;
+    rdfs:domain ex:ConservationAssessment ;
+    rdfs:range ex:IUCNRedListCategory .
+
+ex:citesAppendixCode a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "CITES appendix code"@en,
+        "kode Apendiks CITES"@id ;
+    rdfs:comment "Kode Apendiks CITES (Appendix I, Appendix II, Appendix III)."@id ;
+    rdfs:domain ex:CITESAppendix ;
+    rdfs:range xsd:string .
+
+ex:commonNameId a owl:DatatypeProperty ;
+    rdfs:label "Indonesian common name"@en,
+        "nama umum (Bahasa Indonesia)"@id ;
+    rdfs:comment "Nama lokal atau nama umum satwa dalam Bahasa Indonesia."@id ;
+    rdfs:domain ex:Taxon ;
+    rdfs:range xsd:string ;
+    rdfs:subPropertyOf ex:hasName .
+
+ex:criticallyThreatenedBy a owl:ObjectProperty ;
+    rdfs:label "critically threatened by"@en,
+        "terancam kritis oleh"@id ;
+    rdfs:comment "Sub-properti khusus dari ex:threatenedBy untuk inferensi ancaman pada takson berstatus Kritis (CR)."@id ;
+    rdfs:domain ex:Taxon ;
+    rdfs:range ex:Threat ;
+    rdfs:subPropertyOf ex:threatenedBy .
+
+ex:directlyAmendedBy a owl:ObjectProperty ;
+    rdfs:label "directly amended by"@en,
+        "diubah langsung oleh"@id ;
+    rdfs:comment "Sub-properti langsung dari ex:amendedBy sesuai riwayat perubahan regulasi eksplisit."@id ;
+    rdfs:domain ex:LegalInstrument ;
+    rdfs:range ex:LegalInstrument ;
+    rdfs:subPropertyOf ex:amendedBy .
+
+ex:enactmentYear a owl:DatatypeProperty ;
+    rdfs:label "enactment year"@en,
+        "tahun penetapan regulasi"@id ;
+    rdfs:comment "Tahun penetapan atau pengesahan instrumen hukum konservasi."@id ;
+    rdfs:domain ex:LegalInstrument ;
+    rdfs:range xsd:integer ;
+    rdfs:subPropertyOf ex:hasYear .
+
+ex:estimateYear a owl:DatatypeProperty ;
+    rdfs:label "population estimate year"@en,
+        "tahun estimasi populasi"@id ;
+    rdfs:comment "Tahun pencatatan atau publikasi estimasi populasi satwa."@id ;
+    rdfs:domain ex:PopulationEstimate ;
+    rdfs:range xsd:integer ;
+    rdfs:subPropertyOf ex:hasYear .
+
+ex:estimatesTaxon a owl:ObjectProperty ;
+    rdfs:label "estimates taxon"@en,
+        "mengestimasi populasi takson"@id ;
+    rdfs:comment "Relasi dari rekaman estimasi populasi menuju takson yang diestimasi."@id ;
+    rdfs:domain ex:PopulationEstimate ;
+    rdfs:range ex:Taxon ;
+    rdfs:subPropertyOf ex:aboutTaxon ;
+    owl:inverseOf ex:hasPopulationEstimate .
+
+ex:hasChildTaxon a owl:ObjectProperty ;
+    rdfs:label "has child taxon"@en,
+        "memiliki takson anak"@id ;
+    rdfs:comment "Relasi kebalikan dari ex:hasParentTaxon yang menunjuk ke takson di bawahnya."@id ;
+    rdfs:domain ex:Taxon ;
+    rdfs:range ex:Taxon ;
+    rdfs:subPropertyOf ex:hasTaxonomicRelation ;
+    owl:inverseOf ex:hasParentTaxon .
+
+ex:hasCurrentIUCNStatus a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:label "has current IUCN status"@en,
+        "memiliki status IUCN terkini"@id ;
+    rdfs:comment "Menyatakan kategori Daftar Merah IUCN terbaru untuk suatu takson (fungsional)."@id ;
+    rdfs:domain ex:Taxon ;
+    rdfs:range ex:IUCNRedListCategory ;
+    rdfs:subPropertyOf ex:hasConservationStatus .
+
+ex:hasDirectParentTaxon a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:label "has direct parent taxon"@en,
+        "memiliki takson induk langsung"@id ;
+    rdfs:comment "Menghubungkan suatu takson tepat satu tingkat di atasnya dalam klasifikasi biologi. Bersifat fungsional dan menjadi sub-properti dari ex:hasParentTaxon."@id ;
+    rdfs:domain ex:Taxon ;
+    rdfs:range ex:Taxon ;
+    rdfs:subPropertyOf ex:hasParentTaxon .
+
+ex:hasLegalProtectionRecord a owl:ObjectProperty ;
+    rdfs:label "has legal protection record"@en,
+        "memiliki rekaman perlindungan hukum"@id ;
+    rdfs:comment "Menghubungkan takson ke rekaman bukti status hukum atau CITES berprovenans."@id ;
+    rdfs:domain ex:Taxon ;
+    rdfs:range ex:LegalProtectionRecord ;
+    rdfs:subPropertyOf ex:hasEvidenceRecord .
+
+ex:hasOccurrenceRecord a owl:ObjectProperty ;
+    rdfs:label "has occurrence record"@en,
+        "memiliki rekaman keberadaan"@id ;
+    rdfs:comment "Menghubungkan takson ke rekaman bukti keberadaan di kawasan konservasi."@id ;
+    rdfs:domain ex:Taxon ;
+    rdfs:range ex:OccurrenceRecord ;
+    rdfs:subPropertyOf ex:hasEvidenceRecord .
+
+ex:hasThreatRecord a owl:ObjectProperty ;
+    rdfs:label "has threat record"@en,
+        "memiliki rekaman ancaman"@id ;
+    rdfs:comment "Menghubungkan takson ke rekaman bukti ancaman konservasi berprovenans."@id ;
+    rdfs:domain ex:Taxon ;
+    rdfs:range ex:ThreatRecord ;
+    rdfs:subPropertyOf ex:hasEvidenceRecord .
+
+ex:hostsTaxon a owl:ObjectProperty ;
+    rdfs:label "hosts taxon"@en,
+        "menjadi habitat bagi takson"@id ;
+    rdfs:comment "Relasi kebalikan dari ex:occursIn dari kawasan konservasi menuju takson satwa."@id ;
+    rdfs:domain ex:ProtectedArea ;
+    rdfs:range ex:Taxon ;
+    owl:inverseOf ex:occursIn .
+
+ex:inhabitsRealm a owl:ObjectProperty ;
+    rdfs:label "inhabits ecosystem realm"@en,
+        "mendiami ranah ekosistem"@id ;
+    rdfs:comment "Menghubungkan takson satwa ke ranah ekosistem utamanya (darat atau laut)."@id ;
+    rdfs:domain ex:Taxon ;
+    rdfs:range ex:EcosystemRealm ;
+    rdfs:subPropertyOf ex:associatedWithLocation .
+
+ex:instrumentTitle a owl:DatatypeProperty ;
+    rdfs:label "legal instrument title"@en,
+        "judul instrumen hukum"@id ;
+    rdfs:comment "Judul resmi peraturan perundang-undangan atau konvensi internasional."@id ;
+    rdfs:domain ex:LegalInstrument ;
+    rdfs:range xsd:string ;
+    rdfs:subPropertyOf ex:hasName .
+
+ex:iucnCode a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "IUCN category code"@en,
+        "kode IUCN"@id ;
+    rdfs:comment "Kode standar kategori Daftar Merah IUCN (CR, EN, VU, NT, LC)."@id ;
+    rdfs:domain ex:IUCNRedListCategory ;
+    rdfs:range xsd:string .
+
+ex:listedInCITES a owl:ObjectProperty ;
+    rdfs:label "listed in CITES appendix"@en,
+        "terdaftar dalam Apendiks CITES"@id ;
+    rdfs:comment "Menyatakan pencantuman suatu takson pada Apendiks CITES tertentu."@id ;
+    rdfs:domain ex:Taxon ;
+    rdfs:range ex:CITESAppendix ;
+    rdfs:subPropertyOf ex:hasConservationStatus .
+
+ex:locatedInProvince a owl:ObjectProperty ;
+    rdfs:label "located in province"@en,
+        "berlokasi di provinsi"@id ;
+    rdfs:comment "Menunjukkan provinsi tempat suatu kawasan konservasi berada."@id ;
+    rdfs:domain ex:ProtectedArea ;
+    rdfs:range ex:Province ;
+    rdfs:subPropertyOf ex:locatedIn .
+
+ex:notes a owl:DatatypeProperty ;
+    rdfs:label "analytical notes"@en,
+        "catatan analisis"@id ;
+    rdfs:comment "Catatan kontekstual, penanda konflik antar sumber, atau keterangan tambahan fakta."@id ;
+    rdfs:domain ex:ConservationDomainEntity ;
+    rdfs:range xsd:string .
+
+ex:partOfConvention a owl:ObjectProperty ;
+    rdfs:label "part of convention"@en,
+        "bagian dari konvensi"@id ;
+    rdfs:comment "Menghubungkan Apendiks CITES (Appendix I/II/III) ke instrumen induk konvensi CITES."@id ;
+    rdfs:domain ex:CITESAppendix ;
+    rdfs:range ex:InternationalConvention .
+
+ex:populationMax a owl:DatatypeProperty ;
+    rdfs:label "maximum population estimate"@en,
+        "estimasi populasi maksimum"@id ;
+    rdfs:comment "Batas atas jumlah individu satwa pada rekaman estimasi populasi."@id ;
+    rdfs:domain ex:PopulationEstimate ;
+    rdfs:range xsd:integer .
+
+ex:populationMin a owl:DatatypeProperty ;
+    rdfs:label "minimum population estimate"@en,
+        "estimasi populasi minimum"@id ;
+    rdfs:comment "Batas bawah jumlah individu satwa pada rekaman estimasi populasi."@id ;
+    rdfs:domain ex:PopulationEstimate ;
+    rdfs:range xsd:integer .
+
+ex:populationScope a owl:DatatypeProperty ;
+    rdfs:label "population estimate scope"@en,
+        "cakupan estimasi populasi"@id ;
+    rdfs:comment "Ruang lingkup spasial atau demografis estimasi (mis. seluruh populasi liar, individu dewasa, atau kawasan tertentu)."@id ;
+    rdfs:domain ex:PopulationEstimate ;
+    rdfs:range xsd:string .
+
+ex:protectedByNationalRegulation a owl:ObjectProperty ;
+    rdfs:label "protected by national regulation"@en,
+        "dilindungi oleh regulasi nasional"@id ;
+    rdfs:comment "Sub-properti khusus dari ex:protectedBy untuk perlindungan di bawah hukum nasional Indonesia."@id ;
+    rdfs:domain ex:Taxon ;
+    rdfs:range ex:NationalLegalInstrument ;
+    rdfs:subPropertyOf ex:protectedBy .
+
+ex:protectsTaxon a owl:ObjectProperty ;
+    rdfs:label "protects taxon"@en,
+        "melindungi takson"@id ;
+    rdfs:comment "Relasi kebalikan dari ex:protectedBy dari instrumen hukum menuju takson yang dilindungi."@id ;
+    rdfs:domain ex:LegalInstrument ;
+    rdfs:range ex:Taxon ;
+    owl:inverseOf ex:protectedBy .
+
+ex:publicationYear a owl:DatatypeProperty ;
+    rdfs:label "publication year"@en,
+        "tahun terbit sumber"@id ;
+    rdfs:comment "Tahun terbit dokumen sumber informasi."@id ;
+    rdfs:domain ex:InformationSource ;
+    rdfs:range xsd:integer ;
+    rdfs:subPropertyOf ex:hasYear .
+
+ex:publisherName a owl:DatatypeProperty ;
+    rdfs:label "publisher name"@en,
+        "nama penerbit"@id ;
+    rdfs:comment "Nama lembaga, media, atau jurnal yang menerbitkan sumber informasi."@id ;
+    rdfs:domain ex:InformationSource ;
+    rdfs:range xsd:string .
+
+ex:realmAlignedWithSDG a owl:ObjectProperty ;
+    rdfs:label "ecosystem realm aligned with SDG"@en,
+        "ranah ekosistem selaras dengan SDG"@id ;
+    rdfs:comment "Menghubungkan ranah ekosistem darat ke SDG 15 dan ranah laut ke SDG 14."@id ;
+    rdfs:domain ex:EcosystemRealm ;
+    rdfs:range ex:SDGGoal ;
+    rdfs:subPropertyOf ex:alignedWithSDG .
+
+ex:recordedRelationType a owl:DatatypeProperty ;
+    rdfs:label "recorded relation type"@en,
+        "jenis relasi tercatat"@id ;
+    rdfs:comment "Nama relasi spesifik yang direkam oleh bukti (mis. occursIn, soleWildPopulationIn, protectedBy, listedInCITES)."@id ;
+    rdfs:domain ex:EvidenceRecord ;
+    rdfs:range xsd:string .
+
+ex:recordsCITESAppendix a owl:ObjectProperty ;
+    rdfs:label "records CITES appendix"@en,
+        "mencatat Apendiks CITES"@id ;
+    rdfs:comment "Menghubungkan rekaman perlindungan hukum ke Apendiks CITES terkait."@id ;
+    rdfs:domain ex:LegalProtectionRecord ;
+    rdfs:range ex:CITESAppendix .
+
+ex:recordsLegalInstrument a owl:ObjectProperty ;
+    rdfs:label "records legal instrument"@en,
+        "mencatat instrumen hukum"@id ;
+    rdfs:comment "Menghubungkan rekaman perlindungan hukum ke regulasi nasional terkait."@id ;
+    rdfs:domain ex:LegalProtectionRecord ;
+    rdfs:range ex:LegalInstrument .
+
+ex:recordsProtectedArea a owl:ObjectProperty ;
+    rdfs:label "records protected area"@en,
+        "mencatat kawasan lindung"@id ;
+    rdfs:comment "Menghubungkan rekaman keberadaan satwa ke kawasan konservasi terkait."@id ;
+    rdfs:domain ex:OccurrenceRecord ;
+    rdfs:range ex:ProtectedArea .
+
+ex:recordsThreat a owl:ObjectProperty ;
+    rdfs:label "records threat"@en,
+        "mencatat ancaman"@id ;
+    rdfs:comment "Menghubungkan rekaman ancaman berprovenans ke entitas ancaman terkait."@id ;
+    rdfs:domain ex:ThreatRecord ;
+    rdfs:range ex:Threat .
+
+ex:scientificName a owl:DatatypeProperty ;
+    rdfs:label "scientific name"@en,
+        "nama ilmiah"@id ;
+    rdfs:comment "Nama ilmiah binomial/trinomial atau nama takson resmi sesuai tata nama biologi."@id ;
+    rdfs:domain ex:Taxon ;
+    rdfs:range xsd:string ;
+    rdfs:subPropertyOf ex:hasName .
+
+ex:sdgNumber a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "SDG goal number"@en,
+        "nomor tujuan SDG"@id ;
+    rdfs:comment "Nomor tujuan Sustainable Development Goals (mis. 14 atau 15)."@id ;
+    rdfs:domain ex:SDGGoal ;
+    rdfs:range xsd:integer .
+
+ex:search_terms a owl:DatatypeProperty ;
+    rdfs:label "search terms / synonyms"@en,
+        "istilah pencarian / sinonim"@id ;
+    rdfs:comment "Daftar sinonim, variasi ejaan, nama daerah, maupun istilah bahasa Inggris untuk pencocokan semantik dan Entity Resolution berbasis Sentence-BERT (SBERT)."@id ;
+    rdfs:domain ex:ConservationDomainEntity ;
+    rdfs:range xsd:string .
+
+ex:soleWildPopulationIn a owl:ObjectProperty ;
+    rdfs:label "sole wild population in"@en,
+        "satu-satunya populasi liar berada di"@id ;
+    rdfs:comment "Sub-properti khusus dari ex:occursIn bagi takson yang seluruh populasi liarnya hanya tersisa di satu kawasan konservasi (mis. Badak Jawa di TN Ujung Kulon)."@id ;
+    rdfs:domain ex:Taxon ;
+    rdfs:range ex:ProtectedArea ;
+    rdfs:subPropertyOf ex:occursIn .
+
+ex:sourceOriginalTitle a owl:DatatypeProperty ;
+    rdfs:label "original source title"@en,
+        "judul asli sumber referensi"@id ;
+    rdfs:comment "Judul asli dokumen sumber sesuai bahasa publikasi aslinya untuk keperluan verifikasi sitasi."@id ;
+    rdfs:domain ex:InformationSource ;
+    rdfs:range xsd:string ;
+    rdfs:subPropertyOf ex:hasName .
+
+ex:sourceTitle a owl:DatatypeProperty ;
+    rdfs:label "information source title"@en,
+        "judul sumber referensi (Bahasa Indonesia)"@id ;
+    rdfs:comment "Judul dokumen, artikel, laporan, atau peraturan dalam Bahasa Indonesia."@id ;
+    rdfs:domain ex:InformationSource ;
+    rdfs:range xsd:string ;
+    rdfs:subPropertyOf ex:hasName .
+
+ex:sourceType a owl:DatatypeProperty ;
+    rdfs:label "source type"@en,
+        "jenis sumber"@id ;
+    rdfs:comment "Kategori dokumen sumber (mis. Jurnal, Regulasi, Laporan IUCN, Berita, Lembar fakta)."@id ;
+    rdfs:domain ex:InformationSource ;
+    rdfs:range xsd:string .
+
+ex:sourceUrl a owl:DatatypeProperty ;
+    rdfs:label "source URL"@en,
+        "tautan URL sumber"@id ;
+    rdfs:comment "Alamat URL resmi menuju dokumen atau halaman sumber referensi."@id ;
+    rdfs:domain ex:InformationSource ;
+    rdfs:range xsd:anyURI .
+
+ex:supportedBySource a owl:ObjectProperty ;
+    rdfs:label "supported by information source"@en,
+        "didukung oleh sumber referensi"@id ;
+    rdfs:comment "Menyediakan tautan provenans dari entitas atau rekaman bukti menuju dokumen sumber rujukan."@id ;
+    rdfs:domain ex:ConservationDomainEntity ;
+    rdfs:range ex:InformationSource .
+
+ex:taxonAlignedWithSDG a owl:ObjectProperty ;
+    rdfs:label "taxon aligned with SDG"@en,
+        "takson selaras dengan target SDG"@id ;
+    rdfs:comment "Menghubungkan takson satwa dengan target utama SDG yang dilayani konservasinya."@id ;
+    rdfs:domain ex:Taxon ;
+    rdfs:range ex:SDGGoal ;
+    rdfs:subPropertyOf ex:alignedWithSDG .
+
+ex:taxonomicRank a owl:DatatypeProperty ;
+    rdfs:label "taxonomic rank"@en,
+        "peringkat taksonomi"@id ;
+    rdfs:comment "Tingkatan takson biologi (Class, Order, Family, Genus, Species, atau Subspecies)."@id ;
+    rdfs:domain ex:Taxon ;
+    rdfs:range xsd:string .
+
+ex:threatens a owl:ObjectProperty ;
+    rdfs:label "threatens taxon"@en,
+        "mengancam takson"@id ;
+    rdfs:comment "Relasi kebalikan dari ex:threatenedBy dari ancaman menuju takson yang terdampak."@id ;
+    rdfs:domain ex:Threat ;
+    rdfs:range ex:Taxon ;
+    owl:inverseOf ex:threatenedBy .
+
+ex:verificationStatus a owl:DatatypeProperty ;
+    rdfs:label "verification status"@en,
+        "status verifikasi"@id ;
+    rdfs:comment "Kode status verifikasi data: 'V' (terverifikasi langsung dari sumber terkumpul) atau 'K' (berasal dari pengetahuan domain/perlu verifikasi sumber primer tambahan)."@id ;
+    rdfs:domain ex:ConservationDomainEntity ;
+    rdfs:range xsd:string .
+
+ex:BirdSpecies a owl:Class ;
+    rdfs:label "Bird Species"@en,
+        "Spesies Burung"@id ;
+    rdfs:comment "Spesies satwa yang termasuk dalam kelas Aves."@id ;
+    rdfs:subClassOf ex:Species .
+
+ex:ClimateChangeImpact a owl:Class ;
+    rdfs:label "Climate Change Impact"@en,
+        "Dampak Perubahan Iklim"@id ;
+    rdfs:comment "Pemanasan global, perubahan cuaca ekstrem, dan kenaikan permukaan air laut."@id ;
+    rdfs:subClassOf ex:HabitatAndEnvironmentalThreat .
+
+ex:Disease a owl:Class ;
+    rdfs:label "Wildlife Disease"@en,
+        "Penyakit Satwa"@id ;
+    rdfs:comment "Wabah atau patogen infeksius yang mengancam kesehatan dan kelangsungan populasi satwa."@id ;
+    rdfs:subClassOf ex:BiologicalThreat .
+
+ex:FishSpecies a owl:Class ;
+    rdfs:label "Fish Species"@en,
+        "Spesies Ikan"@id ;
+    rdfs:comment "Spesies satwa perairan dari kelas Chondrichthyes atau kelompok ikan lainnya."@id ;
+    rdfs:subClassOf ex:Species .
+
+ex:GovernmentRegulation a owl:Class ;
+    rdfs:label "Government Regulation"@en,
+        "Peraturan Pemerintah"@id ;
+    rdfs:comment "Peraturan Pemerintah sebagai aturan pelaksana Undang-Undang di bidang pengawetan jenis."@id ;
+    rdfs:subClassOf ex:NationalLegalInstrument .
+
+ex:HabitatLoss a owl:Class ;
+    rdfs:label "Habitat Loss and Fragmentation"@en,
+        "Kehilangan dan Fragmentasi Habitat"@id ;
+    rdfs:comment "Deforestasi, alih fungsi lahan, dan pemecahan habitat alami menjadi petak-petak kecil."@id ;
+    rdfs:subClassOf ex:HabitatAndEnvironmentalThreat .
+
+ex:IllegalWildlifeTrade a owl:Class ;
+    rdfs:label "Illegal Wildlife Trade"@en,
+        "Perdagangan Satwa Liar Ilegal"@id ;
+    rdfs:comment "Perdagangan satwa hidup atau bagian tubuh satwa yang melanggar ketentuan hukum."@id ;
+    rdfs:subClassOf ex:DirectExploitationThreat .
+
+ex:InfrastructureDevelopment a owl:Class ;
+    rdfs:label "Infrastructure Development"@en,
+        "Pembangunan Infrastruktur"@id ;
+    rdfs:comment "Pembangunan jalan, bandara, permukiman, atau fasilitas pesisir yang mengganggu habitat."@id ;
+    rdfs:subClassOf ex:HabitatAndEnvironmentalThreat .
+
+ex:MammalSpecies a owl:Class ;
+    rdfs:label "Mammal Species"@en,
+        "Spesies Mamalia"@id ;
+    rdfs:comment "Spesies satwa yang termasuk dalam kelas Mammalia."@id ;
+    rdfs:subClassOf ex:Species .
+
+ex:MarinePollution a owl:Class ;
+    rdfs:label "Marine Pollution and Plastics"@en,
+        "Pencemaran Laut dan Sampah Plastik"@id ;
+    rdfs:comment "Kontaminasi perairan laut oleh sampah plastik, limbah kimia, dan polutan laut lainnya."@id ;
+    rdfs:subClassOf ex:HabitatAndEnvironmentalThreat .
+
+ex:MarineProtectedArea a owl:Class ;
+    rdfs:label "Marine Protected Area"@en,
+        "Kawasan Konservasi Perairan"@id ;
+    rdfs:comment "Kawasan perairan laut yang dilindungi untuk pelestarian sumber daya ikan dan biota laut."@id ;
+    rdfs:subClassOf ex:ProtectedArea .
+
+ex:MinisterialRegulation a owl:Class ;
+    rdfs:label "Ministerial Regulation"@en,
+        "Peraturan / Keputusan Menteri"@id ;
+    rdfs:comment "Peraturan Menteri atau Keputusan Menteri (mis. Permen LHK, Kepmen KP) penetapan jenis dilindungi."@id ;
+    rdfs:subClassOf ex:NationalLegalInstrument .
+
+ex:NationalLaw a owl:Class ;
+    rdfs:label "National Law"@en,
+        "Undang-Undang"@id ;
+    rdfs:comment "Undang-Undang tingkat nasional terkait konservasi sumber daya alam hayati dan ekosistemnya."@id ;
+    rdfs:subClassOf ex:NationalLegalInstrument .
+
+ex:NewsArticle a owl:Class ;
+    rdfs:label "News Article and Media"@en,
+        "Artikel Berita & Media"@id ;
+    rdfs:comment "Berita media massa, rilis pers, artikel populer, maupun infografis konservasi."@id ;
+    rdfs:subClassOf ex:InformationSource .
+
+ex:NonThreatenedCategory a owl:Class ;
+    rdfs:label "IUCN Non-Threatened Category"@en,
+        "Kategori Tidak Terancam IUCN"@id ;
+    rdfs:comment "Kategori IUCN berisiko lebih rendah: Near Threatened (NT) dan Least Concern (LC)."@id ;
+    rdfs:subClassOf ex:IUCNRedListCategory .
+
+ex:OfficialReport a owl:Class ;
+    rdfs:label "Official Report and Factsheet"@en,
+        "Laporan Resmi & Fact Sheet"@id ;
+    rdfs:comment "Laporan resmi lembaga konservasi (mis. IUCN World Heritage Outlook, BirdLife, ISRA factsheet)."@id ;
+    rdfs:subClassOf ex:InformationSource .
+
+ex:OrganizationWebpage a owl:Class ;
+    rdfs:label "Organization Webpage and Secondary Reference"@en,
+        "Halaman Organisasi & Referensi Sekunder"@id ;
+    rdfs:comment "Laman resmi organisasi konservasi atau ensiklopedia rujukan sekunder."@id ;
+    rdfs:subClassOf ex:InformationSource .
+
+ex:Overfishing a owl:Class ;
+    rdfs:label "Overfishing and Fisheries Interaction"@en,
+        "Penangkapan Berlebih & Interaksi Perikanan"@id ;
+    rdfs:comment "Eksploitasi perikanan berlebih, tangkapan sampingan (bycatch), dan interaksi perikanan bagan."@id ;
+    rdfs:subClassOf ex:DirectExploitationThreat .
+
+ex:Poaching a owl:Class ;
+    rdfs:label "Poaching"@en,
+        "Perburuan Liar"@id ;
+    rdfs:comment "Penangkapan atau pembunuhan satwa liar secara ilegal."@id ;
+    rdfs:subClassOf ex:DirectExploitationThreat .
+
+ex:Province a owl:Class ;
+    rdfs:label "Province"@en,
+        "Provinsi"@id ;
+    rdfs:comment "Wilayah administratif tingkat provinsi di Indonesia."@id ;
+    rdfs:subClassOf ex:AdministrativeRegion .
+
+ex:RegulatoryDocument a owl:Class ;
+    rdfs:label "Regulatory Document"@en,
+        "Dokumen Regulasi"@id ;
+    rdfs:comment "Naskah resmi peraturan perundang-undangan atau metadata JDIH/BPK."@id ;
+    rdfs:subClassOf ex:InformationSource .
+
+ex:ReptileSpecies a owl:Class ;
+    rdfs:label "Reptile Species"@en,
+        "Spesies Reptil"@id ;
+    rdfs:comment "Spesies satwa yang termasuk dalam kelas Reptilia."@id ;
+    rdfs:subClassOf ex:Species .
+
+ex:ScientificPublication a owl:Class ;
+    rdfs:label "Scientific Publication"@en,
+        "Publikasi Ilmiah"@id ;
+    rdfs:comment "Artikel jurnal ilmiah peer-reviewed atau karya tulis pada repositori akademik."@id ;
+    rdfs:subClassOf ex:InformationSource .
+
+ex:SmallPopulationEffect a owl:Class ;
+    rdfs:label "Small Population Effect"@en,
+        "Efek Populasi Kecil & Inbreeding"@id ;
+    rdfs:comment "Kerentanan akibat ukuran populasi sangat kecil, perkawinan sedarah, dan sebaran sempit."@id ;
+    rdfs:subClassOf ex:BiologicalThreat .
+
+ex:Subspecies a owl:Class ;
+    rdfs:label "Animal Subspecies"@en,
+        "Subspesies Satwa"@id ;
+    rdfs:comment "Peringkat taksonomi di bawah spesies yang merepresentasikan populasi geografis distingtif."@id ;
+    rdfs:subClassOf ex:Taxon .
+
+ex:TaxonomicClass a owl:Class ;
+    rdfs:label "Taxonomic Class"@en,
+        "Kelas Taksonomi"@id ;
+    rdfs:comment "Peringkat taksonomi tingkat kelas (misalnya Mammalia, Aves, Reptilia, Chondrichthyes)."@id ;
+    rdfs:subClassOf ex:HigherTaxon .
+
+ex:TaxonomicFamily a owl:Class ;
+    rdfs:label "Taxonomic Family"@en,
+        "Famili Taksonomi"@id ;
+    rdfs:comment "Peringkat taksonomi tingkat famili di bawah ordo (misalnya Felidae, Hominidae, Rhinocerotidae)."@id ;
+    rdfs:subClassOf ex:HigherTaxon .
+
+ex:TaxonomicGenus a owl:Class ;
+    rdfs:label "Taxonomic Genus"@en,
+        "Genus Taksonomi"@id ;
+    rdfs:comment "Peringkat taksonomi tingkat genus di bawah famili (misalnya Panthera, Pongo, Rhinoceros)."@id ;
+    rdfs:subClassOf ex:HigherTaxon .
+
+ex:TaxonomicOrder a owl:Class ;
+    rdfs:label "Taxonomic Order"@en,
+        "Ordo Taksonomi"@id ;
+    rdfs:comment "Peringkat taksonomi tingkat ordo di bawah kelas (misalnya Carnivora, Primates, Testudines)."@id ;
+    rdfs:subClassOf ex:HigherTaxon .
+
+ex:ThreatenedCategory a owl:Class ;
+    rdfs:label "IUCN Threatened Category"@en,
+        "Kategori Terancam Punah IUCN"@id ;
+    rdfs:comment "Kategori IUCN yang tergolong terancam punah: Critically Endangered (CR), Endangered (EN), dan Vulnerable (VU)."@id ;
+    rdfs:subClassOf ex:IUCNRedListCategory .
+
+ex:affectedBy a owl:ObjectProperty ;
+    rdfs:label "affected by"@en,
+        "terdampak oleh"@id ;
+    rdfs:comment "Super-properti bagi faktor tekanan atau ancaman yang mempengaruhi suatu takson."@id ;
+    rdfs:domain ex:Taxon ;
+    rdfs:range ex:Threat .
+
+ex:hasAssessment a owl:ObjectProperty ;
+    rdfs:label "has conservation assessment"@en,
+        "memiliki riwayat penilaian status"@id ;
+    rdfs:comment "Menghubungkan takson ke rekaman penilaian status konservasi (historis maupun terkini)."@id ;
+    rdfs:domain ex:Taxon ;
+    rdfs:range ex:ConservationAssessment ;
+    rdfs:subPropertyOf ex:hasEvidenceRecord .
+
+ex:hasPopulationEstimate a owl:ObjectProperty ;
+    rdfs:label "has population estimate"@en,
+        "memiliki estimasi populasi"@id ;
+    rdfs:comment "Menghubungkan takson ke rekaman estimasi populasi (termasuk perbedaan antar sumber)."@id ;
+    rdfs:domain ex:Taxon ;
+    rdfs:range ex:PopulationEstimate ;
+    rdfs:subPropertyOf ex:hasEvidenceRecord .
+
+ex:locatedIn a owl:ObjectProperty,
+        owl:TransitiveProperty ;
+    rdfs:label "located in"@en,
+        "berlokasi di"@id ;
+    rdfs:comment "Relasi transitif ketercakupan spasial antar-entitas geografis."@id ;
+    rdfs:domain ex:GeographicEntity ;
+    rdfs:range ex:GeographicEntity ;
+    rdfs:subPropertyOf ex:associatedWithLocation .
+
+ex:regulatedBy a owl:ObjectProperty ;
+    rdfs:label "regulated by legal instrument"@en,
+        "diatur oleh instrumen hukum"@id ;
+    rdfs:comment "Super-properti bagi keterikatan suatu takson pada instrumen hukum konservasi."@id ;
+    rdfs:domain ex:Taxon ;
+    rdfs:range ex:LegalInstrument .
+
+ex:AdministrativeRegion a owl:Class ;
+    rdfs:label "Administrative Region"@en,
+        "Wilayah Administratif"@id ;
+    rdfs:comment "Wilayah pembagian administratif pemerintahan."@id ;
+    rdfs:subClassOf ex:GeographicEntity .
+
+ex:InternationalConvention a owl:Class ;
+    rdfs:label "International Convention"@en,
+        "Konvensi Internasional"@id ;
+    rdfs:comment "Perjanjian atau konvensi multilateral lintas negara terkait konservasi dan perdagangan satwa."@id ;
+    rdfs:subClassOf ex:LegalInstrument .
+
+ex:TerrestrialProtectedArea a owl:Class ;
+    rdfs:label "Terrestrial Protected Area"@en,
+        "Kawasan Konservasi Darat"@id ;
+    rdfs:comment "Kawasan konservasi yang berfokus pada pengelolaan ekosistem daratan."@id ;
+    rdfs:subClassOf ex:ProtectedArea .
+
+ex:aboutTaxon a owl:ObjectProperty ;
+    rdfs:label "about taxon"@en,
+        "merujuk pada takson"@id ;
+    rdfs:comment "Relasi kebalikan dari ex:hasEvidenceRecord dari rekaman bukti menuju takson terkait."@id ;
+    rdfs:domain ex:EvidenceRecord ;
+    rdfs:range ex:Taxon ;
+    owl:inverseOf ex:hasEvidenceRecord .
+
+ex:alignedWithSDG a owl:ObjectProperty ;
+    rdfs:label "aligned with SDG"@en,
+        "selaras dengan target SDG"@id ;
+    rdfs:comment "Super-properti yang mengaitkan entitas konservasi dengan target SDG (SDG 14 atau SDG 15)."@id ;
+    rdfs:domain ex:ConservationDomainEntity ;
+    rdfs:range ex:SDGGoal .
+
+ex:amendedBy a owl:ObjectProperty,
+        owl:TransitiveProperty ;
+    rdfs:label "amended by"@en,
+        "diubah oleh (transitif)"@id ;
+    rdfs:comment "Relasi transitif yang menghubungkan regulasi lama ke regulasi perubahan/penggantinya."@id ;
+    rdfs:domain ex:LegalInstrument ;
+    rdfs:range ex:LegalInstrument .
+
+ex:hasConservationStatus a owl:ObjectProperty ;
+    rdfs:label "has conservation status"@en,
+        "memiliki status konservasi"@id ;
+    rdfs:comment "Super-properti yang mengaitkan takson dengan status IUCN maupun daftar Apendiks CITES."@id ;
+    rdfs:domain ex:Taxon ;
+    rdfs:range ex:ConservationStatus .
+
+ex:hasParentTaxon a owl:ObjectProperty,
+        owl:TransitiveProperty ;
+    rdfs:label "has parent taxon"@en,
+        "memiliki takson induk (transitif)"@id ;
+    rdfs:comment "Menghubungkan suatu takson ke seluruh takson leluhurnya secara transitif (Subspecies -> Species -> Genus -> Family -> Order -> Class)."@id ;
+    rdfs:domain ex:Taxon ;
+    rdfs:range ex:Taxon ;
+    rdfs:subPropertyOf ex:hasTaxonomicRelation .
+
+ex:hasTaxonomicRelation a owl:ObjectProperty ;
+    rdfs:label "has taxonomic relation"@en,
+        "memiliki relasi taksonomi dengan"@id ;
+    rdfs:comment "Super-properti bagi seluruh relasi hierarki antar-takson biologi."@id ;
+    rdfs:domain ex:Taxon ;
+    rdfs:range ex:Taxon .
+
+ex:occursIn a owl:ObjectProperty ;
+    rdfs:label "occurs in protected area"@en,
+        "ditemukan di kawasan"@id ;
+    rdfs:comment "Menyatakan bahwa suatu takson ditemukan atau memiliki sebaran di kawasan lindung tertentu."@id ;
+    rdfs:domain ex:Taxon ;
+    rdfs:range ex:ProtectedArea ;
+    rdfs:subPropertyOf ex:associatedWithLocation .
+
+ex:protectedBy a owl:ObjectProperty ;
+    rdfs:label "protected by"@en,
+        "dilindungi oleh"@id ;
+    rdfs:comment "Menunjukkan instrumen hukum yang memberikan status perlindungan bagi suatu takson."@id ;
+    rdfs:domain ex:Taxon ;
+    rdfs:range ex:LegalInstrument ;
+    rdfs:subPropertyOf ex:regulatedBy .
+
+ex:threatenedBy a owl:ObjectProperty ;
+    rdfs:label "threatened by"@en,
+        "terancam oleh"@id ;
+    rdfs:comment "Menghubungkan takson satwa dengan ancaman konservasi yang menurunkan populasinya."@id ;
+    rdfs:domain ex:Taxon ;
+    rdfs:range ex:Threat ;
+    rdfs:subPropertyOf ex:affectedBy .
+
+ex:BiologicalThreat a owl:Class ;
+    rdfs:label "Biological and Intrinsic Threat"@en,
+        "Ancaman Biologis & Intrinsik"@id ;
+    rdfs:comment "Ancaman yang bersumber dari penyakit atau kerentanan demografis/genetik populasi."@id ;
+    rdfs:subClassOf ex:Threat .
+
+ex:EcosystemRealm a owl:Class ;
+    rdfs:label "Ecosystem Realm"@en,
+        "Ranah Ekosistem"@id ;
+    rdfs:comment "Klasifikasi ranah ekosistem utama tempat hidup satwa (darat/terrestrial atau laut/marine)."@id ;
+    rdfs:subClassOf ex:GeographicEntity .
+
+ex:OccurrenceRecord a owl:Class ;
+    rdfs:label "Species Occurrence Record"@en,
+        "Rekaman Keberadaan Satwa"@id ;
+    rdfs:comment "Rekaman bukti keberadaan atau sebaran suatu takson pada kawasan konservasi tertentu."@id ;
+    rdfs:subClassOf ex:EvidenceRecord .
+
+ex:Organization a owl:Class ;
+    rdfs:label "Organization"@en,
+        "Organisasi"@id ;
+    rdfs:comment "Lembaga, badan penilai internasional, atau institusi terkait konservasi."@id ;
+    rdfs:seeAlso schema:Organization ;
+    rdfs:subClassOf ex:ConservationDomainEntity .
+
+ex:ThreatRecord a owl:Class ;
+    rdfs:label "Species Threat Record"@en,
+        "Rekaman Ancaman Satwa"@id ;
+    rdfs:comment "Rekaman bukti spesifik mengenai ancaman yang dihadapi oleh suatu takson beserta sumber rujukannya."@id ;
+    rdfs:subClassOf ex:EvidenceRecord .
+
+ex:associatedWithLocation a owl:ObjectProperty ;
+    rdfs:label "associated with location"@en,
+        "berasosiasi dengan lokasi"@id ;
+    rdfs:comment "Super-properti bagi seluruh relasi spasial menuju entitas geografis atau ekosistem."@id ;
+    rdfs:domain ex:ConservationDomainEntity ;
+    rdfs:range ex:GeographicEntity .
+
+ex:ConservationStatus a owl:Class ;
+    rdfs:label "Conservation Status"@en,
+        "Status Konservasi"@id ;
+    rdfs:comment "Kategori risiko kepunahan atau tingkat pengendalian perdagangan internasional suatu takson."@id ;
+    rdfs:subClassOf ex:ConservationDomainEntity .
+
+ex:DirectExploitationThreat a owl:Class ;
+    rdfs:label "Direct Exploitation Threat"@en,
+        "Ancaman Eksploitasi Langsung"@id ;
+    rdfs:comment "Ancaman berupa pengambilan, perburuan, penangkapan, atau perdagangan satwa secara langsung."@id ;
+    rdfs:subClassOf ex:Threat .
+
+ex:LegalProtectionRecord a owl:Class ;
+    rdfs:label "Legal Protection Record"@en,
+        "Rekaman Status Perlindungan Hukum"@id ;
+    rdfs:comment "Rekaman bukti perlindungan regulasi nasional maupun pencantuman CITES pada suatu takson."@id ;
+    rdfs:subClassOf ex:EvidenceRecord .
+
+ex:hasYear a owl:DatatypeProperty ;
+    rdfs:label "has year"@en,
+        "memiliki tahun"@id ;
+    rdfs:comment "Super-properti temporal bertipe xsd:integer untuk memudahkan perbandingan rentang tahun pada SPARQL/SWRL."@id ;
+    rdfs:domain ex:ConservationDomainEntity ;
+    rdfs:range xsd:integer .
+
+ex:CITESAppendix a owl:Class ;
+    rdfs:label "CITES Appendix"@en,
+        "Apendiks CITES"@id ;
+    rdfs:comment "Daftar tingkat pengendalian perdagangan internasional satwa di bawah konvensi CITES (Appendix I, II, III)."@id ;
+    rdfs:subClassOf ex:ConservationStatus .
+
+ex:HabitatAndEnvironmentalThreat a owl:Class ;
+    rdfs:label "Habitat and Environmental Threat"@en,
+        "Ancaman Habitat dan Lingkungan"@id ;
+    rdfs:comment "Ancaman yang merusak, mengurangi, mencemari, atau mengubah kualitas habitat alami satwa."@id ;
+    rdfs:subClassOf ex:Threat .
+
+ex:HigherTaxon a owl:Class ;
+    rdfs:label "Higher Taxon"@en,
+        "Takson Tingkat Tinggi"@id ;
+    rdfs:comment "Takson biologi di atas tingkat spesies (Kelas, Ordo, Famili, dan Genus)."@id ;
+    rdfs:subClassOf ex:Taxon .
+
+ex:NationalLegalInstrument a owl:Class ;
+    rdfs:label "National Legal Instrument"@en,
+        "Instrumen Hukum Nasional"@id ;
+    rdfs:comment "Peraturan perundang-undangan yang berlaku pada yurisdiksi nasional Republik Indonesia."@id ;
+    rdfs:subClassOf ex:LegalInstrument .
+
+ex:SDGGoal a owl:Class ;
+    rdfs:label "Sustainable Development Goal"@en,
+        "Tujuan Pembangunan Berkelanjutan (SDGs)"@id ;
+    rdfs:comment "Target Sustainable Development Goals PBB yang relevan (khususnya SDG 14 dan SDG 15)."@id ;
+    rdfs:subClassOf ex:ConservationDomainEntity .
+
+ex:Species a owl:Class ;
+    rdfs:label "Animal Species"@en,
+        "Spesies Satwa"@id ;
+    rdfs:comment "Unit dasar klasifikasi biologi pada tingkat spesies."@id ;
+    rdfs:subClassOf ex:Taxon .
+
+ex:IUCNRedListCategory a owl:Class ;
+    rdfs:label "IUCN Red List Category"@en,
+        "Kategori Daftar Merah IUCN"@id ;
+    rdfs:comment "Kategori status kepunahan resmi berdasarkan kriteria IUCN Red List of Threatened Species."@id ;
+    rdfs:seeAlso dbr:IUCN_Red_List,
+        wd:Q11394 ;
+    rdfs:subClassOf ex:ConservationStatus .
+
+ex:hasEvidenceRecord a owl:ObjectProperty ;
+    rdfs:label "has evidence record"@en,
+        "memiliki rekaman bukti"@id ;
+    rdfs:comment "Super-properti yang menghubungkan takson ke rekaman penilaian, estimasi, keberadaan, ancaman, atau hukum."@id ;
+    rdfs:domain ex:Taxon ;
+    rdfs:range ex:EvidenceRecord .
+
+ex:hasName a owl:DatatypeProperty ;
+    rdfs:label "has name"@en,
+        "memiliki nama"@id ;
+    rdfs:comment "Super-properti data bagi seluruh representasi nama atau judul entitas."@id ;
+    rdfs:domain ex:ConservationDomainEntity ;
+    rdfs:range xsd:string .
+
+ex:ConservationAssessment a owl:Class ;
+    rdfs:label "Conservation Assessment"@en,
+        "Penilaian Status Konservasi"@id ;
+    rdfs:comment "Rekaman evaluasi historis maupun terkini mengenai status konservasi suatu takson."@id ;
+    rdfs:subClassOf ex:EvidenceRecord .
+
+ex:GeographicEntity a owl:Class ;
+    rdfs:label "Geographic Entity"@en,
+        "Entitas Geografis"@id ;
+    rdfs:comment "Entitas spasial meliputi wilayah administratif, kawasan konservasi, dan ranah ekosistem."@id ;
+    rdfs:seeAlso schema:Place ;
+    rdfs:subClassOf ex:ConservationDomainEntity .
+
+ex:PopulationEstimate a owl:Class ;
+    rdfs:label "Population Estimate"@en,
+        "Estimasi Populasi"@id ;
+    rdfs:comment "Rekaman estimasi jumlah individu (batas minimum dan maksimum) suatu takson pada tahun dan cakupan tertentu."@id ;
+    rdfs:subClassOf ex:EvidenceRecord .
+
+ex:EvidenceRecord a owl:Class ;
+    rdfs:label "Conservation Evidence Record"@en,
+        "Rekaman Bukti Konservasi"@id ;
+    rdfs:comment "Rekaman fakta berprovenans yang memuat atribut waktu, sumber rujukan, catatan, dan status verifikasi."@id ;
+    rdfs:subClassOf ex:ConservationDomainEntity .
+
+ex:ProtectedArea a owl:Class ;
+    rdfs:label "Protected Area"@en,
+        "Kawasan Konservasi / Lindung"@id ;
+    rdfs:comment "Wilayah darat atau perairan yang ditetapkan untuk perlindungan keanekaragaman hayati."@id ;
+    rdfs:seeAlso dbr:Protected_area,
+        wd:Q473972 ;
+    rdfs:subClassOf ex:GeographicEntity .
+
+ex:Threat a owl:Class ;
+    rdfs:label "Conservation Threat"@en,
+        "Ancaman Konservasi"@id ;
+    rdfs:comment "Faktor antropogenik, lingkungan, atau biologis yang menekan kelangsungan hidup satwa."@id ;
+    rdfs:subClassOf ex:ConservationDomainEntity .
+
+ex:InformationSource a owl:Class ;
+    rdfs:label "Information Source"@en,
+        "Sumber Informasi"@id ;
+    rdfs:comment "Dokumen rujukan primer maupun sekunder yang mendasari fakta dalam basis pengetahuan."@id ;
+    rdfs:seeAlso schema:CreativeWork ;
+    rdfs:subClassOf ex:ConservationDomainEntity .
+
+ex:LegalInstrument a owl:Class ;
+    rdfs:label "Conservation Legal Instrument"@en,
+        "Instrumen Hukum Konservasi"@id ;
+    rdfs:comment "Peraturan perundang-undangan nasional maupun konvensi internasional terkait perlindungan satwa."@id ;
+    rdfs:seeAlso schema:Legislation ;
+    rdfs:subClassOf ex:ConservationDomainEntity .
+
+ex:ConservationDomainEntity a owl:Class ;
+    rdfs:label "Conservation Domain Entity"@en,
+        "Entitas Domain Konservasi"@id ;
+    rdfs:comment "Kelas akar tunggal (Single Root) bagi seluruh entitas dalam ontologi konservasi dan taksonomi satwa terancam punah."@id ;
+    rdfs:seeAlso schema:Thing ;
+    rdfs:subClassOf owl:Thing .
+
+ex:Taxon a owl:Class ;
+    rdfs:label "Biological Taxon"@en,
+        "Takson Biologi"@id ;
+    rdfs:comment "Unit klasifikasi biologi pada tingkat kelas, ordo, famili, genus, spesies, maupun subspesies."@id ;
+    rdfs:seeAlso dbr:Taxon,
+        wd:Q16521,
+        schema:Taxon ;
+    rdfs:subClassOf ex:ConservationDomainEntity .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( ex:AdministrativeRegion ex:ProtectedArea ex:EcosystemRealm ) .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( ex:ThreatenedCategory ex:NonThreatenedCategory ) .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( ex:NationalLegalInstrument ex:InternationalConvention ) .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( ex:ConservationAssessment ex:PopulationEstimate ex:OccurrenceRecord ex:ThreatRecord ex:LegalProtectionRecord ) .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( ex:Poaching ex:IllegalWildlifeTrade ex:Overfishing ) .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( ex:IUCNRedListCategory ex:CITESAppendix ) .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( ex:HabitatLoss ex:InfrastructureDevelopment ex:MarinePollution ex:ClimateChangeImpact ) .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( ex:DirectExploitationThreat ex:HabitatAndEnvironmentalThreat ex:BiologicalThreat ) .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( ex:MammalSpecies ex:BirdSpecies ex:ReptileSpecies ex:FishSpecies ) .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( ex:Disease ex:SmallPopulationEffect ) .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( ex:TaxonomicClass ex:TaxonomicOrder ex:TaxonomicFamily ex:TaxonomicGenus ) .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( ex:HigherTaxon ex:Species ex:Subspecies ) .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( ex:ScientificPublication ex:OfficialReport ex:RegulatoryDocument ex:NewsArticle ex:OrganizationWebpage ) .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( ex:NationalLaw ex:GovernmentRegulation ex:MinisterialRegulation ) .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( ex:Taxon ex:GeographicEntity ex:Threat ex:LegalInstrument ex:ConservationStatus ex:EvidenceRecord ex:InformationSource ex:Organization ex:SDGGoal ) .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( ex:TerrestrialProtectedArea ex:MarineProtectedArea ) .
+

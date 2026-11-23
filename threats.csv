@@ -1,0 +1,10 @@
+id,kelas_ontologi,label_id,search_terms
+Poaching,Poaching,Perburuan liar,perburuan liar|perburuan|pemburuan|poaching|hunting
+IllegalTrade,IllegalWildlifeTrade,Perdagangan satwa liar ilegal,perdagangan satwa ilegal|perdagangan ilegal|perdagangan satwa liar|illegal wildlife trade|illegal pet trade|cagebird trade
+HabitatLoss,HabitatLoss,Kehilangan dan fragmentasi habitat,deforestasi|alih fungsi hutan|alih fungsi lahan|kerusakan habitat|fragmentasi habitat|habitat loss|deforestation
+Overfishing,Overfishing,Penangkapan berlebih dan interaksi perikanan,penangkapan berlebih|overfishing|interaksi perikanan|perikanan bagan
+MarinePollution,MarinePollution,Pencemaran laut dan sampah plastik,pencemaran laut|sampah plastik|marine pollution|plastik
+Infrastructure,InfrastructureDevelopment,Pembangunan infrastruktur di habitat,pembangunan bandara|pembangunan infrastruktur|pembangunan pesisir|coastal development
+Disease,Disease,Penyakit (mis. septicemia epizootica pada kerbau),penyakit|septicemia epizootica|hemorrhagic septicemia|disease
+Climate,ClimateChangeImpact,Perubahan iklim dan kenaikan muka laut,perubahan iklim|kenaikan muka laut|climate change|sea level rise
+SmallPop,SmallPopulationEffect,"Populasi kecil, inbreeding, rentang sempit",populasi kecil|inbreeding|perkawinan sedarah|rentang terbatas|small population

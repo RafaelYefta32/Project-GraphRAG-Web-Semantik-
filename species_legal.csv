@@ -1,0 +1,28 @@
+taksa,jenis_relasi,objek,source_id,verifikasi
+Panthera_tigris_sumatrae,protectedBy,Permen_LHK_P106_2018,,K
+Pongo_abelii,protectedBy,Permen_LHK_P106_2018,,K
+Pongo_pygmaeus,protectedBy,Permen_LHK_P106_2018,,K
+Pongo_tapanuliensis,protectedBy,Permen_LHK_P106_2018,,K
+Rhinoceros_sondaicus,protectedBy,Permen_LHK_P106_2018,,K
+Dicerorhinus_sumatrensis,protectedBy,Permen_LHK_P106_2018,,K
+Elephas_maximus_sumatranus,protectedBy,Permen_LHK_P106_2018,S29,V
+Panthera_pardus_melas,protectedBy,Permen_LHK_P106_2018,,K
+Leucopsar_rothschildi,protectedBy,Permen_LHK_P106_2018,,K
+Varanus_komodoensis,protectedBy,Permen_LHK_P106_2018,,K
+Eretmochelys_imbricata,protectedBy,Permen_LHK_P106_2018,,K
+Chelonia_mydas,protectedBy,Permen_LHK_P106_2018,S45,V
+Bos_javanicus,protectedBy,Permen_LHK_P106_2018,S44,K
+Rhincodon_typus,protectedBy,Kepmen_KP_18_2013,,K
+Leucopsar_rothschildi,listedInCITES,Appendix I,S19,V
+Rhinoceros_sondaicus,listedInCITES,Appendix I,S34,V
+Dicerorhinus_sumatrensis,listedInCITES,Appendix I,,K
+Panthera_tigris_sumatrae,listedInCITES,Appendix I,,K
+Pongo_abelii,listedInCITES,Appendix I,,K
+Pongo_pygmaeus,listedInCITES,Appendix I,,K
+Pongo_tapanuliensis,listedInCITES,Appendix I,,K
+Elephas_maximus_sumatranus,listedInCITES,Appendix I,,K
+Panthera_pardus_melas,listedInCITES,Appendix I,,K
+Varanus_komodoensis,listedInCITES,Appendix I,,K
+Eretmochelys_imbricata,listedInCITES,Appendix I,,K
+Chelonia_mydas,listedInCITES,Appendix I,,K
+Rhincodon_typus,listedInCITES,Appendix II,,K

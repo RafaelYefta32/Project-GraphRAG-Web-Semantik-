@@ -1,0 +1,9 @@
+id,kelas_ontologi,judul,tahun,diubah_oleh,source_id,verifikasi
+UU_5_1990,NationalLaw,UU No. 5 Tahun 1990 tentang Konservasi Sumber Daya Alam Hayati dan Ekosistemnya,1990,UU_32_2024,S27,V
+UU_32_2024,NationalLaw,UU No. 32 Tahun 2024 tentang Perubahan atas UU No. 5 Tahun 1990,2024,,S27,V
+PP_7_1999,GovernmentRegulation,PP No. 7 Tahun 1999 tentang Pengawetan Jenis Tumbuhan dan Satwa,1999,,S28,V
+Permen_LHK_P20_2018,MinisterialRegulation,Permen LHK No. P.20/MENLHK/SETJEN/KUM.1/6/2018 tentang Jenis Tumbuhan dan Satwa yang Dilindungi,2018,Permen_LHK_P92_2018,S26,V
+Permen_LHK_P92_2018,MinisterialRegulation,Permen LHK No. P.92/MENLHK/KUM.1/8/2018 (perubahan P.20/2018),2018,Permen_LHK_P106_2018,S28,V
+Permen_LHK_P106_2018,MinisterialRegulation,Permen LHK No. P.106/MENLHK/SETJEN/KUM.1/12/2018 tentang Jenis Tumbuhan dan Satwa yang Dilindungi,2018,,S24,V
+Kepmen_KP_18_2013,MinisterialRegulation,Kepmen KP No. 18/KEPMEN-KP/2013 tentang Penetapan Status Perlindungan Penuh Ikan Hiu Paus,2013,,,K
+CITES,InternationalConvention,Konvensi Perdagangan Internasional Spesies Flora dan Fauna Liar yang Terancam Punah (CITES),1973,,S19,V

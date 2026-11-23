@@ -1,0 +1,28 @@
+taksa,ancaman,source_id,catatan,verifikasi
+Rhinoceros_sondaicus,Poaching,S09,Kamera jebak hilang; pemburuan 2023-2024.,V
+Rhinoceros_sondaicus,IllegalTrade,S39,Perburuan dan perdagangan cula.,V
+Rhinoceros_sondaicus,HabitatLoss,S07,Fragmentasi habitat.,V
+Rhinoceros_sondaicus,SmallPop,S07,Risiko inbreeding tinggi; daya dukung terbatas (S39).,V
+Rhinoceros_sondaicus,Disease,S39,Septicemia epizootica pada kerbau menghambat translokasi.,V
+Dicerorhinus_sumatrensis,HabitatLoss,S07,Fragmentasi habitat (kedua spesies badak); juga S42.,V
+Dicerorhinus_sumatrensis,SmallPop,S07,Risiko inbreeding tinggi.,V
+Elephas_maximus_sumatranus,HabitatLoss,S04,~70% habitat hilang; deforestasi untuk pertanian.,V
+Panthera_tigris_sumatrae,HabitatLoss,S04,Deforestasi disebut mengancam harimau sumatera; juga S42.,V
+Pongo_pygmaeus,Poaching,S02,Perburuan dan kerusakan hutan.,V
+Pongo_pygmaeus,HabitatLoss,S02,,V
+Pongo_abelii,IllegalTrade,S05,Bayi orangutan diperdagangkan sebagai satwa peliharaan.,V
+Varanus_komodoensis,Climate,S11,Habitat sesuai berkurang >=30% dalam 45 tahun (juga S12).,V
+Varanus_komodoensis,HabitatLoss,S12,Populasi di luar kawasan (Flores) kehilangan habitat.,V
+Varanus_komodoensis,Poaching,S41,,V
+Leucopsar_rothschildi,IllegalTrade,S18,Penangkapan untuk perdagangan burung sangkar.,V
+Leucopsar_rothschildi,Poaching,S15,,V
+Leucopsar_rothschildi,HabitatLoss,S15,Alih fungsi hutan.,V
+Leucopsar_rothschildi,Infrastructure,S15,Rencana bandara Bali Utara akan mengubah ~64 ha hutan TNBB.,V
+Leucopsar_rothschildi,SmallPop,S18,Rentang sangat kecil dan populasi sangat kecil.,V
+Rhincodon_typus,Overfishing,S23,Interaksi perikanan/bagan tinggi di Kaimana (interpretasi: dipetakan ke kelas Overfishing & interaksi perikanan).,V
+Rhincodon_typus,MarinePollution,S21,Risiko menelan plastik/polutan (filter feeder).,V
+Eretmochelys_imbricata,Infrastructure,S21,Pembangunan pesisir.,V
+Eretmochelys_imbricata,MarinePollution,S21,,V
+Eretmochelys_imbricata,Overfishing,S21,,V
+Eretmochelys_imbricata,Poaching,S21,Perburuan.,V
+Chelonia_mydas,Poaching,S20,Dugaan perburuan penyu di perairan Raja Ampat.,V

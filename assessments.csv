@@ -1,0 +1,19 @@
+taksa,kategori_iucn,tahun,penilai,source_id,catatan,verifikasi
+Panthera_tigris_sumatrae,CR,,IUCN,S05,Tahun penilaian belum diverifikasi (sumber hanya menyebut status CR).,V
+Pongo_abelii,CR,2008,IUCN,S02,'Sangat terancam punah (Kritis) sejak 2008' menurut AP.,V
+Pongo_pygmaeus,EN,,IUCN,S02,Status sebelum 2016; tahun belum terverifikasi.,V
+Pongo_pygmaeus,CR,2016,IUCN,S02,Dinaikkan dari EN ke CR. Tahun 2016 berasal dari pengetahuan umum; teks sumber tidak menyebut tahun eksplisit.,K
+Pongo_tapanuliensis,CR,2017,IUCN,S03,Penilaian pertama IUCN untuk spesies baru ini; juga S31.,V
+Rhinoceros_sondaicus,CR,2020,IUCN,S10,Rujukan: Ellis & Talukdar 2020 (Daftar Merah IUCN).,V
+Dicerorhinus_sumatrensis,CR,2020,IUCN,S10,Rujukan IUCN 2020; juga status CR pada S01 (2015).,V
+Elephas_maximus_sumatranus,EN,,IUCN,S04,Status sebelum dinaikkan ke CR.,V
+Elephas_maximus_sumatranus,CR,2011,IUCN,S04,Dinaikkan EN->CR; diumumkan media Jan 2012. Tahun 2011 dari pengetahuan umum.,K
+Panthera_pardus_melas,CR,,IUCN,S08,Disebut berstatus Kritis pada Prospek Warisan Dunia IUCN (Ujung Kulon).,V
+Leucopsar_rothschildi,CR,1994,IUCN,S17,Berstatus Kritis sejak 1994 (BirdLife International 2021). Sumber lain (S19) menyebut 1966 - konflik sumber dicatat.,V
+Varanus_komodoensis,VU,1996,IUCN,S14,Penilaian terpublikasi terakhir sebelum 2021.,V
+Varanus_komodoensis,EN,2021,IUCN,S11,Dinaikkan VU->EN karena perubahan iklim & populasi kecil (juga S12).,V
+Eretmochelys_imbricata,CR,,IUCN,S20,Tahun belum diverifikasi; juga S21.,V
+Chelonia_mydas,EN,,IUCN,S20,Status global sebelum Oktober 2025.,V
+Chelonia_mydas,LC,2025,IUCN,S20,Penilaian IUCN Okt 2025: EN -> Least Concern. Contoh status dinamis (penting untuk GraphRAG: jangan memakai status usang).,V
+Rhincodon_typus,EN,2016,IUCN,S22,Pierce & Norman 2016 (IUCN).,V
+Bos_javanicus,EN,,IUCN,S08,Banteng disebut berstatus Genting pada Prospek Warisan Dunia IUCN; tahun belum diverifikasi.,V

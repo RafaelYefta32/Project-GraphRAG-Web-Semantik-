@@ -1,0 +1,15 @@
+id,nama_ilmiah,nama_indonesia,kelas_ontologi,induk_takson,ranah,status_iucn_terkini,search_terms,sdg,verifikasi_taksonomi
+Panthera_tigris_sumatrae,Panthera tigris sumatrae,Harimau Sumatera,Subspecies,Panthera_tigris,terrestrial,CR,harimau sumatera|harimau sumatra|macan loreng sumatera|sumatran tiger|panthera tigris sumatrae|p. t. sumatrae,SDG15,K
+Pongo_abelii,Pongo abelii,Orangutan Sumatera,MammalSpecies,Pongo,terrestrial,CR,orangutan sumatera|orangutan sumatra|mawas sumatera|sumatran orangutan|pongo abelii,SDG15,K
+Pongo_pygmaeus,Pongo pygmaeus,Orangutan Kalimantan,MammalSpecies,Pongo,terrestrial,CR,orangutan kalimantan|orangutan borneo|bornean orangutan|borneo orangutan|pongo pygmaeus,SDG15,K
+Pongo_tapanuliensis,Pongo tapanuliensis,Orangutan Tapanuli,MammalSpecies,Pongo,terrestrial,CR,orangutan tapanuli|tapanuli orangutan|pongo tapanuliensis,SDG15,K
+Rhinoceros_sondaicus,Rhinoceros sondaicus,Badak Jawa,MammalSpecies,Rhinoceros,terrestrial,CR,badak jawa|badak bercula satu|javan rhino|javan rhinoceros|lesser one-horned rhinoceros|rhinoceros sondaicus,SDG15,K
+Dicerorhinus_sumatrensis,Dicerorhinus sumatrensis,Badak Sumatera,MammalSpecies,Dicerorhinus,terrestrial,CR,badak sumatera|badak sumatra|badak bercula dua|sumatran rhino|sumatran rhinoceros|dicerorhinus sumatrensis,SDG15,K
+Elephas_maximus_sumatranus,Elephas maximus sumatranus,Gajah Sumatera,Subspecies,Elephas_maximus,terrestrial,CR,gajah sumatera|gajah sumatra|sumatran elephant|elephas maximus sumatranus|elephas maximus sumatrensis,SDG15,K
+Panthera_pardus_melas,Panthera pardus melas,Macan Tutul Jawa,Subspecies,Panthera_pardus,terrestrial,CR,macan tutul jawa|macan kumbang|javan leopard|panthera pardus melas,SDG15,K
+Leucopsar_rothschildi,Leucopsar rothschildi,Jalak Bali,BirdSpecies,Leucopsar,terrestrial,CR,jalak bali|curik bali|jalak putih bali|bali myna|bali starling|rothschild's mynah|leucopsar rothschildi,SDG15,K
+Varanus_komodoensis,Varanus komodoensis,Komodo,ReptileSpecies,Varanus,terrestrial,EN,komodo|biawak komodo|ora|komodo dragon|varanus komodoensis,SDG15,K
+Eretmochelys_imbricata,Eretmochelys imbricata,Penyu Sisik,ReptileSpecies,Eretmochelys,marine,CR,penyu sisik|hawksbill|hawksbill turtle|eretmochelys imbricata,SDG14,K
+Chelonia_mydas,Chelonia mydas,Penyu Hijau,ReptileSpecies,Chelonia,marine,LC,penyu hijau|green turtle|green sea turtle|chelonia mydas,SDG14,K
+Rhincodon_typus,Rhincodon typus,Hiu Paus,FishSpecies,Rhincodon,marine,EN,hiu paus|hiu tutul|whale shark|rhincodon typus,SDG14,K
+Bos_javanicus,Bos javanicus,Banteng,MammalSpecies,Bos,terrestrial,EN,banteng|sapi banteng|tembadau|banteng javan|bos javanicus,SDG15,K

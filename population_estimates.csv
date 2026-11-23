@@ -1,0 +1,12 @@
+taksa,min,max,tahun,cakupan,source_id,catatan
+Rhinoceros_sondaicus,87,100,2025,Seluruh populasi liar (TN Ujung Kulon) - estimasi KSDAE,S06,Estimasi resmi Kementerian Kehutanan; juga S07.
+Rhinoceros_sondaicus,72,72,2019,Sensus TN Ujung Kulon 2019,S08,Sensus kamera jebak 2019.
+Rhinoceros_sondaicus,50,50,2025,"Seluruh populasi liar, laporan 2025 (turun dari 76)",S38,"KONFLIK dengan estimasi KSDAE 87-100; GraphRAG harus menyajikan kedua angka beserta sumbernya, tidak memilih sendiri."
+Dicerorhinus_sumatrensis,0,99,2015,Seluruh populasi liar ('kurang dari 100'),S01,Batas atas 99 ditafsirkan dari 'kurang dari 100'.
+Elephas_maximus_sumatranus,2400,2800,2016,Seluruh populasi liar,S05,Tahun mengikuti tanggal infografis.
+Pongo_abelii,7300,7300,2016,Seluruh populasi liar ('sekitar 7.300'),S05,Perkiraan tunggal.
+Panthera_tigris_sumatrae,400,400,2016,Seluruh populasi liar ('sekitar 400'),S05,Perkiraan tunggal.
+Varanus_komodoensis,3500,3500,2021,Seluruh populasi (dewasa+juvenil),S13,Jessop dkk. 2021.
+Varanus_komodoensis,1383,1383,2021,Individu dewasa,S14,Estimasi IUCN ~1.383 dewasa.
+Varanus_komodoensis,2450,2450,2012,TN Komodo,S13,Data 2011-2012 (Purwandana dkk. 2014).
+Leucopsar_rothschildi,0,49,2020,Individu dewasa di alam liar ('kurang dari 50'),S16,Batas atas 49 ditafsirkan dari 'kurang dari 50'; berasal dari rujukan IUCN pada Wikipedia (sumber sekunder).
