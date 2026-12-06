@@ -1,0 +1,248 @@
+[
+  {
+    "id": "EV_01",
+    "text": "Macan loreng sumatera terancam oleh alih fungsi hutan dan perburuan liar.",
+    "entities": [
+      {"text": "Macan loreng sumatera", "label": "TAXON", "uri": "ex:Panthera_tigris_sumatrae"},
+      {"text": "alih fungsi hutan", "label": "THREAT", "uri": "ex:Threat_HabitatLoss"},
+      {"text": "perburuan liar", "label": "THREAT", "uri": "ex:Threat_Poaching"}
+    ],
+    "relations": [
+      {"subject": "ex:Panthera_tigris_sumatrae", "predicate": "ex:threatenedBy", "object": "ex:Threat_HabitatLoss"},
+      {"subject": "ex:Panthera_tigris_sumatrae", "predicate": "ex:threatenedBy", "object": "ex:Threat_Poaching"}
+    ]
+  },
+  {
+    "id": "EV_02",
+    "text": "Badak bercula satu ditemukan di TN Ujung Kulon.",
+    "entities": [
+      {"text": "Badak bercula satu", "label": "TAXON", "uri": "ex:Rhinoceros_sondaicus"},
+      {"text": "TN Ujung Kulon", "label": "PROTECTED_AREA", "uri": "ex:TN_Ujung_Kulon"}
+    ],
+    "relations": [
+      {"subject": "ex:Rhinoceros_sondaicus", "predicate": "ex:occursIn", "object": "ex:TN_Ujung_Kulon"}
+    ]
+  },
+  {
+    "id": "EV_03",
+    "text": "Curik bali terdaftar dalam Apendiks I CITES.",
+    "entities": [
+      {"text": "Curik bali", "label": "TAXON", "uri": "ex:Leucopsar_rothschildi"},
+      {"text": "Apendiks I CITES", "label": "CONSERVATION_STATUS", "uri": "ex:CITES_Appendix_I"}
+    ],
+    "relations": [
+      {"subject": "ex:Leucopsar_rothschildi", "predicate": "ex:listedInCITES", "object": "ex:CITES_Appendix_I"}
+    ]
+  },
+  {
+    "id": "EV_04",
+    "text": "Mawas sumatera hidup di TN Gunung Leuser dan terancam oleh deforestasi.",
+    "entities": [
+      {"text": "Mawas sumatera", "label": "TAXON", "uri": "ex:Pongo_abelii"},
+      {"text": "TN Gunung Leuser", "label": "PROTECTED_AREA", "uri": "ex:TN_Gunung_Leuser"},
+      {"text": "deforestasi", "label": "THREAT", "uri": "ex:Threat_HabitatLoss"}
+    ],
+    "relations": [
+      {"subject": "ex:Pongo_abelii", "predicate": "ex:occursIn", "object": "ex:TN_Gunung_Leuser"},
+      {"subject": "ex:Pongo_abelii", "predicate": "ex:threatenedBy", "object": "ex:Threat_HabitatLoss"}
+    ]
+  },
+  {
+    "id": "EV_05",
+    "text": "Biawak komodo berstatus Endangered.",
+    "entities": [
+      {"text": "Biawak komodo", "label": "TAXON", "uri": "ex:Varanus_komodoensis"},
+      {"text": "Endangered", "label": "CONSERVATION_STATUS", "uri": "ex:IUCN_EN"}
+    ],
+    "relations": [
+      {"subject": "ex:Varanus_komodoensis", "predicate": "ex:hasCurrentIUCNStatus", "object": "ex:IUCN_EN"}
+    ]
+  },
+  {
+    "id": "EV_06",
+    "text": "Hiu tutul ditemukan di KKP Kaimana dan dilindungi oleh Kepmen KP No. 18/KEPMEN-KP/2013.",
+    "entities": [
+      {"text": "Hiu tutul", "label": "TAXON", "uri": "ex:Rhincodon_typus"},
+      {"text": "KKP Kaimana", "label": "PROTECTED_AREA", "uri": "ex:KKP_Kaimana"},
+      {"text": "Kepmen KP No. 18/KEPMEN-KP/2013", "label": "LEGAL_INSTRUMENT", "uri": "ex:Kepmen_KP_18_2013"}
+    ],
+    "relations": [
+      {"subject": "ex:Rhincodon_typus", "predicate": "ex:occursIn", "object": "ex:KKP_Kaimana"},
+      {"subject": "ex:Rhincodon_typus", "predicate": "ex:protectedBy", "object": "ex:Kepmen_KP_18_2013"}
+    ]
+  },
+  {
+    "id": "EV_07",
+    "text": "Leucopsar rothschildi terancam oleh cagebird trade di Taman Nasional Bali Barat.",
+    "entities": [
+      {"text": "Leucopsar rothschildi", "label": "TAXON", "uri": "ex:Leucopsar_rothschildi"},
+      {"text": "cagebird trade", "label": "THREAT", "uri": "ex:Threat_IllegalTrade"},
+      {"text": "Taman Nasional Bali Barat", "label": "PROTECTED_AREA", "uri": "ex:TN_Bali_Barat"}
+    ],
+    "relations": [
+      {"subject": "ex:Leucopsar_rothschildi", "predicate": "ex:threatenedBy", "object": "ex:Threat_IllegalTrade"},
+      {"subject": "ex:Leucopsar_rothschildi", "predicate": "ex:occursIn", "object": "ex:TN_Bali_Barat"}
+    ]
+  },
+  {
+    "id": "EV_08",
+    "text": "Penyu sisik di KKP Raja Ampat terancam oleh pencemaran laut.",
+    "entities": [
+      {"text": "Penyu sisik", "label": "TAXON", "uri": "ex:Eretmochelys_imbricata"},
+      {"text": "KKP Raja Ampat", "label": "PROTECTED_AREA", "uri": "ex:KKP_Raja_Ampat"},
+      {"text": "pencemaran laut", "label": "THREAT", "uri": "ex:Threat_MarinePollution"}
+    ],
+    "relations": [
+      {"subject": "ex:Eretmochelys_imbricata", "predicate": "ex:occursIn", "object": "ex:KKP_Raja_Ampat"},
+      {"subject": "ex:Eretmochelys_imbricata", "predicate": "ex:threatenedBy", "object": "ex:Threat_MarinePollution"}
+    ]
+  },
+  {
+    "id": "EV_09",
+    "text": "Penyu hijau berstatus Least Concern dan dilindungi oleh PP No. 7 Tahun 1999.",
+    "entities": [
+      {"text": "Penyu hijau", "label": "TAXON", "uri": "ex:Chelonia_mydas"},
+      {"text": "Least Concern", "label": "CONSERVATION_STATUS", "uri": "ex:IUCN_LC"},
+      {"text": "PP No. 7 Tahun 1999", "label": "LEGAL_INSTRUMENT", "uri": "ex:PP_7_1999"}
+    ],
+    "relations": [
+      {"subject": "ex:Chelonia_mydas", "predicate": "ex:hasCurrentIUCNStatus", "object": "ex:IUCN_LC"},
+      {"subject": "ex:Chelonia_mydas", "predicate": "ex:protectedBy", "object": "ex:PP_7_1999"}
+    ]
+  },
+  {
+    "id": "EV_10",
+    "text": "Gajah sumatera hidup di TN Bukit Barisan Selatan dan terancam oleh fragmentasi habitat.",
+    "entities": [
+      {"text": "Gajah sumatera", "label": "TAXON", "uri": "ex:Elephas_maximus_sumatranus"},
+      {"text": "TN Bukit Barisan Selatan", "label": "PROTECTED_AREA", "uri": "ex:TN_Bukit_Barisan_Selatan"},
+      {"text": "fragmentasi habitat", "label": "THREAT", "uri": "ex:Threat_HabitatLoss"}
+    ],
+    "relations": [
+      {"subject": "ex:Elephas_maximus_sumatranus", "predicate": "ex:occursIn", "object": "ex:TN_Bukit_Barisan_Selatan"},
+      {"subject": "ex:Elephas_maximus_sumatranus", "predicate": "ex:threatenedBy", "object": "ex:Threat_HabitatLoss"}
+    ]
+  },
+  {
+    "id": "EV_11",
+    "text": "Orangutan borneo berstatus Critically Endangered akibat alih fungsi lahan.",
+    "entities": [
+      {"text": "Orangutan borneo", "label": "TAXON", "uri": "ex:Pongo_pygmaeus"},
+      {"text": "Critically Endangered", "label": "CONSERVATION_STATUS", "uri": "ex:IUCN_CR"},
+      {"text": "alih fungsi lahan", "label": "THREAT", "uri": "ex:Threat_HabitatLoss"}
+    ],
+    "relations": [
+      {"subject": "ex:Pongo_pygmaeus", "predicate": "ex:hasCurrentIUCNStatus", "object": "ex:IUCN_CR"},
+      {"subject": "ex:Pongo_pygmaeus", "predicate": "ex:threatenedBy", "object": "ex:Threat_HabitatLoss"}
+    ]
+  },
+  {
+    "id": "EV_12",
+    "text": "Pongo tapanuliensis terancam oleh pembangunan infrastruktur dan perkawinan sedarah.",
+    "entities": [
+      {"text": "Pongo tapanuliensis", "label": "TAXON", "uri": "ex:Pongo_tapanuliensis"},
+      {"text": "pembangunan infrastruktur", "label": "THREAT", "uri": "ex:Threat_Infrastructure"},
+      {"text": "perkawinan sedarah", "label": "THREAT", "uri": "ex:Threat_SmallPop"}
+    ],
+    "relations": [
+      {"subject": "ex:Pongo_tapanuliensis", "predicate": "ex:threatenedBy", "object": "ex:Threat_Infrastructure"},
+      {"subject": "ex:Pongo_tapanuliensis", "predicate": "ex:threatenedBy", "object": "ex:Threat_SmallPop"}
+    ]
+  },
+  {
+    "id": "EV_13",
+    "text": "Badak bercula dua ditemukan di Taman Nasional Gunung Leuser.",
+    "entities": [
+      {"text": "Badak bercula dua", "label": "TAXON", "uri": "ex:Dicerorhinus_sumatrensis"},
+      {"text": "Taman Nasional Gunung Leuser", "label": "PROTECTED_AREA", "uri": "ex:TN_Gunung_Leuser"}
+    ],
+    "relations": [
+      {"subject": "ex:Dicerorhinus_sumatrensis", "predicate": "ex:occursIn", "object": "ex:TN_Gunung_Leuser"}
+    ]
+  },
+  {
+    "id": "EV_14",
+    "text": "Macan kumbang hidup di Ujung Kulon dan dilindungi oleh Permen LHK P.106/2018.",
+    "entities": [
+      {"text": "Macan kumbang", "label": "TAXON", "uri": "ex:Panthera_pardus_melas"},
+      {"text": "Ujung Kulon", "label": "PROTECTED_AREA", "uri": "ex:TN_Ujung_Kulon"},
+      {"text": "Permen LHK P.106/2018", "label": "LEGAL_INSTRUMENT", "uri": "ex:Permen_LHK_P106_2018"}
+    ],
+    "relations": [
+      {"subject": "ex:Panthera_pardus_melas", "predicate": "ex:occursIn", "object": "ex:TN_Ujung_Kulon"},
+      {"subject": "ex:Panthera_pardus_melas", "predicate": "ex:protectedBy", "object": "ex:Permen_LHK_P106_2018"}
+    ]
+  },
+  {
+    "id": "EV_15",
+    "text": "Sapi banteng terancam oleh penyakit dan dilindungi oleh UU No. 32 Tahun 2024.",
+    "entities": [
+      {"text": "Sapi banteng", "label": "TAXON", "uri": "ex:Bos_javanicus"},
+      {"text": "penyakit", "label": "THREAT", "uri": "ex:Threat_Disease"},
+      {"text": "UU No. 32 Tahun 2024", "label": "LEGAL_INSTRUMENT", "uri": "ex:UU_32_2024"}
+    ],
+    "relations": [
+      {"subject": "ex:Bos_javanicus", "predicate": "ex:threatenedBy", "object": "ex:Threat_Disease"},
+      {"subject": "ex:Bos_javanicus", "predicate": "ex:protectedBy", "object": "ex:UU_32_2024"}
+    ]
+  },
+  {
+    "id": "EV_16",
+    "text": "Javan rhino dilindungi oleh UU No. 5 Tahun 1990.",
+    "entities": [
+      {"text": "Javan rhino", "label": "TAXON", "uri": "ex:Rhinoceros_sondaicus"},
+      {"text": "UU No. 5 Tahun 1990", "label": "LEGAL_INSTRUMENT", "uri": "ex:UU_5_1990"}
+    ],
+    "relations": [
+      {"subject": "ex:Rhinoceros_sondaicus", "predicate": "ex:protectedBy", "object": "ex:UU_5_1990"}
+    ]
+  },
+  {
+    "id": "EV_17",
+    "text": "Sumatran tiger terancam oleh illegal wildlife trade dan terdaftar dalam CITES Appendix I.",
+    "entities": [
+      {"text": "Sumatran tiger", "label": "TAXON", "uri": "ex:Panthera_tigris_sumatrae"},
+      {"text": "illegal wildlife trade", "label": "THREAT", "uri": "ex:Threat_IllegalTrade"},
+      {"text": "CITES Appendix I", "label": "CONSERVATION_STATUS", "uri": "ex:CITES_Appendix_I"}
+    ],
+    "relations": [
+      {"subject": "ex:Panthera_tigris_sumatrae", "predicate": "ex:threatenedBy", "object": "ex:Threat_IllegalTrade"},
+      {"subject": "ex:Panthera_tigris_sumatrae", "predicate": "ex:listedInCITES", "object": "ex:CITES_Appendix_I"}
+    ]
+  },
+  {
+    "id": "EV_18",
+    "text": "Komodo di Taman Nasional Komodo terancam oleh kenaikan muka laut.",
+    "entities": [
+      {"text": "Komodo", "label": "TAXON", "uri": "ex:Varanus_komodoensis"},
+      {"text": "Taman Nasional Komodo", "label": "PROTECTED_AREA", "uri": "ex:TN_Komodo"},
+      {"text": "kenaikan muka laut", "label": "THREAT", "uri": "ex:Threat_Climate"}
+    ],
+    "relations": [
+      {"subject": "ex:Varanus_komodoensis", "predicate": "ex:occursIn", "object": "ex:TN_Komodo"},
+      {"subject": "ex:Varanus_komodoensis", "predicate": "ex:threatenedBy", "object": "ex:Threat_Climate"}
+    ]
+  },
+  {
+    "id": "EV_19",
+    "text": "Rhincodon typus terancam oleh overfishing di perairan Kepulauan Raja Ampat.",
+    "entities": [
+      {"text": "Rhincodon typus", "label": "TAXON", "uri": "ex:Rhincodon_typus"},
+      {"text": "overfishing", "label": "THREAT", "uri": "ex:Threat_Overfishing"},
+      {"text": "Kepulauan Raja Ampat", "label": "PROTECTED_AREA", "uri": "ex:KKP_Raja_Ampat"}
+    ],
+    "relations": [
+      {"subject": "ex:Rhincodon_typus", "predicate": "ex:threatenedBy", "object": "ex:Threat_Overfishing"},
+      {"subject": "ex:Rhincodon_typus", "predicate": "ex:occursIn", "object": "ex:KKP_Raja_Ampat"}
+    ]
+  },
+  {
+    "id": "EV_20",
+    "text": "Cenderawasih Kuning ditemukan di Taman Nasional Lorentz.",
+    "entities": [
+      {"text": "Cenderawasih Kuning", "label": "TAXON", "uri": null},
+      {"text": "Taman Nasional Lorentz", "label": "PROTECTED_AREA", "uri": null}
+    ],
+    "relations": []
+  }
+]

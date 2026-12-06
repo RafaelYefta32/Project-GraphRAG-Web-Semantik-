@@ -1,0 +1,3109 @@
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix ex: <http://example.org/konservasi#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+ex:CITES_Appendix_III a ex:CITESAppendix,
+        owl:NamedIndividual ;
+    rdfs:label "CITES Appendix III"@en,
+        "Apendiks III CITES"@id ;
+    ex:citesAppendixCode "Appendix III" ;
+    ex:partOfConvention ex:CITES ;
+    ex:search_terms "apendiks iii",
+        "appendix iii",
+        "cites appendix iii",
+        "cites iii" ;
+    owl:sameAs dbr:List_of_species_protected_by_CITES_Appendix_III,
+        wd:Q2851523 .
+
+ex:IUCN_NT a ex:NonThreatenedCategory,
+        owl:NamedIndividual ;
+    rdfs:label "Near Threatened"@en,
+        "Hampir Terancam (Near Threatened)"@id ;
+    ex:iucnCode "NT" ;
+    ex:search_terms "hampir terancam",
+        "near threatened",
+        "nt" ;
+    owl:sameAs dbr:Near-threatened_species,
+        wd:Q719675 .
+
+ex:Permen_LHK_P20_2018 a ex:MinisterialRegulation,
+        owl:NamedIndividual ;
+    rdfs:label "Permen LHK No. P.20/MENLHK/SETJEN/KUM.1/6/2018 tentang Jenis Tumbuhan dan Satwa yang Dilindungi"@id ;
+    ex:directlyAmendedBy ex:Permen_LHK_P92_2018 ;
+    ex:enactmentYear 2018 ;
+    ex:instrumentTitle "Permen LHK No. P.20/MENLHK/SETJEN/KUM.1/6/2018 tentang Jenis Tumbuhan dan Satwa yang Dilindungi" ;
+    ex:search_terms "permen lhk no 20 tahun 2018",
+        "permen lhk no. p.20/menlhk/setjen/kum.1/6/2018 tentang jenis tumbuhan dan satwa yang dilindungi",
+        "permen lhk p.20/2018",
+        "permen lhk p20 2018" ;
+    ex:supportedBySource ex:S26 ;
+    ex:verificationStatus "V" .
+
+ex:S25 a ex:RegulatoryDocument,
+        owl:NamedIndividual ;
+    rdfs:label "Lembar kerja Permen LHK P.106/2018 (JDIH)"@id ;
+    ex:publicationYear 2018 ;
+    ex:publisherName "JDIH Kemenko Infra" ;
+    ex:sourceOriginalTitle "Lembar kerja Permen LHK P.106/2018 (JDIH)" ;
+    ex:sourceTitle "Lembar kerja Permen LHK P.106/2018 (JDIH)" ;
+    ex:sourceType "Metadata regulasi" ;
+    ex:sourceUrl "https://jdih.kemenkoinfra.go.id/id/peraturan-menteri-lingkungan-hidup-dan-kehutanan-no-p106menlhksetjenkum1122018-tahun-2018"^^xsd:anyURI .
+
+ex:S30 a ex:OfficialReport,
+        owl:NamedIndividual ;
+    rdfs:label "Warisan Hutan Hujan Tropis Sumatra, Prospek Warisan Dunia IUCN"@id ;
+    ex:publicationYear 2025 ;
+    ex:publisherName "IUCN" ;
+    ex:sourceOriginalTitle "Tropical Rainforest Heritage of Sumatra - World Heritage Outlook" ;
+    ex:sourceTitle "Warisan Hutan Hujan Tropis Sumatra, Prospek Warisan Dunia IUCN" ;
+    ex:sourceType "Laporan IUCN" ;
+    ex:sourceUrl "https://worldheritageoutlook.iucn.org/node/1129"^^xsd:anyURI .
+
+ex:S31 a ex:OrganizationWebpage,
+        owl:NamedIndividual ;
+    rdfs:label "Primata dalam bahaya: Manusia Hutan (orangutan)"@id ;
+    ex:publisherName "Rewild" ;
+    ex:sourceOriginalTitle "Primates in Peril: Person of the Forest (orangutan)" ;
+    ex:sourceTitle "Primata dalam bahaya: Manusia Hutan (orangutan)" ;
+    ex:sourceType "Halaman organisasi" ;
+    ex:sourceUrl "https://rewild.org/wild-about/orangutans"^^xsd:anyURI .
+
+ex:S46 a ex:ScientificPublication,
+        owl:NamedIndividual ;
+    rdfs:label "Klasifikasi Jalak Bali (Sturnidae, Passeriformes, Aves)"@id ;
+    ex:publicationYear 2024 ;
+    ex:publisherName "Mahadewa (jurnal Sembio)" ;
+    ex:sourceOriginalTitle "Kerangka kerja & taksonomi/klasifikasi Jalak Bali (Sturnidae, Passeriformes, Aves)" ;
+    ex:sourceTitle "Klasifikasi Jalak Bali (Sturnidae, Passeriformes, Aves)" ;
+    ex:sourceType "Jurnal" ;
+    ex:sourceUrl "https://ojs.mahadewa.ac.id/index.php/sembio/article/download/4527/2862/16247"^^xsd:anyURI .
+
+ex:Artiodactyla a ex:TaxonomicOrder,
+        owl:NamedIndividual ;
+    rdfs:label "Artiodactyla"@en,
+        "Artiodactyla"@id ;
+    ex:hasDirectParentTaxon ex:Mammalia ;
+    ex:scientificName "Artiodactyla" ;
+    ex:search_terms "artiodactyla" ;
+    ex:taxonomicRank "Order" ;
+    ex:verificationStatus "K" ;
+    owl:sameAs dbr:Artiodactyla,
+        wd:Q25329 .
+
+ex:Assessment_01_Panthera_tigris_sumatrae_CR_undated a ex:IUCNAssessment,
+        owl:NamedIndividual ;
+    rdfs:label "Penilaian IUCN Panthera tigris sumatrae: CR (tahun belum diverifikasi)"@id ;
+    ex:assessedBy ex:Org_IUCN ;
+    ex:assessesTaxon ex:Panthera_tigris_sumatrae ;
+    ex:assignsStatus ex:IUCN_CR ;
+    ex:notes "Tahun penilaian belum diverifikasi (sumber hanya menyebut status CR)." ;
+    ex:supportedBySource ex:S05 ;
+    ex:verificationStatus "V" .
+
+ex:Assessment_02_Pongo_abelii_CR_2008 a ex:IUCNAssessment,
+        owl:NamedIndividual ;
+    rdfs:label "Penilaian IUCN Pongo abelii: CR (2008)"@id ;
+    ex:assessedBy ex:Org_IUCN ;
+    ex:assessesTaxon ex:Pongo_abelii ;
+    ex:assessmentYear 2008 ;
+    ex:assignsStatus ex:IUCN_CR ;
+    ex:notes "'Sangat terancam punah (Kritis) sejak 2008' menurut AP." ;
+    ex:supportedBySource ex:S02 ;
+    ex:verificationStatus "V" .
+
+ex:Assessment_03_Pongo_pygmaeus_EN_undated a ex:IUCNAssessment,
+        owl:NamedIndividual ;
+    rdfs:label "Penilaian IUCN Pongo pygmaeus: EN (tahun belum diverifikasi)"@id ;
+    ex:assessedBy ex:Org_IUCN ;
+    ex:assessesTaxon ex:Pongo_pygmaeus ;
+    ex:assignsStatus ex:IUCN_EN ;
+    ex:notes "Status sebelum 2016; tahun belum terverifikasi." ;
+    ex:supportedBySource ex:S02 ;
+    ex:verificationStatus "V" .
+
+ex:Assessment_04_Pongo_pygmaeus_CR_2016 a ex:IUCNAssessment,
+        owl:NamedIndividual ;
+    rdfs:label "Penilaian IUCN Pongo pygmaeus: CR (2016)"@id ;
+    ex:assessedBy ex:Org_IUCN ;
+    ex:assessesTaxon ex:Pongo_pygmaeus ;
+    ex:assessmentYear 2016 ;
+    ex:assignsStatus ex:IUCN_CR ;
+    ex:notes "Dinaikkan dari EN ke CR. Tahun 2016 berasal dari pengetahuan umum; teks sumber tidak menyebut tahun eksplisit." ;
+    ex:supportedBySource ex:S02 ;
+    ex:verificationStatus "K" .
+
+ex:Assessment_05_Pongo_tapanuliensis_CR_2017 a ex:IUCNAssessment,
+        owl:NamedIndividual ;
+    rdfs:label "Penilaian IUCN Pongo tapanuliensis: CR (2017)"@id ;
+    ex:assessedBy ex:Org_IUCN ;
+    ex:assessesTaxon ex:Pongo_tapanuliensis ;
+    ex:assessmentYear 2017 ;
+    ex:assignsStatus ex:IUCN_CR ;
+    ex:notes "Penilaian pertama IUCN untuk spesies baru ini; juga S31." ;
+    ex:supportedBySource ex:S03 ;
+    ex:verificationStatus "V" .
+
+ex:Assessment_06_Rhinoceros_sondaicus_CR_2020 a ex:IUCNAssessment,
+        owl:NamedIndividual ;
+    rdfs:label "Penilaian IUCN Rhinoceros sondaicus: CR (2020)"@id ;
+    ex:assessedBy ex:Org_IUCN ;
+    ex:assessesTaxon ex:Rhinoceros_sondaicus ;
+    ex:assessmentYear 2020 ;
+    ex:assignsStatus ex:IUCN_CR ;
+    ex:notes "Rujukan: Ellis & Talukdar 2020 (Daftar Merah IUCN)." ;
+    ex:supportedBySource ex:S10 ;
+    ex:verificationStatus "V" .
+
+ex:Assessment_07_Dicerorhinus_sumatrensis_CR_2020 a ex:IUCNAssessment,
+        owl:NamedIndividual ;
+    rdfs:label "Penilaian IUCN Dicerorhinus sumatrensis: CR (2020)"@id ;
+    ex:assessedBy ex:Org_IUCN ;
+    ex:assessesTaxon ex:Dicerorhinus_sumatrensis ;
+    ex:assessmentYear 2020 ;
+    ex:assignsStatus ex:IUCN_CR ;
+    ex:notes "Rujukan IUCN 2020; juga status CR pada S01 (2015)." ;
+    ex:supportedBySource ex:S10 ;
+    ex:verificationStatus "V" .
+
+ex:Assessment_08_Elephas_maximus_sumatranus_EN_undated a ex:IUCNAssessment,
+        owl:NamedIndividual ;
+    rdfs:label "Penilaian IUCN Elephas maximus sumatranus: EN (tahun belum diverifikasi)"@id ;
+    ex:assessedBy ex:Org_IUCN ;
+    ex:assessesTaxon ex:Elephas_maximus_sumatranus ;
+    ex:assignsStatus ex:IUCN_EN ;
+    ex:notes "Status sebelum dinaikkan ke CR." ;
+    ex:supportedBySource ex:S04 ;
+    ex:verificationStatus "V" .
+
+ex:Assessment_09_Elephas_maximus_sumatranus_CR_2011 a ex:IUCNAssessment,
+        owl:NamedIndividual ;
+    rdfs:label "Penilaian IUCN Elephas maximus sumatranus: CR (2011)"@id ;
+    ex:assessedBy ex:Org_IUCN ;
+    ex:assessesTaxon ex:Elephas_maximus_sumatranus ;
+    ex:assessmentYear 2011 ;
+    ex:assignsStatus ex:IUCN_CR ;
+    ex:notes "Dinaikkan EN->CR; diumumkan media Jan 2012. Tahun 2011 dari pengetahuan umum." ;
+    ex:supportedBySource ex:S04 ;
+    ex:verificationStatus "K" .
+
+ex:Assessment_10_Panthera_pardus_melas_CR_undated a ex:IUCNAssessment,
+        owl:NamedIndividual ;
+    rdfs:label "Penilaian IUCN Panthera pardus melas: CR (tahun belum diverifikasi)"@id ;
+    ex:assessedBy ex:Org_IUCN ;
+    ex:assessesTaxon ex:Panthera_pardus_melas ;
+    ex:assignsStatus ex:IUCN_CR ;
+    ex:notes "Disebut berstatus Kritis pada Prospek Warisan Dunia IUCN (Ujung Kulon)." ;
+    ex:supportedBySource ex:S08 ;
+    ex:verificationStatus "V" .
+
+ex:Assessment_11_Leucopsar_rothschildi_CR_1994 a ex:IUCNAssessment,
+        owl:NamedIndividual ;
+    rdfs:label "Penilaian IUCN Leucopsar rothschildi: CR (1994)"@id ;
+    ex:assessedBy ex:Org_IUCN ;
+    ex:assessesTaxon ex:Leucopsar_rothschildi ;
+    ex:assessmentYear 1994 ;
+    ex:assignsStatus ex:IUCN_CR ;
+    ex:notes "Berstatus Kritis sejak 1994 (BirdLife International 2021). Sumber lain (S19) menyebut 1966 - konflik sumber dicatat." ;
+    ex:supportedBySource ex:S17 ;
+    ex:verificationStatus "V" .
+
+ex:Assessment_12_Varanus_komodoensis_VU_1996 a ex:IUCNAssessment,
+        owl:NamedIndividual ;
+    rdfs:label "Penilaian IUCN Varanus komodoensis: VU (1996)"@id ;
+    ex:assessedBy ex:Org_IUCN ;
+    ex:assessesTaxon ex:Varanus_komodoensis ;
+    ex:assessmentYear 1996 ;
+    ex:assignsStatus ex:IUCN_VU ;
+    ex:notes "Penilaian terpublikasi terakhir sebelum 2021." ;
+    ex:supportedBySource ex:S14 ;
+    ex:verificationStatus "V" .
+
+ex:Assessment_13_Varanus_komodoensis_EN_2021 a ex:IUCNAssessment,
+        owl:NamedIndividual ;
+    rdfs:label "Penilaian IUCN Varanus komodoensis: EN (2021)"@id ;
+    ex:assessedBy ex:Org_IUCN ;
+    ex:assessesTaxon ex:Varanus_komodoensis ;
+    ex:assessmentYear 2021 ;
+    ex:assignsStatus ex:IUCN_EN ;
+    ex:notes "Dinaikkan VU->EN karena perubahan iklim & populasi kecil (juga S12)." ;
+    ex:supportedBySource ex:S11 ;
+    ex:verificationStatus "V" .
+
+ex:Assessment_14_Eretmochelys_imbricata_CR_undated a ex:IUCNAssessment,
+        owl:NamedIndividual ;
+    rdfs:label "Penilaian IUCN Eretmochelys imbricata: CR (tahun belum diverifikasi)"@id ;
+    ex:assessedBy ex:Org_IUCN ;
+    ex:assessesTaxon ex:Eretmochelys_imbricata ;
+    ex:assignsStatus ex:IUCN_CR ;
+    ex:notes "Tahun belum diverifikasi; juga S21." ;
+    ex:supportedBySource ex:S20 ;
+    ex:verificationStatus "V" .
+
+ex:Assessment_15_Chelonia_mydas_EN_undated a ex:IUCNAssessment,
+        owl:NamedIndividual ;
+    rdfs:label "Penilaian IUCN Chelonia mydas: EN (tahun belum diverifikasi)"@id ;
+    ex:assessedBy ex:Org_IUCN ;
+    ex:assessesTaxon ex:Chelonia_mydas ;
+    ex:assignsStatus ex:IUCN_EN ;
+    ex:notes "Status global sebelum Oktober 2025." ;
+    ex:supportedBySource ex:S20 ;
+    ex:verificationStatus "V" .
+
+ex:Assessment_16_Chelonia_mydas_LC_2025 a ex:IUCNAssessment,
+        owl:NamedIndividual ;
+    rdfs:label "Penilaian IUCN Chelonia mydas: LC (2025)"@id ;
+    ex:assessedBy ex:Org_IUCN ;
+    ex:assessesTaxon ex:Chelonia_mydas ;
+    ex:assessmentYear 2025 ;
+    ex:assignsStatus ex:IUCN_LC ;
+    ex:notes "Penilaian IUCN Okt 2025: EN -> Least Concern. Contoh status dinamis (penting untuk GraphRAG: jangan memakai status usang)." ;
+    ex:supportedBySource ex:S20 ;
+    ex:verificationStatus "V" .
+
+ex:Assessment_17_Rhincodon_typus_EN_2016 a ex:IUCNAssessment,
+        owl:NamedIndividual ;
+    rdfs:label "Penilaian IUCN Rhincodon typus: EN (2016)"@id ;
+    ex:assessedBy ex:Org_IUCN ;
+    ex:assessesTaxon ex:Rhincodon_typus ;
+    ex:assessmentYear 2016 ;
+    ex:assignsStatus ex:IUCN_EN ;
+    ex:notes "Pierce & Norman 2016 (IUCN)." ;
+    ex:supportedBySource ex:S22 ;
+    ex:verificationStatus "V" .
+
+ex:Assessment_18_Bos_javanicus_EN_undated a ex:IUCNAssessment,
+        owl:NamedIndividual ;
+    rdfs:label "Penilaian IUCN Bos javanicus: EN (tahun belum diverifikasi)"@id ;
+    ex:assessedBy ex:Org_IUCN ;
+    ex:assessesTaxon ex:Bos_javanicus ;
+    ex:assignsStatus ex:IUCN_EN ;
+    ex:notes "Banteng disebut berstatus Genting pada Prospek Warisan Dunia IUCN; tahun belum diverifikasi." ;
+    ex:supportedBySource ex:S08 ;
+    ex:verificationStatus "V" .
+
+ex:Aves a ex:TaxonomicClass,
+        owl:NamedIndividual ;
+    rdfs:label "Aves"@en,
+        "Aves"@id ;
+    ex:scientificName "Aves" ;
+    ex:search_terms "aves",
+        "burung",
+        "unggas" ;
+    ex:taxonomicRank "Class" ;
+    ex:verificationStatus "K" ;
+    owl:sameAs dbr:Bird,
+        wd:Q5113 .
+
+ex:Bos a ex:TaxonomicGenus,
+        owl:NamedIndividual ;
+    rdfs:label "Bos"@en,
+        "Bos"@id ;
+    ex:hasDirectParentTaxon ex:Bovidae ;
+    ex:scientificName "Bos" ;
+    ex:search_terms "bos" ;
+    ex:taxonomicRank "Genus" ;
+    ex:verificationStatus "K" ;
+    owl:sameAs dbr:Bos,
+        wd:Q237993 .
+
+ex:Bovidae a ex:TaxonomicFamily,
+        owl:NamedIndividual ;
+    rdfs:label "Bovidae"@en,
+        "Bovidae"@id ;
+    ex:hasDirectParentTaxon ex:Artiodactyla ;
+    ex:scientificName "Bovidae" ;
+    ex:search_terms "bovidae" ;
+    ex:taxonomicRank "Family" ;
+    ex:verificationStatus "K" ;
+    owl:sameAs dbr:Bovidae,
+        wd:Q25497 .
+
+ex:Carnivora a ex:TaxonomicOrder,
+        owl:NamedIndividual ;
+    rdfs:label "Carnivora"@en,
+        "Carnivora"@id ;
+    ex:hasDirectParentTaxon ex:Mammalia ;
+    ex:scientificName "Carnivora" ;
+    ex:search_terms "carnivora" ;
+    ex:taxonomicRank "Order" ;
+    ex:verificationStatus "K" ;
+    owl:sameAs dbr:Carnivora,
+        wd:Q25306 .
+
+ex:Chelonia a ex:TaxonomicGenus,
+        owl:NamedIndividual ;
+    rdfs:label "Chelonia"@en,
+        "Chelonia"@id ;
+    ex:hasDirectParentTaxon ex:Cheloniidae ;
+    ex:scientificName "Chelonia" ;
+    ex:search_terms "chelonia" ;
+    ex:taxonomicRank "Genus" ;
+    ex:verificationStatus "K" ;
+    owl:sameAs wd:Q14566112 .
+
+ex:Chondrichthyes a ex:TaxonomicClass,
+        owl:NamedIndividual ;
+    rdfs:label "Chondrichthyes"@en,
+        "Chondrichthyes"@id ;
+    ex:scientificName "Chondrichthyes" ;
+    ex:search_terms "chondrichthyes",
+        "hiu dan pari",
+        "ikan bertulang rawan" ;
+    ex:taxonomicRank "Class" ;
+    ex:verificationStatus "K" ;
+    owl:sameAs dbr:Chondrichthyes,
+        wd:Q25371 .
+
+ex:Dicerorhinus a ex:TaxonomicGenus,
+        owl:NamedIndividual ;
+    rdfs:label "Dicerorhinus"@en,
+        "Dicerorhinus"@id ;
+    ex:hasDirectParentTaxon ex:Rhinocerotidae ;
+    ex:scientificName "Dicerorhinus" ;
+    ex:search_terms "dicerorhinus" ;
+    ex:taxonomicRank "Genus" ;
+    ex:verificationStatus "K" ;
+    owl:sameAs dbr:Dicerorhinus,
+        wd:Q534913 .
+
+ex:Elephantidae a ex:TaxonomicFamily,
+        owl:NamedIndividual ;
+    rdfs:label "Elephantidae"@en,
+        "Elephantidae"@id ;
+    ex:hasDirectParentTaxon ex:Proboscidea ;
+    ex:scientificName "Elephantidae" ;
+    ex:search_terms "elephantidae" ;
+    ex:taxonomicRank "Family" ;
+    ex:verificationStatus "K" ;
+    owl:sameAs dbr:Elephantidae,
+        wd:Q2372824 .
+
+ex:Elephas a ex:TaxonomicGenus,
+        owl:NamedIndividual ;
+    rdfs:label "Elephas"@en,
+        "Elephas"@id ;
+    ex:hasDirectParentTaxon ex:Elephantidae ;
+    ex:scientificName "Elephas" ;
+    ex:search_terms "elephas" ;
+    ex:taxonomicRank "Genus" ;
+    ex:verificationStatus "K" ;
+    owl:sameAs dbr:Elephas,
+        wd:Q310746 .
+
+ex:Elephas_maximus a ex:MammalSpecies,
+        owl:NamedIndividual ;
+    rdfs:label "Elephas maximus"@en,
+        "Elephas maximus"@id ;
+    ex:hasDirectParentTaxon ex:Elephas ;
+    ex:scientificName "Elephas maximus" ;
+    ex:search_terms "elephas maximus" ;
+    ex:taxonomicRank "Species" ;
+    ex:verificationStatus "K" ;
+    owl:sameAs dbr:Asian_elephant,
+        wd:Q133006 .
+
+ex:Eretmochelys a ex:TaxonomicGenus,
+        owl:NamedIndividual ;
+    rdfs:label "Eretmochelys"@en,
+        "Eretmochelys"@id ;
+    ex:hasDirectParentTaxon ex:Cheloniidae ;
+    ex:scientificName "Eretmochelys" ;
+    ex:search_terms "eretmochelys" ;
+    ex:taxonomicRank "Genus" ;
+    ex:verificationStatus "K" ;
+    owl:sameAs wd:Q14566111 .
+
+ex:Felidae a ex:TaxonomicFamily,
+        owl:NamedIndividual ;
+    rdfs:label "Felidae"@en,
+        "Felidae"@id ;
+    ex:hasDirectParentTaxon ex:Carnivora ;
+    ex:scientificName "Felidae" ;
+    ex:search_terms "felidae" ;
+    ex:taxonomicRank "Family" ;
+    ex:verificationStatus "K" ;
+    owl:sameAs dbr:Felidae,
+        wd:Q25265 .
+
+ex:Hominidae a ex:TaxonomicFamily,
+        owl:NamedIndividual ;
+    rdfs:label "Hominidae"@en,
+        "Hominidae"@id ;
+    ex:hasDirectParentTaxon ex:Primates ;
+    ex:scientificName "Hominidae" ;
+    ex:search_terms "hominidae" ;
+    ex:taxonomicRank "Family" ;
+    ex:verificationStatus "K" ;
+    owl:sameAs dbr:Hominidae,
+        wd:Q635162 .
+
+ex:IUCN_VU a ex:ThreatenedCategory,
+        owl:NamedIndividual ;
+    rdfs:label "Vulnerable"@en,
+        "Rentan (Vulnerable)"@id ;
+    ex:iucnCode "VU" ;
+    ex:search_terms "rentan",
+        "vu",
+        "vulnerable" ;
+    owl:sameAs dbr:Vulnerable_species,
+        wd:Q278113 .
+
+ex:LegalRec_01_Panthera_tigris_sumatrae_Permen_LHK_P106_2018 a ex:LegalProtectionRecord,
+        owl:NamedIndividual ;
+    rdfs:label "Status hukum (protectedBy) Panthera tigris sumatrae: Permen_LHK_P106_2018"@id ;
+    ex:aboutTaxon ex:Panthera_tigris_sumatrae ;
+    ex:recordedRelationType "protectedBy" ;
+    ex:recordsLegalInstrument ex:Permen_LHK_P106_2018 ;
+    ex:verificationStatus "K" .
+
+ex:LegalRec_02_Pongo_abelii_Permen_LHK_P106_2018 a ex:LegalProtectionRecord,
+        owl:NamedIndividual ;
+    rdfs:label "Status hukum (protectedBy) Pongo abelii: Permen_LHK_P106_2018"@id ;
+    ex:aboutTaxon ex:Pongo_abelii ;
+    ex:recordedRelationType "protectedBy" ;
+    ex:recordsLegalInstrument ex:Permen_LHK_P106_2018 ;
+    ex:verificationStatus "K" .
+
+ex:LegalRec_03_Pongo_pygmaeus_Permen_LHK_P106_2018 a ex:LegalProtectionRecord,
+        owl:NamedIndividual ;
+    rdfs:label "Status hukum (protectedBy) Pongo pygmaeus: Permen_LHK_P106_2018"@id ;
+    ex:aboutTaxon ex:Pongo_pygmaeus ;
+    ex:recordedRelationType "protectedBy" ;
+    ex:recordsLegalInstrument ex:Permen_LHK_P106_2018 ;
+    ex:verificationStatus "K" .
+
+ex:LegalRec_04_Pongo_tapanuliensis_Permen_LHK_P106_2018 a ex:LegalProtectionRecord,
+        owl:NamedIndividual ;
+    rdfs:label "Status hukum (protectedBy) Pongo tapanuliensis: Permen_LHK_P106_2018"@id ;
+    ex:aboutTaxon ex:Pongo_tapanuliensis ;
+    ex:recordedRelationType "protectedBy" ;
+    ex:recordsLegalInstrument ex:Permen_LHK_P106_2018 ;
+    ex:verificationStatus "K" .
+
+ex:LegalRec_05_Rhinoceros_sondaicus_Permen_LHK_P106_2018 a ex:LegalProtectionRecord,
+        owl:NamedIndividual ;
+    rdfs:label "Status hukum (protectedBy) Rhinoceros sondaicus: Permen_LHK_P106_2018"@id ;
+    ex:aboutTaxon ex:Rhinoceros_sondaicus ;
+    ex:recordedRelationType "protectedBy" ;
+    ex:recordsLegalInstrument ex:Permen_LHK_P106_2018 ;
+    ex:verificationStatus "K" .
+
+ex:LegalRec_06_Dicerorhinus_sumatrensis_Permen_LHK_P106_2018 a ex:LegalProtectionRecord,
+        owl:NamedIndividual ;
+    rdfs:label "Status hukum (protectedBy) Dicerorhinus sumatrensis: Permen_LHK_P106_2018"@id ;
+    ex:aboutTaxon ex:Dicerorhinus_sumatrensis ;
+    ex:recordedRelationType "protectedBy" ;
+    ex:recordsLegalInstrument ex:Permen_LHK_P106_2018 ;
+    ex:verificationStatus "K" .
+
+ex:LegalRec_07_Elephas_maximus_sumatranus_Permen_LHK_P106_2018 a ex:LegalProtectionRecord,
+        owl:NamedIndividual ;
+    rdfs:label "Status hukum (protectedBy) Elephas maximus sumatranus: Permen_LHK_P106_2018"@id ;
+    ex:aboutTaxon ex:Elephas_maximus_sumatranus ;
+    ex:recordedRelationType "protectedBy" ;
+    ex:recordsLegalInstrument ex:Permen_LHK_P106_2018 ;
+    ex:supportedBySource ex:S29 ;
+    ex:verificationStatus "V" .
+
+ex:LegalRec_08_Panthera_pardus_melas_Permen_LHK_P106_2018 a ex:LegalProtectionRecord,
+        owl:NamedIndividual ;
+    rdfs:label "Status hukum (protectedBy) Panthera pardus melas: Permen_LHK_P106_2018"@id ;
+    ex:aboutTaxon ex:Panthera_pardus_melas ;
+    ex:recordedRelationType "protectedBy" ;
+    ex:recordsLegalInstrument ex:Permen_LHK_P106_2018 ;
+    ex:verificationStatus "K" .
+
+ex:LegalRec_09_Leucopsar_rothschildi_Permen_LHK_P106_2018 a ex:LegalProtectionRecord,
+        owl:NamedIndividual ;
+    rdfs:label "Status hukum (protectedBy) Leucopsar rothschildi: Permen_LHK_P106_2018"@id ;
+    ex:aboutTaxon ex:Leucopsar_rothschildi ;
+    ex:recordedRelationType "protectedBy" ;
+    ex:recordsLegalInstrument ex:Permen_LHK_P106_2018 ;
+    ex:verificationStatus "K" .
+
+ex:LegalRec_10_Varanus_komodoensis_Permen_LHK_P106_2018 a ex:LegalProtectionRecord,
+        owl:NamedIndividual ;
+    rdfs:label "Status hukum (protectedBy) Varanus komodoensis: Permen_LHK_P106_2018"@id ;
+    ex:aboutTaxon ex:Varanus_komodoensis ;
+    ex:recordedRelationType "protectedBy" ;
+    ex:recordsLegalInstrument ex:Permen_LHK_P106_2018 ;
+    ex:verificationStatus "K" .
+
+ex:LegalRec_11_Eretmochelys_imbricata_Permen_LHK_P106_2018 a ex:LegalProtectionRecord,
+        owl:NamedIndividual ;
+    rdfs:label "Status hukum (protectedBy) Eretmochelys imbricata: Permen_LHK_P106_2018"@id ;
+    ex:aboutTaxon ex:Eretmochelys_imbricata ;
+    ex:recordedRelationType "protectedBy" ;
+    ex:recordsLegalInstrument ex:Permen_LHK_P106_2018 ;
+    ex:verificationStatus "K" .
+
+ex:LegalRec_12_Chelonia_mydas_Permen_LHK_P106_2018 a ex:LegalProtectionRecord,
+        owl:NamedIndividual ;
+    rdfs:label "Status hukum (protectedBy) Chelonia mydas: Permen_LHK_P106_2018"@id ;
+    ex:aboutTaxon ex:Chelonia_mydas ;
+    ex:recordedRelationType "protectedBy" ;
+    ex:recordsLegalInstrument ex:Permen_LHK_P106_2018 ;
+    ex:supportedBySource ex:S45 ;
+    ex:verificationStatus "V" .
+
+ex:LegalRec_13_Bos_javanicus_Permen_LHK_P106_2018 a ex:LegalProtectionRecord,
+        owl:NamedIndividual ;
+    rdfs:label "Status hukum (protectedBy) Bos javanicus: Permen_LHK_P106_2018"@id ;
+    ex:aboutTaxon ex:Bos_javanicus ;
+    ex:recordedRelationType "protectedBy" ;
+    ex:recordsLegalInstrument ex:Permen_LHK_P106_2018 ;
+    ex:supportedBySource ex:S44 ;
+    ex:verificationStatus "K" .
+
+ex:LegalRec_14_Rhincodon_typus_Kepmen_KP_18_2013 a ex:LegalProtectionRecord,
+        owl:NamedIndividual ;
+    rdfs:label "Status hukum (protectedBy) Rhincodon typus: Kepmen_KP_18_2013"@id ;
+    ex:aboutTaxon ex:Rhincodon_typus ;
+    ex:recordedRelationType "protectedBy" ;
+    ex:recordsLegalInstrument ex:Kepmen_KP_18_2013 ;
+    ex:verificationStatus "K" .
+
+ex:LegalRec_15_Leucopsar_rothschildi_Appendix_I a ex:LegalProtectionRecord,
+        owl:NamedIndividual ;
+    rdfs:label "Status hukum (listedInCITES) Leucopsar rothschildi: Appendix I"@id ;
+    ex:aboutTaxon ex:Leucopsar_rothschildi ;
+    ex:recordedRelationType "listedInCITES" ;
+    ex:recordsCITESAppendix ex:CITES_Appendix_I ;
+    ex:supportedBySource ex:S19 ;
+    ex:verificationStatus "V" .
+
+ex:LegalRec_16_Rhinoceros_sondaicus_Appendix_I a ex:LegalProtectionRecord,
+        owl:NamedIndividual ;
+    rdfs:label "Status hukum (listedInCITES) Rhinoceros sondaicus: Appendix I"@id ;
+    ex:aboutTaxon ex:Rhinoceros_sondaicus ;
+    ex:recordedRelationType "listedInCITES" ;
+    ex:recordsCITESAppendix ex:CITES_Appendix_I ;
+    ex:supportedBySource ex:S34 ;
+    ex:verificationStatus "V" .
+
+ex:LegalRec_17_Dicerorhinus_sumatrensis_Appendix_I a ex:LegalProtectionRecord,
+        owl:NamedIndividual ;
+    rdfs:label "Status hukum (listedInCITES) Dicerorhinus sumatrensis: Appendix I"@id ;
+    ex:aboutTaxon ex:Dicerorhinus_sumatrensis ;
+    ex:recordedRelationType "listedInCITES" ;
+    ex:recordsCITESAppendix ex:CITES_Appendix_I ;
+    ex:verificationStatus "K" .
+
+ex:LegalRec_18_Panthera_tigris_sumatrae_Appendix_I a ex:LegalProtectionRecord,
+        owl:NamedIndividual ;
+    rdfs:label "Status hukum (listedInCITES) Panthera tigris sumatrae: Appendix I"@id ;
+    ex:aboutTaxon ex:Panthera_tigris_sumatrae ;
+    ex:recordedRelationType "listedInCITES" ;
+    ex:recordsCITESAppendix ex:CITES_Appendix_I ;
+    ex:verificationStatus "K" .
+
+ex:LegalRec_19_Pongo_abelii_Appendix_I a ex:LegalProtectionRecord,
+        owl:NamedIndividual ;
+    rdfs:label "Status hukum (listedInCITES) Pongo abelii: Appendix I"@id ;
+    ex:aboutTaxon ex:Pongo_abelii ;
+    ex:recordedRelationType "listedInCITES" ;
+    ex:recordsCITESAppendix ex:CITES_Appendix_I ;
+    ex:verificationStatus "K" .
+
+ex:LegalRec_20_Pongo_pygmaeus_Appendix_I a ex:LegalProtectionRecord,
+        owl:NamedIndividual ;
+    rdfs:label "Status hukum (listedInCITES) Pongo pygmaeus: Appendix I"@id ;
+    ex:aboutTaxon ex:Pongo_pygmaeus ;
+    ex:recordedRelationType "listedInCITES" ;
+    ex:recordsCITESAppendix ex:CITES_Appendix_I ;
+    ex:verificationStatus "K" .
+
+ex:LegalRec_21_Pongo_tapanuliensis_Appendix_I a ex:LegalProtectionRecord,
+        owl:NamedIndividual ;
+    rdfs:label "Status hukum (listedInCITES) Pongo tapanuliensis: Appendix I"@id ;
+    ex:aboutTaxon ex:Pongo_tapanuliensis ;
+    ex:recordedRelationType "listedInCITES" ;
+    ex:recordsCITESAppendix ex:CITES_Appendix_I ;
+    ex:verificationStatus "K" .
+
+ex:LegalRec_22_Elephas_maximus_sumatranus_Appendix_I a ex:LegalProtectionRecord,
+        owl:NamedIndividual ;
+    rdfs:label "Status hukum (listedInCITES) Elephas maximus sumatranus: Appendix I"@id ;
+    ex:aboutTaxon ex:Elephas_maximus_sumatranus ;
+    ex:recordedRelationType "listedInCITES" ;
+    ex:recordsCITESAppendix ex:CITES_Appendix_I ;
+    ex:verificationStatus "K" .
+
+ex:LegalRec_23_Panthera_pardus_melas_Appendix_I a ex:LegalProtectionRecord,
+        owl:NamedIndividual ;
+    rdfs:label "Status hukum (listedInCITES) Panthera pardus melas: Appendix I"@id ;
+    ex:aboutTaxon ex:Panthera_pardus_melas ;
+    ex:recordedRelationType "listedInCITES" ;
+    ex:recordsCITESAppendix ex:CITES_Appendix_I ;
+    ex:verificationStatus "K" .
+
+ex:LegalRec_24_Varanus_komodoensis_Appendix_I a ex:LegalProtectionRecord,
+        owl:NamedIndividual ;
+    rdfs:label "Status hukum (listedInCITES) Varanus komodoensis: Appendix I"@id ;
+    ex:aboutTaxon ex:Varanus_komodoensis ;
+    ex:recordedRelationType "listedInCITES" ;
+    ex:recordsCITESAppendix ex:CITES_Appendix_I ;
+    ex:verificationStatus "K" .
+
+ex:LegalRec_25_Eretmochelys_imbricata_Appendix_I a ex:LegalProtectionRecord,
+        owl:NamedIndividual ;
+    rdfs:label "Status hukum (listedInCITES) Eretmochelys imbricata: Appendix I"@id ;
+    ex:aboutTaxon ex:Eretmochelys_imbricata ;
+    ex:recordedRelationType "listedInCITES" ;
+    ex:recordsCITESAppendix ex:CITES_Appendix_I ;
+    ex:verificationStatus "K" .
+
+ex:LegalRec_26_Chelonia_mydas_Appendix_I a ex:LegalProtectionRecord,
+        owl:NamedIndividual ;
+    rdfs:label "Status hukum (listedInCITES) Chelonia mydas: Appendix I"@id ;
+    ex:aboutTaxon ex:Chelonia_mydas ;
+    ex:recordedRelationType "listedInCITES" ;
+    ex:recordsCITESAppendix ex:CITES_Appendix_I ;
+    ex:verificationStatus "K" .
+
+ex:LegalRec_27_Rhincodon_typus_Appendix_II a ex:LegalProtectionRecord,
+        owl:NamedIndividual ;
+    rdfs:label "Status hukum (listedInCITES) Rhincodon typus: Appendix II"@id ;
+    ex:aboutTaxon ex:Rhincodon_typus ;
+    ex:recordedRelationType "listedInCITES" ;
+    ex:recordsCITESAppendix ex:CITES_Appendix_II ;
+    ex:verificationStatus "K" .
+
+ex:Leucopsar a ex:TaxonomicGenus,
+        owl:NamedIndividual ;
+    rdfs:label "Leucopsar"@en,
+        "Leucopsar"@id ;
+    ex:hasDirectParentTaxon ex:Sturnidae ;
+    ex:scientificName "Leucopsar" ;
+    ex:search_terms "leucopsar" ;
+    ex:taxonomicRank "Genus" ;
+    ex:verificationStatus "K" ;
+    owl:sameAs wd:Q10785968 .
+
+ex:NLP_Assess_DOC_01_01_6613a70f_Rhinoceros_sondaicus_IUCN_CR a ex:IUCNAssessment,
+        owl:NamedIndividual ;
+    rdfs:label "Ekstraksi status IUCN Rhinoceros_sondaicus: IUCN_CR"@id ;
+    ex:assessesTaxon ex:Rhinoceros_sondaicus ;
+    ex:assignsStatus ex:IUCN_CR ;
+    ex:supportedBySource ex:S06 ;
+    ex:verificationStatus "K" .
+
+ex:NLP_Assess_DOC_03_03_f20dcce3_Leucopsar_rothschildi_IUCN_CR a ex:IUCNAssessment,
+        owl:NamedIndividual ;
+    rdfs:label "Ekstraksi status IUCN Leucopsar_rothschildi: IUCN_CR"@id ;
+    ex:assessesTaxon ex:Leucopsar_rothschildi ;
+    ex:assignsStatus ex:IUCN_CR ;
+    ex:supportedBySource ex:S15 ;
+    ex:verificationStatus "K" .
+
+ex:NLP_Assess_DOC_04_02_95290e91_Varanus_komodoensis_IUCN_EN a ex:IUCNAssessment,
+        owl:NamedIndividual ;
+    rdfs:label "Ekstraksi status IUCN Varanus_komodoensis: IUCN_EN"@id ;
+    ex:assessesTaxon ex:Varanus_komodoensis ;
+    ex:assignsStatus ex:IUCN_EN ;
+    ex:supportedBySource ex:S11 ;
+    ex:verificationStatus "K" .
+
+ex:NLP_Assess_DOC_06_02_1bf27b97_Eretmochelys_imbricata_IUCN_CR a ex:IUCNAssessment,
+        owl:NamedIndividual ;
+    rdfs:label "Ekstraksi status IUCN Eretmochelys_imbricata: IUCN_CR"@id ;
+    ex:assessesTaxon ex:Eretmochelys_imbricata ;
+    ex:assignsStatus ex:IUCN_CR ;
+    ex:supportedBySource ex:S20 ;
+    ex:verificationStatus "K" .
+
+ex:NLP_Assess_DOC_06_05_2e67220c_Chelonia_mydas_IUCN_LC a ex:IUCNAssessment,
+        owl:NamedIndividual ;
+    rdfs:label "Ekstraksi status IUCN Chelonia_mydas: IUCN_LC"@id ;
+    ex:assessesTaxon ex:Chelonia_mydas ;
+    ex:assignsStatus ex:IUCN_LC ;
+    ex:supportedBySource ex:S20 ;
+    ex:verificationStatus "K" .
+
+ex:NLP_Assess_DOC_07_03_538a08d5_Pongo_tapanuliensis_IUCN_CR a ex:IUCNAssessment,
+        owl:NamedIndividual ;
+    rdfs:label "Ekstraksi status IUCN Pongo_tapanuliensis: IUCN_CR"@id ;
+    ex:assessesTaxon ex:Pongo_tapanuliensis ;
+    ex:assignsStatus ex:IUCN_CR ;
+    ex:supportedBySource ex:S02 ;
+    ex:verificationStatus "K" .
+
+ex:NLP_Assess_DOC_10_02_3cee2cc1_Panthera_pardus_melas_IUCN_CR a ex:IUCNAssessment,
+        owl:NamedIndividual ;
+    rdfs:label "Ekstraksi status IUCN Panthera_pardus_melas: IUCN_CR"@id ;
+    ex:assessesTaxon ex:Panthera_pardus_melas ;
+    ex:assignsStatus ex:IUCN_CR ;
+    ex:supportedBySource ex:S44 ;
+    ex:verificationStatus "K" .
+
+ex:NLP_Assess_DOC_10_03_cb1c4d0e_Bos_javanicus_IUCN_EN a ex:IUCNAssessment,
+        owl:NamedIndividual ;
+    rdfs:label "Ekstraksi status IUCN Bos_javanicus: IUCN_EN"@id ;
+    ex:assessesTaxon ex:Bos_javanicus ;
+    ex:assignsStatus ex:IUCN_EN ;
+    ex:supportedBySource ex:S44 ;
+    ex:verificationStatus "K" .
+
+ex:NLP_LegalRec_DOC_01_04_b31bbd62_Rhinoceros_sondaicus_UU_5_1990 a ex:LegalProtectionRecord,
+        owl:NamedIndividual ;
+    rdfs:label "Ekstraksi status hukum Rhinoceros_sondaicus: UU_5_1990"@id ;
+    ex:aboutTaxon ex:Rhinoceros_sondaicus ;
+    ex:recordedRelationType "protectedBy" ;
+    ex:recordsLegalInstrument ex:UU_5_1990 ;
+    ex:supportedBySource ex:S06 ;
+    ex:verificationStatus "K" .
+
+ex:NLP_LegalRec_DOC_01_05_b31bbd62_Rhinoceros_sondaicus_Permen_LHK_P106_2018 a ex:LegalProtectionRecord,
+        owl:NamedIndividual ;
+    rdfs:label "Ekstraksi status hukum Rhinoceros_sondaicus: Permen_LHK_P106_2018"@id ;
+    ex:aboutTaxon ex:Rhinoceros_sondaicus ;
+    ex:recordedRelationType "protectedBy" ;
+    ex:recordsLegalInstrument ex:Permen_LHK_P106_2018 ;
+    ex:supportedBySource ex:S06 ;
+    ex:verificationStatus "K" .
+
+ex:NLP_LegalRec_DOC_02_06_e7b4b478_Pongo_abelii_CITES_Appendix_I a ex:LegalProtectionRecord,
+        owl:NamedIndividual ;
+    rdfs:label "Ekstraksi status hukum Pongo_abelii: CITES_Appendix_I"@id ;
+    ex:aboutTaxon ex:Pongo_abelii ;
+    ex:recordedRelationType "listedInCITES" ;
+    ex:recordsCITESAppendix ex:CITES_Appendix_I ;
+    ex:supportedBySource ex:S42 ;
+    ex:verificationStatus "K" .
+
+ex:NLP_LegalRec_DOC_05_05_d80a408b_Rhincodon_typus_Kepmen_KP_18_2013 a ex:LegalProtectionRecord,
+        owl:NamedIndividual ;
+    rdfs:label "Ekstraksi status hukum Rhincodon_typus: Kepmen_KP_18_2013"@id ;
+    ex:aboutTaxon ex:Rhincodon_typus ;
+    ex:recordedRelationType "protectedBy" ;
+    ex:recordsLegalInstrument ex:Kepmen_KP_18_2013 ;
+    ex:supportedBySource ex:S23 ;
+    ex:verificationStatus "K" .
+
+ex:NLP_LegalRec_DOC_06_06_2e67220c_Chelonia_mydas_PP_7_1999 a ex:LegalProtectionRecord,
+        owl:NamedIndividual ;
+    rdfs:label "Ekstraksi status hukum Chelonia_mydas: PP_7_1999"@id ;
+    ex:aboutTaxon ex:Chelonia_mydas ;
+    ex:recordedRelationType "protectedBy" ;
+    ex:recordsLegalInstrument ex:PP_7_1999 ;
+    ex:supportedBySource ex:S20 ;
+    ex:verificationStatus "K" .
+
+ex:NLP_LegalRec_DOC_10_06_cb1c4d0e_Bos_javanicus_UU_32_2024 a ex:LegalProtectionRecord,
+        owl:NamedIndividual ;
+    rdfs:label "Ekstraksi status hukum Bos_javanicus: UU_32_2024"@id ;
+    ex:aboutTaxon ex:Bos_javanicus ;
+    ex:recordedRelationType "protectedBy" ;
+    ex:recordsLegalInstrument ex:UU_32_2024 ;
+    ex:supportedBySource ex:S44 ;
+    ex:verificationStatus "K" .
+
+ex:NLP_Occurrence_DOC_01_03_b31bbd62_Rhinoceros_sondaicus_TN_Ujung_Kulon a ex:OccurrenceRecord,
+        owl:NamedIndividual ;
+    rdfs:label "Ekstraksi keberadaan Rhinoceros_sondaicus di TN_Ujung_Kulon"@id ;
+    ex:aboutTaxon ex:Rhinoceros_sondaicus ;
+    ex:recordedRelationType "occursIn" ;
+    ex:recordsProtectedArea ex:TN_Ujung_Kulon ;
+    ex:supportedBySource ex:S06 ;
+    ex:verificationStatus "K" .
+
+ex:NLP_Occurrence_DOC_02_03_e7b4b478_Pongo_abelii_TN_Gunung_Leuser a ex:OccurrenceRecord,
+        owl:NamedIndividual ;
+    rdfs:label "Ekstraksi keberadaan Pongo_abelii di TN_Gunung_Leuser"@id ;
+    ex:aboutTaxon ex:Pongo_abelii ;
+    ex:recordedRelationType "occursIn" ;
+    ex:recordsProtectedArea ex:TN_Gunung_Leuser ;
+    ex:supportedBySource ex:S42 ;
+    ex:verificationStatus "K" .
+
+ex:NLP_Occurrence_DOC_04_01_95290e91_Varanus_komodoensis_TN_Komodo a ex:OccurrenceRecord,
+        owl:NamedIndividual ;
+    rdfs:label "Ekstraksi keberadaan Varanus_komodoensis di TN_Komodo"@id ;
+    ex:aboutTaxon ex:Varanus_komodoensis ;
+    ex:recordedRelationType "occursIn" ;
+    ex:recordsProtectedArea ex:TN_Komodo ;
+    ex:supportedBySource ex:S11 ;
+    ex:verificationStatus "K" .
+
+ex:NLP_Occurrence_DOC_05_01_4008ca9d_Rhincodon_typus_KKP_Kaimana a ex:OccurrenceRecord,
+        owl:NamedIndividual ;
+    rdfs:label "Ekstraksi keberadaan Rhincodon_typus di KKP_Kaimana"@id ;
+    ex:aboutTaxon ex:Rhincodon_typus ;
+    ex:recordedRelationType "occursIn" ;
+    ex:recordsProtectedArea ex:KKP_Kaimana ;
+    ex:supportedBySource ex:S23 ;
+    ex:verificationStatus "K" .
+
+ex:NLP_Occurrence_DOC_05_02_4008ca9d_Rhincodon_typus_KKP_Raja_Ampat a ex:OccurrenceRecord,
+        owl:NamedIndividual ;
+    rdfs:label "Ekstraksi keberadaan Rhincodon_typus di KKP_Raja_Ampat"@id ;
+    ex:aboutTaxon ex:Rhincodon_typus ;
+    ex:recordedRelationType "occursIn" ;
+    ex:recordsProtectedArea ex:KKP_Raja_Ampat ;
+    ex:supportedBySource ex:S23 ;
+    ex:verificationStatus "K" .
+
+ex:NLP_Occurrence_DOC_06_01_1bf27b97_Eretmochelys_imbricata_KKP_Raja_Ampat a ex:OccurrenceRecord,
+        owl:NamedIndividual ;
+    rdfs:label "Ekstraksi keberadaan Eretmochelys_imbricata di KKP_Raja_Ampat"@id ;
+    ex:aboutTaxon ex:Eretmochelys_imbricata ;
+    ex:recordedRelationType "occursIn" ;
+    ex:recordsProtectedArea ex:KKP_Raja_Ampat ;
+    ex:supportedBySource ex:S20 ;
+    ex:verificationStatus "K" .
+
+ex:NLP_Occurrence_DOC_08_01_b304cf23_Elephas_maximus_sumatranus_TN_Bukit_Barisan_Selatan a ex:OccurrenceRecord,
+        owl:NamedIndividual ;
+    rdfs:label "Ekstraksi keberadaan Elephas_maximus_sumatranus di TN_Bukit_Barisan_Selatan"@id ;
+    ex:aboutTaxon ex:Elephas_maximus_sumatranus ;
+    ex:recordedRelationType "occursIn" ;
+    ex:recordsProtectedArea ex:TN_Bukit_Barisan_Selatan ;
+    ex:supportedBySource ex:S04 ;
+    ex:verificationStatus "K" .
+
+ex:NLP_Occurrence_DOC_09_01_a8f14845_Dicerorhinus_sumatrensis_TN_Gunung_Leuser a ex:OccurrenceRecord,
+        owl:NamedIndividual ;
+    rdfs:label "Ekstraksi keberadaan Dicerorhinus_sumatrensis di TN_Gunung_Leuser"@id ;
+    ex:aboutTaxon ex:Dicerorhinus_sumatrensis ;
+    ex:recordedRelationType "occursIn" ;
+    ex:recordsProtectedArea ex:TN_Gunung_Leuser ;
+    ex:supportedBySource ex:S01 ;
+    ex:verificationStatus "K" .
+
+ex:NLP_Occurrence_DOC_10_01_3cee2cc1_Panthera_pardus_melas_TN_Ujung_Kulon a ex:OccurrenceRecord,
+        owl:NamedIndividual ;
+    rdfs:label "Ekstraksi keberadaan Panthera_pardus_melas di TN_Ujung_Kulon"@id ;
+    ex:aboutTaxon ex:Panthera_pardus_melas ;
+    ex:recordedRelationType "occursIn" ;
+    ex:recordsProtectedArea ex:TN_Ujung_Kulon ;
+    ex:supportedBySource ex:S44 ;
+    ex:verificationStatus "K" .
+
+ex:NLP_Occurrence_DOC_12_01_5b5b1e14_Eretmochelys_imbricata_KKP_Raja_Ampat a ex:OccurrenceRecord,
+        owl:NamedIndividual ;
+    rdfs:label "Ekstraksi keberadaan Eretmochelys_imbricata di KKP_Raja_Ampat"@id ;
+    ex:aboutTaxon ex:Eretmochelys_imbricata ;
+    ex:recordedRelationType "occursIn" ;
+    ex:recordsProtectedArea ex:KKP_Raja_Ampat ;
+    ex:supportedBySource ex:S23 ;
+    ex:verificationStatus "K" .
+
+ex:NLP_ThreatRec_DOC_01_02_6613a70f_Rhinoceros_sondaicus_Threat_Poaching a ex:ThreatRecord,
+        owl:NamedIndividual ;
+    rdfs:label "Ekstraksi ancaman Threat_Poaching pada Rhinoceros_sondaicus"@id ;
+    ex:aboutTaxon ex:Rhinoceros_sondaicus ;
+    ex:recordedRelationType "threatenedBy" ;
+    ex:recordsThreat ex:Threat_Poaching ;
+    ex:supportedBySource ex:S06 ;
+    ex:verificationStatus "K" .
+
+ex:NLP_ThreatRec_DOC_02_01_7f1fd65c_Panthera_tigris_sumatrae_Threat_HabitatLoss a ex:ThreatRecord,
+        owl:NamedIndividual ;
+    rdfs:label "Ekstraksi ancaman Threat_HabitatLoss pada Panthera_tigris_sumatrae"@id ;
+    ex:aboutTaxon ex:Panthera_tigris_sumatrae ;
+    ex:recordedRelationType "threatenedBy" ;
+    ex:recordsThreat ex:Threat_HabitatLoss ;
+    ex:supportedBySource ex:S42 ;
+    ex:verificationStatus "K" .
+
+ex:NLP_ThreatRec_DOC_02_02_7f1fd65c_Panthera_tigris_sumatrae_Threat_Poaching a ex:ThreatRecord,
+        owl:NamedIndividual ;
+    rdfs:label "Ekstraksi ancaman Threat_Poaching pada Panthera_tigris_sumatrae"@id ;
+    ex:aboutTaxon ex:Panthera_tigris_sumatrae ;
+    ex:recordedRelationType "threatenedBy" ;
+    ex:recordsThreat ex:Threat_Poaching ;
+    ex:supportedBySource ex:S42 ;
+    ex:verificationStatus "K" .
+
+ex:NLP_ThreatRec_DOC_02_04_e7b4b478_Pongo_abelii_Threat_HabitatLoss a ex:ThreatRecord,
+        owl:NamedIndividual ;
+    rdfs:label "Ekstraksi ancaman Threat_HabitatLoss pada Pongo_abelii"@id ;
+    ex:aboutTaxon ex:Pongo_abelii ;
+    ex:recordedRelationType "threatenedBy" ;
+    ex:recordsThreat ex:Threat_HabitatLoss ;
+    ex:supportedBySource ex:S42 ;
+    ex:verificationStatus "K" .
+
+ex:NLP_ThreatRec_DOC_02_05_e7b4b478_Pongo_abelii_Threat_IllegalTrade a ex:ThreatRecord,
+        owl:NamedIndividual ;
+    rdfs:label "Ekstraksi ancaman Threat_IllegalTrade pada Pongo_abelii"@id ;
+    ex:aboutTaxon ex:Pongo_abelii ;
+    ex:recordedRelationType "threatenedBy" ;
+    ex:recordsThreat ex:Threat_IllegalTrade ;
+    ex:supportedBySource ex:S42 ;
+    ex:verificationStatus "K" .
+
+ex:NLP_ThreatRec_DOC_03_01_f20dcce3_Leucopsar_rothschildi_Threat_IllegalTrade a ex:ThreatRecord,
+        owl:NamedIndividual ;
+    rdfs:label "Ekstraksi ancaman Threat_IllegalTrade pada Leucopsar_rothschildi"@id ;
+    ex:aboutTaxon ex:Leucopsar_rothschildi ;
+    ex:recordedRelationType "threatenedBy" ;
+    ex:recordsThreat ex:Threat_IllegalTrade ;
+    ex:supportedBySource ex:S15 ;
+    ex:verificationStatus "K" .
+
+ex:NLP_ThreatRec_DOC_03_02_f20dcce3_Leucopsar_rothschildi_Threat_SmallPop a ex:ThreatRecord,
+        owl:NamedIndividual ;
+    rdfs:label "Ekstraksi ancaman Threat_SmallPop pada Leucopsar_rothschildi"@id ;
+    ex:aboutTaxon ex:Leucopsar_rothschildi ;
+    ex:recordedRelationType "threatenedBy" ;
+    ex:recordsThreat ex:Threat_SmallPop ;
+    ex:supportedBySource ex:S15 ;
+    ex:verificationStatus "K" .
+
+ex:NLP_ThreatRec_DOC_04_03_ba51d3e6_Varanus_komodoensis_Threat_Climate a ex:ThreatRecord,
+        owl:NamedIndividual ;
+    rdfs:label "Ekstraksi ancaman Threat_Climate pada Varanus_komodoensis"@id ;
+    ex:aboutTaxon ex:Varanus_komodoensis ;
+    ex:recordedRelationType "threatenedBy" ;
+    ex:recordsThreat ex:Threat_Climate ;
+    ex:supportedBySource ex:S11 ;
+    ex:verificationStatus "K" .
+
+ex:NLP_ThreatRec_DOC_05_03_d80a408b_Rhincodon_typus_Threat_Overfishing a ex:ThreatRecord,
+        owl:NamedIndividual ;
+    rdfs:label "Ekstraksi ancaman Threat_Overfishing pada Rhincodon_typus"@id ;
+    ex:aboutTaxon ex:Rhincodon_typus ;
+    ex:recordedRelationType "threatenedBy" ;
+    ex:recordsThreat ex:Threat_Overfishing ;
+    ex:supportedBySource ex:S23 ;
+    ex:verificationStatus "K" .
+
+ex:NLP_ThreatRec_DOC_05_04_d80a408b_Rhincodon_typus_Threat_MarinePollution a ex:ThreatRecord,
+        owl:NamedIndividual ;
+    rdfs:label "Ekstraksi ancaman Threat_MarinePollution pada Rhincodon_typus"@id ;
+    ex:aboutTaxon ex:Rhincodon_typus ;
+    ex:recordedRelationType "threatenedBy" ;
+    ex:recordsThreat ex:Threat_MarinePollution ;
+    ex:supportedBySource ex:S23 ;
+    ex:verificationStatus "K" .
+
+ex:NLP_ThreatRec_DOC_06_03_1bf27b97_Eretmochelys_imbricata_Threat_MarinePollution a ex:ThreatRecord,
+        owl:NamedIndividual ;
+    rdfs:label "Ekstraksi ancaman Threat_MarinePollution pada Eretmochelys_imbricata"@id ;
+    ex:aboutTaxon ex:Eretmochelys_imbricata ;
+    ex:recordedRelationType "threatenedBy" ;
+    ex:recordsThreat ex:Threat_MarinePollution ;
+    ex:supportedBySource ex:S20 ;
+    ex:verificationStatus "K" .
+
+ex:NLP_ThreatRec_DOC_06_04_1bf27b97_Eretmochelys_imbricata_Threat_Poaching a ex:ThreatRecord,
+        owl:NamedIndividual ;
+    rdfs:label "Ekstraksi ancaman Threat_Poaching pada Eretmochelys_imbricata"@id ;
+    ex:aboutTaxon ex:Eretmochelys_imbricata ;
+    ex:recordedRelationType "threatenedBy" ;
+    ex:recordsThreat ex:Threat_Poaching ;
+    ex:supportedBySource ex:S20 ;
+    ex:verificationStatus "K" .
+
+ex:NLP_ThreatRec_DOC_07_01_ad2d82d6_Pongo_pygmaeus_Threat_HabitatLoss a ex:ThreatRecord,
+        owl:NamedIndividual ;
+    rdfs:label "Ekstraksi ancaman Threat_HabitatLoss pada Pongo_pygmaeus"@id ;
+    ex:aboutTaxon ex:Pongo_pygmaeus ;
+    ex:recordedRelationType "threatenedBy" ;
+    ex:recordsThreat ex:Threat_HabitatLoss ;
+    ex:supportedBySource ex:S02 ;
+    ex:verificationStatus "K" .
+
+ex:NLP_ThreatRec_DOC_07_02_ad2d82d6_Pongo_pygmaeus_Threat_Poaching a ex:ThreatRecord,
+        owl:NamedIndividual ;
+    rdfs:label "Ekstraksi ancaman Threat_Poaching pada Pongo_pygmaeus"@id ;
+    ex:aboutTaxon ex:Pongo_pygmaeus ;
+    ex:recordedRelationType "threatenedBy" ;
+    ex:recordsThreat ex:Threat_Poaching ;
+    ex:supportedBySource ex:S02 ;
+    ex:verificationStatus "K" .
+
+ex:NLP_ThreatRec_DOC_07_04_538a08d5_Pongo_tapanuliensis_Threat_Infrastructure a ex:ThreatRecord,
+        owl:NamedIndividual ;
+    rdfs:label "Ekstraksi ancaman Threat_Infrastructure pada Pongo_tapanuliensis"@id ;
+    ex:aboutTaxon ex:Pongo_tapanuliensis ;
+    ex:recordedRelationType "threatenedBy" ;
+    ex:recordsThreat ex:Threat_Infrastructure ;
+    ex:supportedBySource ex:S02 ;
+    ex:verificationStatus "K" .
+
+ex:NLP_ThreatRec_DOC_07_05_538a08d5_Pongo_tapanuliensis_Threat_SmallPop a ex:ThreatRecord,
+        owl:NamedIndividual ;
+    rdfs:label "Ekstraksi ancaman Threat_SmallPop pada Pongo_tapanuliensis"@id ;
+    ex:aboutTaxon ex:Pongo_tapanuliensis ;
+    ex:recordedRelationType "threatenedBy" ;
+    ex:recordsThreat ex:Threat_SmallPop ;
+    ex:supportedBySource ex:S02 ;
+    ex:verificationStatus "K" .
+
+ex:NLP_ThreatRec_DOC_09_02_2fea5aa5_Dicerorhinus_sumatrensis_Threat_SmallPop a ex:ThreatRecord,
+        owl:NamedIndividual ;
+    rdfs:label "Ekstraksi ancaman Threat_SmallPop pada Dicerorhinus_sumatrensis"@id ;
+    ex:aboutTaxon ex:Dicerorhinus_sumatrensis ;
+    ex:recordedRelationType "threatenedBy" ;
+    ex:recordsThreat ex:Threat_SmallPop ;
+    ex:supportedBySource ex:S01 ;
+    ex:verificationStatus "K" .
+
+ex:NLP_ThreatRec_DOC_10_04_cb1c4d0e_Bos_javanicus_Threat_Poaching a ex:ThreatRecord,
+        owl:NamedIndividual ;
+    rdfs:label "Ekstraksi ancaman Threat_Poaching pada Bos_javanicus"@id ;
+    ex:aboutTaxon ex:Bos_javanicus ;
+    ex:recordedRelationType "threatenedBy" ;
+    ex:recordsThreat ex:Threat_Poaching ;
+    ex:supportedBySource ex:S44 ;
+    ex:verificationStatus "K" .
+
+ex:NLP_ThreatRec_DOC_10_05_cb1c4d0e_Bos_javanicus_Threat_Disease a ex:ThreatRecord,
+        owl:NamedIndividual ;
+    rdfs:label "Ekstraksi ancaman Threat_Disease pada Bos_javanicus"@id ;
+    ex:aboutTaxon ex:Bos_javanicus ;
+    ex:recordedRelationType "threatenedBy" ;
+    ex:recordsThreat ex:Threat_Disease ;
+    ex:supportedBySource ex:S44 ;
+    ex:verificationStatus "K" .
+
+ex:NLP_ThreatRec_DOC_11_01_5277ff74_Rhinoceros_sondaicus_Threat_IllegalTrade a ex:ThreatRecord,
+        owl:NamedIndividual ;
+    rdfs:label "Ekstraksi ancaman Threat_IllegalTrade pada Rhinoceros_sondaicus"@id ;
+    ex:aboutTaxon ex:Rhinoceros_sondaicus ;
+    ex:recordedRelationType "threatenedBy" ;
+    ex:recordsThreat ex:Threat_IllegalTrade ;
+    ex:supportedBySource ex:S07 ;
+    ex:verificationStatus "K" .
+
+ex:Occurrence_01_Rhinoceros_sondaicus_TN_Ujung_Kulon a ex:OccurrenceRecord,
+        owl:NamedIndividual ;
+    rdfs:label "Keberadaan Rhinoceros sondaicus di TN Ujung Kulon"@id ;
+    ex:aboutTaxon ex:Rhinoceros_sondaicus ;
+    ex:recordedRelationType "soleWildPopulationIn" ;
+    ex:recordsProtectedArea ex:TN_Ujung_Kulon ;
+    ex:supportedBySource ex:S06 ;
+    ex:verificationStatus "V" .
+
+ex:Occurrence_02_Panthera_pardus_melas_TN_Ujung_Kulon a ex:OccurrenceRecord,
+        owl:NamedIndividual ;
+    rdfs:label "Keberadaan Panthera pardus melas di TN Ujung Kulon"@id ;
+    ex:aboutTaxon ex:Panthera_pardus_melas ;
+    ex:recordedRelationType "occursIn" ;
+    ex:recordsProtectedArea ex:TN_Ujung_Kulon ;
+    ex:supportedBySource ex:S08 ;
+    ex:verificationStatus "V" .
+
+ex:Occurrence_03_Bos_javanicus_TN_Ujung_Kulon a ex:OccurrenceRecord,
+        owl:NamedIndividual ;
+    rdfs:label "Keberadaan Bos javanicus di TN Ujung Kulon"@id ;
+    ex:aboutTaxon ex:Bos_javanicus ;
+    ex:recordedRelationType "occursIn" ;
+    ex:recordsProtectedArea ex:TN_Ujung_Kulon ;
+    ex:supportedBySource ex:S08 ;
+    ex:verificationStatus "V" .
+
+ex:Occurrence_04_Varanus_komodoensis_TN_Komodo a ex:OccurrenceRecord,
+        owl:NamedIndividual ;
+    rdfs:label "Keberadaan Varanus komodoensis di TN Komodo"@id ;
+    ex:aboutTaxon ex:Varanus_komodoensis ;
+    ex:recordedRelationType "occursIn" ;
+    ex:recordsProtectedArea ex:TN_Komodo ;
+    ex:supportedBySource ex:S11 ;
+    ex:verificationStatus "V" .
+
+ex:Occurrence_05_Leucopsar_rothschildi_TN_Bali_Barat a ex:OccurrenceRecord,
+        owl:NamedIndividual ;
+    rdfs:label "Keberadaan Leucopsar rothschildi di TN Bali Barat"@id ;
+    ex:aboutTaxon ex:Leucopsar_rothschildi ;
+    ex:recordedRelationType "occursIn" ;
+    ex:recordsProtectedArea ex:TN_Bali_Barat ;
+    ex:supportedBySource ex:S15 ;
+    ex:verificationStatus "V" .
+
+ex:Occurrence_06_Elephas_maximus_sumatranus_TN_Bukit_Barisan_Selatan a ex:OccurrenceRecord,
+        owl:NamedIndividual ;
+    rdfs:label "Keberadaan Elephas maximus sumatranus di TN Bukit Barisan Selatan"@id ;
+    ex:aboutTaxon ex:Elephas_maximus_sumatranus ;
+    ex:recordedRelationType "occursIn" ;
+    ex:recordsProtectedArea ex:TN_Bukit_Barisan_Selatan ;
+    ex:supportedBySource ex:S29 ;
+    ex:verificationStatus "V" .
+
+ex:Occurrence_07_Pongo_abelii_TN_Gunung_Leuser a ex:OccurrenceRecord,
+        owl:NamedIndividual ;
+    rdfs:label "Keberadaan Pongo abelii di TN Gunung Leuser"@id ;
+    ex:aboutTaxon ex:Pongo_abelii ;
+    ex:recordedRelationType "occursIn" ;
+    ex:recordsProtectedArea ex:TN_Gunung_Leuser ;
+    ex:supportedBySource ex:S43 ;
+    ex:verificationStatus "V" .
+
+ex:Occurrence_08_Rhincodon_typus_KKP_Raja_Ampat a ex:OccurrenceRecord,
+        owl:NamedIndividual ;
+    rdfs:label "Keberadaan Rhincodon typus di KKP Raja Ampat"@id ;
+    ex:aboutTaxon ex:Rhincodon_typus ;
+    ex:recordedRelationType "occursIn" ;
+    ex:recordsProtectedArea ex:KKP_Raja_Ampat ;
+    ex:supportedBySource ex:S22 ;
+    ex:verificationStatus "V" .
+
+ex:Occurrence_09_Rhincodon_typus_KKP_Kaimana a ex:OccurrenceRecord,
+        owl:NamedIndividual ;
+    rdfs:label "Keberadaan Rhincodon typus di KKP Kaimana"@id ;
+    ex:aboutTaxon ex:Rhincodon_typus ;
+    ex:recordedRelationType "occursIn" ;
+    ex:recordsProtectedArea ex:KKP_Kaimana ;
+    ex:supportedBySource ex:S22 ;
+    ex:verificationStatus "V" .
+
+ex:Occurrence_10_Chelonia_mydas_KKP_Raja_Ampat a ex:OccurrenceRecord,
+        owl:NamedIndividual ;
+    rdfs:label "Keberadaan Chelonia mydas di KKP Raja Ampat"@id ;
+    ex:aboutTaxon ex:Chelonia_mydas ;
+    ex:recordedRelationType "occursIn" ;
+    ex:recordsProtectedArea ex:KKP_Raja_Ampat ;
+    ex:supportedBySource ex:S20 ;
+    ex:verificationStatus "V" .
+
+ex:Occurrence_11_Eretmochelys_imbricata_KKP_Raja_Ampat a ex:OccurrenceRecord,
+        owl:NamedIndividual ;
+    rdfs:label "Keberadaan Eretmochelys imbricata di KKP Raja Ampat"@id ;
+    ex:aboutTaxon ex:Eretmochelys_imbricata ;
+    ex:recordedRelationType "occursIn" ;
+    ex:recordsProtectedArea ex:KKP_Raja_Ampat ;
+    ex:supportedBySource ex:S20 ;
+    ex:verificationStatus "K" .
+
+ex:Orectolobiformes a ex:TaxonomicOrder,
+        owl:NamedIndividual ;
+    rdfs:label "Orectolobiformes"@en,
+        "Orectolobiformes"@id ;
+    ex:hasDirectParentTaxon ex:Chondrichthyes ;
+    ex:scientificName "Orectolobiformes" ;
+    ex:search_terms "orectolobiformes" ;
+    ex:taxonomicRank "Order" ;
+    ex:verificationStatus "K" ;
+    owl:sameAs dbr:Carpet_shark,
+        wd:Q260031 .
+
+ex:Panthera_pardus a ex:MammalSpecies,
+        owl:NamedIndividual ;
+    rdfs:label "Panthera pardus"@en,
+        "Panthera pardus"@id ;
+    ex:hasDirectParentTaxon ex:Panthera ;
+    ex:scientificName "Panthera pardus" ;
+    ex:search_terms "panthera pardus" ;
+    ex:taxonomicRank "Species" ;
+    ex:verificationStatus "K" ;
+    owl:sameAs dbr:Leopard,
+        wd:Q34706 .
+
+ex:Panthera_tigris a ex:MammalSpecies,
+        owl:NamedIndividual ;
+    rdfs:label "Panthera tigris"@en,
+        "Panthera tigris"@id ;
+    ex:hasDirectParentTaxon ex:Panthera ;
+    ex:scientificName "Panthera tigris" ;
+    ex:search_terms "panthera tigris" ;
+    ex:taxonomicRank "Species" ;
+    ex:verificationStatus "K" ;
+    owl:sameAs dbr:Tiger,
+        wd:Q19939 .
+
+ex:Passeriformes a ex:TaxonomicOrder,
+        owl:NamedIndividual ;
+    rdfs:label "Passeriformes"@en,
+        "Passeriformes"@id ;
+    ex:hasDirectParentTaxon ex:Aves ;
+    ex:scientificName "Passeriformes" ;
+    ex:search_terms "passeriformes" ;
+    ex:taxonomicRank "Order" ;
+    ex:verificationStatus "K" ;
+    owl:sameAs dbr:Passerine,
+        wd:Q25341 .
+
+ex:Perissodactyla a ex:TaxonomicOrder,
+        owl:NamedIndividual ;
+    rdfs:label "Perissodactyla"@en,
+        "Perissodactyla"@id ;
+    ex:hasDirectParentTaxon ex:Mammalia ;
+    ex:scientificName "Perissodactyla" ;
+    ex:search_terms "perissodactyla" ;
+    ex:taxonomicRank "Order" ;
+    ex:verificationStatus "K" ;
+    owl:sameAs dbr:Perissodactyla,
+        wd:Q25374 .
+
+ex:Permen_LHK_P92_2018 a ex:MinisterialRegulation,
+        owl:NamedIndividual ;
+    rdfs:label "Permen LHK No. P.92/MENLHK/KUM.1/8/2018 (perubahan P.20/2018)"@id ;
+    ex:directlyAmendedBy ex:Permen_LHK_P106_2018 ;
+    ex:enactmentYear 2018 ;
+    ex:instrumentTitle "Permen LHK No. P.92/MENLHK/KUM.1/8/2018 (perubahan P.20/2018)" ;
+    ex:search_terms "permen lhk no 92 tahun 2018",
+        "permen lhk no. p.92/menlhk/kum.1/8/2018 (perubahan p.20/2018)",
+        "permen lhk p.92/2018",
+        "permen lhk p92 2018" ;
+    ex:supportedBySource ex:S28 ;
+    ex:verificationStatus "V" .
+
+ex:PopEst_01_Rhinoceros_sondaicus_2025 a ex:PopulationEstimate,
+        owl:NamedIndividual ;
+    rdfs:label "Estimasi populasi Rhinoceros sondaicus: 87-100 (2025)"@id ;
+    ex:estimateYear 2025 ;
+    ex:estimatesTaxon ex:Rhinoceros_sondaicus ;
+    ex:notes "Estimasi resmi Kementerian Kehutanan; juga S07." ;
+    ex:populationMax 100 ;
+    ex:populationMin 87 ;
+    ex:populationScope "Seluruh populasi liar (TN Ujung Kulon) - estimasi KSDAE" ;
+    ex:supportedBySource ex:S06 .
+
+ex:PopEst_02_Rhinoceros_sondaicus_2019 a ex:PopulationEstimate,
+        owl:NamedIndividual ;
+    rdfs:label "Estimasi populasi Rhinoceros sondaicus: 72-72 (2019)"@id ;
+    ex:estimateYear 2019 ;
+    ex:estimatesTaxon ex:Rhinoceros_sondaicus ;
+    ex:notes "Sensus kamera jebak 2019." ;
+    ex:populationMax 72 ;
+    ex:populationMin 72 ;
+    ex:populationScope "Sensus TN Ujung Kulon 2019" ;
+    ex:supportedBySource ex:S08 .
+
+ex:PopEst_03_Rhinoceros_sondaicus_2025 a ex:PopulationEstimate,
+        owl:NamedIndividual ;
+    rdfs:label "Estimasi populasi Rhinoceros sondaicus: 50-50 (2025)"@id ;
+    ex:estimateYear 2025 ;
+    ex:estimatesTaxon ex:Rhinoceros_sondaicus ;
+    ex:notes "KONFLIK dengan estimasi KSDAE 87-100; GraphRAG harus menyajikan kedua angka beserta sumbernya, tidak memilih sendiri." ;
+    ex:populationMax 50 ;
+    ex:populationMin 50 ;
+    ex:populationScope "Seluruh populasi liar, laporan 2025 (turun dari 76)" ;
+    ex:supportedBySource ex:S38 .
+
+ex:PopEst_04_Dicerorhinus_sumatrensis_2015 a ex:PopulationEstimate,
+        owl:NamedIndividual ;
+    rdfs:label "Estimasi populasi Dicerorhinus sumatrensis: 0-99 (2015)"@id ;
+    ex:estimateYear 2015 ;
+    ex:estimatesTaxon ex:Dicerorhinus_sumatrensis ;
+    ex:notes "Batas atas 99 ditafsirkan dari 'kurang dari 100'." ;
+    ex:populationMax 99 ;
+    ex:populationMin 0 ;
+    ex:populationScope "Seluruh populasi liar ('kurang dari 100')" ;
+    ex:supportedBySource ex:S01 .
+
+ex:PopEst_05_Elephas_maximus_sumatranus_2016 a ex:PopulationEstimate,
+        owl:NamedIndividual ;
+    rdfs:label "Estimasi populasi Elephas maximus sumatranus: 2400-2800 (2016)"@id ;
+    ex:estimateYear 2016 ;
+    ex:estimatesTaxon ex:Elephas_maximus_sumatranus ;
+    ex:notes "Tahun mengikuti tanggal infografis." ;
+    ex:populationMax 2800 ;
+    ex:populationMin 2400 ;
+    ex:populationScope "Seluruh populasi liar" ;
+    ex:supportedBySource ex:S05 .
+
+ex:PopEst_06_Pongo_abelii_2016 a ex:PopulationEstimate,
+        owl:NamedIndividual ;
+    rdfs:label "Estimasi populasi Pongo abelii: 7300-7300 (2016)"@id ;
+    ex:estimateYear 2016 ;
+    ex:estimatesTaxon ex:Pongo_abelii ;
+    ex:notes "Perkiraan tunggal." ;
+    ex:populationMax 7300 ;
+    ex:populationMin 7300 ;
+    ex:populationScope "Seluruh populasi liar ('sekitar 7.300')" ;
+    ex:supportedBySource ex:S05 .
+
+ex:PopEst_07_Panthera_tigris_sumatrae_2016 a ex:PopulationEstimate,
+        owl:NamedIndividual ;
+    rdfs:label "Estimasi populasi Panthera tigris sumatrae: 400-400 (2016)"@id ;
+    ex:estimateYear 2016 ;
+    ex:estimatesTaxon ex:Panthera_tigris_sumatrae ;
+    ex:notes "Perkiraan tunggal." ;
+    ex:populationMax 400 ;
+    ex:populationMin 400 ;
+    ex:populationScope "Seluruh populasi liar ('sekitar 400')" ;
+    ex:supportedBySource ex:S05 .
+
+ex:PopEst_08_Varanus_komodoensis_2021 a ex:PopulationEstimate,
+        owl:NamedIndividual ;
+    rdfs:label "Estimasi populasi Varanus komodoensis: 3500-3500 (2021)"@id ;
+    ex:estimateYear 2021 ;
+    ex:estimatesTaxon ex:Varanus_komodoensis ;
+    ex:notes "Jessop dkk. 2021." ;
+    ex:populationMax 3500 ;
+    ex:populationMin 3500 ;
+    ex:populationScope "Seluruh populasi (dewasa+juvenil)" ;
+    ex:supportedBySource ex:S13 .
+
+ex:PopEst_09_Varanus_komodoensis_2021 a ex:PopulationEstimate,
+        owl:NamedIndividual ;
+    rdfs:label "Estimasi populasi Varanus komodoensis: 1383-1383 (2021)"@id ;
+    ex:estimateYear 2021 ;
+    ex:estimatesTaxon ex:Varanus_komodoensis ;
+    ex:notes "Estimasi IUCN ~1.383 dewasa." ;
+    ex:populationMax 1383 ;
+    ex:populationMin 1383 ;
+    ex:populationScope "Individu dewasa" ;
+    ex:supportedBySource ex:S14 .
+
+ex:PopEst_10_Varanus_komodoensis_2012 a ex:PopulationEstimate,
+        owl:NamedIndividual ;
+    rdfs:label "Estimasi populasi Varanus komodoensis: 2450-2450 (2012)"@id ;
+    ex:estimateYear 2012 ;
+    ex:estimatesTaxon ex:Varanus_komodoensis ;
+    ex:notes "Data 2011-2012 (Purwandana dkk. 2014)." ;
+    ex:populationMax 2450 ;
+    ex:populationMin 2450 ;
+    ex:populationScope "TN Komodo" ;
+    ex:supportedBySource ex:S13 .
+
+ex:PopEst_11_Leucopsar_rothschildi_2020 a ex:PopulationEstimate,
+        owl:NamedIndividual ;
+    rdfs:label "Estimasi populasi Leucopsar rothschildi: 0-49 (2020)"@id ;
+    ex:estimateYear 2020 ;
+    ex:estimatesTaxon ex:Leucopsar_rothschildi ;
+    ex:notes "Batas atas 49 ditafsirkan dari 'kurang dari 50'; berasal dari rujukan IUCN pada Wikipedia (sumber sekunder)." ;
+    ex:populationMax 49 ;
+    ex:populationMin 0 ;
+    ex:populationScope "Individu dewasa di alam liar ('kurang dari 50')" ;
+    ex:supportedBySource ex:S16 .
+
+ex:Primates a ex:TaxonomicOrder,
+        owl:NamedIndividual ;
+    rdfs:label "Primates"@en,
+        "Primates"@id ;
+    ex:hasDirectParentTaxon ex:Mammalia ;
+    ex:scientificName "Primates" ;
+    ex:search_terms "primates" ;
+    ex:taxonomicRank "Order" ;
+    ex:verificationStatus "K" ;
+    owl:sameAs dbr:Primate,
+        wd:Q7380 .
+
+ex:Proboscidea a ex:TaxonomicOrder,
+        owl:NamedIndividual ;
+    rdfs:label "Proboscidea"@en,
+        "Proboscidea"@id ;
+    ex:hasDirectParentTaxon ex:Mammalia ;
+    ex:scientificName "Proboscidea" ;
+    ex:search_terms "proboscidea" ;
+    ex:taxonomicRank "Order" ;
+    ex:verificationStatus "K" ;
+    owl:sameAs dbr:Proboscidea,
+        wd:Q26308 .
+
+ex:Province_Aceh a ex:Province,
+        owl:NamedIndividual ;
+    rdfs:label "Aceh"@id ;
+    ex:search_terms "aceh",
+        "provinsi aceh" ;
+    owl:sameAs dbr:Aceh,
+        wd:Q1823 .
+
+ex:Province_Bali a ex:Province,
+        owl:NamedIndividual ;
+    rdfs:label "Bali"@id ;
+    ex:search_terms "bali",
+        "provinsi bali" ;
+    owl:sameAs dbr:Bali,
+        wd:Q3125978 .
+
+ex:Province_Banten a ex:Province,
+        owl:NamedIndividual ;
+    rdfs:label "Banten"@id ;
+    ex:search_terms "banten",
+        "provinsi banten" ;
+    owl:sameAs dbr:Banten,
+        wd:Q3540 .
+
+ex:Province_Lampung a ex:Province,
+        owl:NamedIndividual ;
+    rdfs:label "Lampung"@id ;
+    ex:search_terms "lampung",
+        "provinsi lampung" ;
+    owl:sameAs dbr:Lampung,
+        wd:Q2110 .
+
+ex:Province_Nusa_Tenggara_Timur a ex:Province,
+        owl:NamedIndividual ;
+    rdfs:label "Nusa Tenggara Timur"@id ;
+    ex:search_terms "nusa tenggara timur",
+        "provinsi nusa tenggara timur" ;
+    owl:sameAs dbr:East_Nusa_Tenggara,
+        wd:Q5061 .
+
+ex:Province_Papua_Barat a ex:Province,
+        owl:NamedIndividual ;
+    rdfs:label "Papua Barat"@id ;
+    ex:search_terms "papua barat",
+        "provinsi papua barat" ;
+    owl:sameAs dbr:West_Papua_\(province\),
+        wd:Q5096 .
+
+ex:Province_Papua_Barat_Daya a ex:Province,
+        owl:NamedIndividual ;
+    rdfs:label "Papua Barat Daya"@id ;
+    ex:search_terms "papua barat daya",
+        "provinsi papua barat daya" ;
+    owl:sameAs dbr:Southwest_Papua,
+        wd:Q115253263 .
+
+ex:Rhincodon a ex:TaxonomicGenus,
+        owl:NamedIndividual ;
+    rdfs:label "Rhincodon"@en,
+        "Rhincodon"@id ;
+    ex:hasDirectParentTaxon ex:Rhincodontidae ;
+    ex:scientificName "Rhincodon" ;
+    ex:search_terms "rhincodon" ;
+    ex:taxonomicRank "Genus" ;
+    ex:verificationStatus "K" ;
+    owl:sameAs wd:Q17284129 .
+
+ex:Rhincodontidae a ex:TaxonomicFamily,
+        owl:NamedIndividual ;
+    rdfs:label "Rhincodontidae"@en,
+        "Rhincodontidae"@id ;
+    ex:hasDirectParentTaxon ex:Orectolobiformes ;
+    ex:scientificName "Rhincodontidae" ;
+    ex:search_terms "rhincodontidae" ;
+    ex:taxonomicRank "Family" ;
+    ex:verificationStatus "K" ;
+    owl:sameAs wd:Q2803916 .
+
+ex:Rhinoceros a ex:TaxonomicGenus,
+        owl:NamedIndividual ;
+    rdfs:label "Rhinoceros"@en,
+        "Rhinoceros"@id ;
+    ex:hasDirectParentTaxon ex:Rhinocerotidae ;
+    ex:scientificName "Rhinoceros" ;
+    ex:search_terms "rhinoceros" ;
+    ex:taxonomicRank "Genus" ;
+    ex:verificationStatus "K" ;
+    owl:sameAs dbr:Rhinoceros_\(genus\),
+        wd:Q134657 .
+
+ex:S03 a ex:NewsArticle,
+        owl:NamedIndividual ;
+    rdfs:label "Orangutan Tapanuli ditetapkan Kritis (Scroll.in)"@id ;
+    ex:publicationYear 2017 ;
+    ex:publisherName "Scroll.in" ;
+    ex:sourceOriginalTitle "Tapanuli orangutan declared Critically Endangered (Scroll.in)" ;
+    ex:sourceTitle "Orangutan Tapanuli ditetapkan Kritis (Scroll.in)" ;
+    ex:sourceType "Berita" ;
+    ex:sourceUrl "https://amp.scroll.in/article/860831/scroll_in"^^xsd:anyURI .
+
+ex:S09 a ex:NewsArticle,
+        owl:NamedIndividual ;
+    rdfs:label "Populasi badak jawa anjlok, badak sumatera tetap di ambang punah: laporan"@id ;
+    ex:publicationYear 2025 ;
+    ex:publisherName "Mongabay" ;
+    ex:sourceOriginalTitle "Javan rhino numbers plunge, Sumatran rhinos remain near extinction: report" ;
+    ex:sourceTitle "Populasi badak jawa anjlok, badak sumatera tetap di ambang punah: laporan" ;
+    ex:sourceType "Berita" ;
+    ex:sourceUrl "https://news.mongabay.com/2025/08/javan-rhino-numbers-plunge-sumatran-rhinos-remain-near-extinction-report/"^^xsd:anyURI .
+
+ex:S12 a ex:NewsArticle,
+        owl:NamedIndividual ;
+    rdfs:label "Perubahan iklim mengancam komodo"@id ;
+    ex:publicationYear 2021 ;
+    ex:publisherName "NPR" ;
+    ex:sourceOriginalTitle "Climate Change Is Threatening Komodo Dragons" ;
+    ex:sourceTitle "Perubahan iklim mengancam komodo" ;
+    ex:sourceType "Berita" ;
+    ex:sourceUrl "https://www.npr.org/2021/09/04/1034383212/climate-change-endangered-komodo-dragons-largest-lizards-iucn"^^xsd:anyURI .
+
+ex:S16 a ex:OrganizationWebpage,
+        owl:NamedIndividual ;
+    rdfs:label "Jalak Bali (Wikipedia, merujuk IUCN)"@id ;
+    ex:publicationYear 2025 ;
+    ex:publisherName "Wikipedia" ;
+    ex:sourceOriginalTitle "Bali myna" ;
+    ex:sourceTitle "Jalak Bali (Wikipedia, merujuk IUCN)" ;
+    ex:sourceType "Ensiklopedia (merujuk IUCN)" ;
+    ex:sourceUrl "https://en.wikipedia.org/wiki/Bali_myna"^^xsd:anyURI .
+
+ex:S17 a ex:ScientificPublication,
+        owl:NamedIndividual ;
+    rdfs:label "Jalan menuju pemulihan: pengelolaan konservasi jalak bali yang berstatus Kritis"@id ;
+    ex:publicationYear 2021 ;
+    ex:publisherName "Cambridge University Press (jurnal)" ;
+    ex:sourceOriginalTitle "The road to recovery: conservation management for the Critically Endangered Bali myna" ;
+    ex:sourceTitle "Jalan menuju pemulihan: pengelolaan konservasi jalak bali yang berstatus Kritis" ;
+    ex:sourceType "Jurnal" ;
+    ex:sourceUrl "https://www.cambridge.org/core/product/F804B2368C5BFADFC697D48194001458/core-reader"^^xsd:anyURI .
+
+ex:S24 a ex:RegulatoryDocument,
+        owl:NamedIndividual ;
+    rdfs:label "Permen LHK P.106/MENLHK/SETJEN/KUM.1/12/2018 (PDF resmi KSDAE)"@id ;
+    ex:publicationYear 2018 ;
+    ex:publisherName "Kementerian LHK (KSDAE)" ;
+    ex:sourceOriginalTitle "Permen LHK P.106/MENLHK/SETJEN/KUM.1/12/2018 (PDF resmi KSDAE)" ;
+    ex:sourceTitle "Permen LHK P.106/MENLHK/SETJEN/KUM.1/12/2018 (PDF resmi KSDAE)" ;
+    ex:sourceType "Regulasi" ;
+    ex:sourceUrl "https://ksdae.kehutanan.go.id/assets/news/peraturan/P.106-2018_JENIS_TSL_.pdf"^^xsd:anyURI .
+
+ex:S26 a ex:RegulatoryDocument,
+        owl:NamedIndividual ;
+    rdfs:label "Permen LHK No. 20 Tahun 2018 (BPK)"@id ;
+    ex:publicationYear 2018 ;
+    ex:publisherName "BPK RI (JDIH)" ;
+    ex:sourceOriginalTitle "Permen LHK No. 20 Tahun 2018 (BPK)" ;
+    ex:sourceTitle "Permen LHK No. 20 Tahun 2018 (BPK)" ;
+    ex:sourceType "Regulasi" ;
+    ex:sourceUrl "https://peraturan.bpk.go.id/Details/331187"^^xsd:anyURI .
+
+ex:S34 a ex:NewsArticle,
+        owl:NamedIndividual ;
+    rdfs:label "Sisa 87 ekor dan cuma ada di Indonesia, badak jawa di ujung kepunahan"@id ;
+    ex:publicationYear 2025 ;
+    ex:publisherName "Kompas.com" ;
+    ex:sourceOriginalTitle "Sisa 87 ekor dan cuma ada di Indonesia, badak jawa di ujung kepunahan" ;
+    ex:sourceTitle "Sisa 87 ekor dan cuma ada di Indonesia, badak jawa di ujung kepunahan" ;
+    ex:sourceType "Berita" ;
+    ex:sourceUrl "https://lestari.kompas.com/read/2025/08/05/194600586/sisa-87-ekor-dan-cuma-ada-di-indonesia-badak-jawa-di-ujung-kepunahan"^^xsd:anyURI .
+
+ex:S38 a ex:NewsArticle,
+        owl:NamedIndividual ;
+    rdfs:label "Badak: perburuan musnahkan sepertiga populasi (badak jawa 76 menjadi 50)"@id ;
+    ex:publicationYear 2025 ;
+    ex:publisherName "Indian Defence Review" ;
+    ex:sourceOriginalTitle "Rhinos: poaching wipes out third population (Javan rhino 76 -> 50)" ;
+    ex:sourceTitle "Badak: perburuan musnahkan sepertiga populasi (badak jawa 76 menjadi 50)" ;
+    ex:sourceType "Berita" ;
+    ex:sourceUrl "https://indiandefencereview.com/rhinos-poaching-wipes-out-third-population/"^^xsd:anyURI .
+
+ex:S41 a ex:NewsArticle,
+        owl:NamedIndividual ;
+    rdfs:label "'Naga' terakhir di Bumi terancam perubahan iklim"@id ;
+    ex:publicationYear 2021 ;
+    ex:publisherName "Mail & Guardian" ;
+    ex:sourceOriginalTitle "Earth's last 'dragons' under threat from climate change" ;
+    ex:sourceTitle "'Naga' terakhir di Bumi terancam perubahan iklim" ;
+    ex:sourceType "Berita" ;
+    ex:sourceUrl "https://mg.co.za/?p=500138"^^xsd:anyURI .
+
+ex:S45 a ex:ScientificPublication,
+        owl:NamedIndividual ;
+    rdfs:label "Perlindungan hukum perdagangan penyu hijau (UU 5/1990, PP 7/1999, Permen LHK P.106/2018)"@id ;
+    ex:publisherName "Paradigma - Univ. Atma Jaya" ;
+    ex:sourceOriginalTitle "Perlindungan hukum perdagangan penyu hijau (UU 5/1990, PP 7/1999, Permen LHK P.106/2018)" ;
+    ex:sourceTitle "Perlindungan hukum perdagangan penyu hijau (UU 5/1990, PP 7/1999, Permen LHK P.106/2018)" ;
+    ex:sourceType "Jurnal" ;
+    ex:sourceUrl "https://ejournal.atmajaya.ac.id/index.php/paradigma/article/download/2535/1239/8355"^^xsd:anyURI .
+
+ex:Squamata a ex:TaxonomicOrder,
+        owl:NamedIndividual ;
+    rdfs:label "Squamata"@en,
+        "Squamata"@id ;
+    ex:hasDirectParentTaxon ex:Reptilia ;
+    ex:scientificName "Squamata" ;
+    ex:search_terms "squamata" ;
+    ex:taxonomicRank "Order" ;
+    ex:verificationStatus "K" ;
+    owl:sameAs dbr:Squamata,
+        wd:Q122422 .
+
+ex:Sturnidae a ex:TaxonomicFamily,
+        owl:NamedIndividual ;
+    rdfs:label "Sturnidae"@en,
+        "Sturnidae"@id ;
+    ex:hasDirectParentTaxon ex:Passeriformes ;
+    ex:scientificName "Sturnidae" ;
+    ex:search_terms "sturnidae" ;
+    ex:taxonomicRank "Family" ;
+    ex:verificationStatus "K" ;
+    owl:sameAs dbr:Starling,
+        wd:Q185237 .
+
+ex:Testudines a ex:TaxonomicOrder,
+        owl:NamedIndividual ;
+    rdfs:label "Testudines"@en,
+        "Testudines"@id ;
+    ex:hasDirectParentTaxon ex:Reptilia ;
+    ex:scientificName "Testudines" ;
+    ex:search_terms "testudines" ;
+    ex:taxonomicRank "Order" ;
+    ex:verificationStatus "K" ;
+    owl:sameAs dbr:Turtle,
+        wd:Q223044 .
+
+ex:ThreatRec_01_Rhinoceros_sondaicus_Poaching a ex:ThreatRecord,
+        owl:NamedIndividual ;
+    rdfs:label "Ancaman Poaching pada Rhinoceros sondaicus"@id ;
+    ex:aboutTaxon ex:Rhinoceros_sondaicus ;
+    ex:notes "Kamera jebak hilang; pemburuan 2023-2024." ;
+    ex:recordedRelationType "threatenedBy" ;
+    ex:recordsThreat ex:Threat_Poaching ;
+    ex:supportedBySource ex:S09 ;
+    ex:verificationStatus "V" .
+
+ex:ThreatRec_02_Rhinoceros_sondaicus_IllegalTrade a ex:ThreatRecord,
+        owl:NamedIndividual ;
+    rdfs:label "Ancaman IllegalTrade pada Rhinoceros sondaicus"@id ;
+    ex:aboutTaxon ex:Rhinoceros_sondaicus ;
+    ex:notes "Perburuan dan perdagangan cula." ;
+    ex:recordedRelationType "threatenedBy" ;
+    ex:recordsThreat ex:Threat_IllegalTrade ;
+    ex:supportedBySource ex:S39 ;
+    ex:verificationStatus "V" .
+
+ex:ThreatRec_03_Rhinoceros_sondaicus_HabitatLoss a ex:ThreatRecord,
+        owl:NamedIndividual ;
+    rdfs:label "Ancaman HabitatLoss pada Rhinoceros sondaicus"@id ;
+    ex:aboutTaxon ex:Rhinoceros_sondaicus ;
+    ex:notes "Fragmentasi habitat." ;
+    ex:recordedRelationType "threatenedBy" ;
+    ex:recordsThreat ex:Threat_HabitatLoss ;
+    ex:supportedBySource ex:S07 ;
+    ex:verificationStatus "V" .
+
+ex:ThreatRec_04_Rhinoceros_sondaicus_SmallPop a ex:ThreatRecord,
+        owl:NamedIndividual ;
+    rdfs:label "Ancaman SmallPop pada Rhinoceros sondaicus"@id ;
+    ex:aboutTaxon ex:Rhinoceros_sondaicus ;
+    ex:notes "Risiko inbreeding tinggi; daya dukung terbatas (S39)." ;
+    ex:recordedRelationType "threatenedBy" ;
+    ex:recordsThreat ex:Threat_SmallPop ;
+    ex:supportedBySource ex:S07 ;
+    ex:verificationStatus "V" .
+
+ex:ThreatRec_05_Rhinoceros_sondaicus_Disease a ex:ThreatRecord,
+        owl:NamedIndividual ;
+    rdfs:label "Ancaman Disease pada Rhinoceros sondaicus"@id ;
+    ex:aboutTaxon ex:Rhinoceros_sondaicus ;
+    ex:notes "Septicemia epizootica pada kerbau menghambat translokasi." ;
+    ex:recordedRelationType "threatenedBy" ;
+    ex:recordsThreat ex:Threat_Disease ;
+    ex:supportedBySource ex:S39 ;
+    ex:verificationStatus "V" .
+
+ex:ThreatRec_06_Dicerorhinus_sumatrensis_HabitatLoss a ex:ThreatRecord,
+        owl:NamedIndividual ;
+    rdfs:label "Ancaman HabitatLoss pada Dicerorhinus sumatrensis"@id ;
+    ex:aboutTaxon ex:Dicerorhinus_sumatrensis ;
+    ex:notes "Fragmentasi habitat (kedua spesies badak); juga S42." ;
+    ex:recordedRelationType "threatenedBy" ;
+    ex:recordsThreat ex:Threat_HabitatLoss ;
+    ex:supportedBySource ex:S07 ;
+    ex:verificationStatus "V" .
+
+ex:ThreatRec_07_Dicerorhinus_sumatrensis_SmallPop a ex:ThreatRecord,
+        owl:NamedIndividual ;
+    rdfs:label "Ancaman SmallPop pada Dicerorhinus sumatrensis"@id ;
+    ex:aboutTaxon ex:Dicerorhinus_sumatrensis ;
+    ex:notes "Risiko inbreeding tinggi." ;
+    ex:recordedRelationType "threatenedBy" ;
+    ex:recordsThreat ex:Threat_SmallPop ;
+    ex:supportedBySource ex:S07 ;
+    ex:verificationStatus "V" .
+
+ex:ThreatRec_08_Elephas_maximus_sumatranus_HabitatLoss a ex:ThreatRecord,
+        owl:NamedIndividual ;
+    rdfs:label "Ancaman HabitatLoss pada Elephas maximus sumatranus"@id ;
+    ex:aboutTaxon ex:Elephas_maximus_sumatranus ;
+    ex:notes "~70% habitat hilang; deforestasi untuk pertanian." ;
+    ex:recordedRelationType "threatenedBy" ;
+    ex:recordsThreat ex:Threat_HabitatLoss ;
+    ex:supportedBySource ex:S04 ;
+    ex:verificationStatus "V" .
+
+ex:ThreatRec_09_Panthera_tigris_sumatrae_HabitatLoss a ex:ThreatRecord,
+        owl:NamedIndividual ;
+    rdfs:label "Ancaman HabitatLoss pada Panthera tigris sumatrae"@id ;
+    ex:aboutTaxon ex:Panthera_tigris_sumatrae ;
+    ex:notes "Deforestasi disebut mengancam harimau sumatera; juga S42." ;
+    ex:recordedRelationType "threatenedBy" ;
+    ex:recordsThreat ex:Threat_HabitatLoss ;
+    ex:supportedBySource ex:S04 ;
+    ex:verificationStatus "V" .
+
+ex:ThreatRec_10_Pongo_pygmaeus_Poaching a ex:ThreatRecord,
+        owl:NamedIndividual ;
+    rdfs:label "Ancaman Poaching pada Pongo pygmaeus"@id ;
+    ex:aboutTaxon ex:Pongo_pygmaeus ;
+    ex:notes "Perburuan dan kerusakan hutan." ;
+    ex:recordedRelationType "threatenedBy" ;
+    ex:recordsThreat ex:Threat_Poaching ;
+    ex:supportedBySource ex:S02 ;
+    ex:verificationStatus "V" .
+
+ex:ThreatRec_11_Pongo_pygmaeus_HabitatLoss a ex:ThreatRecord,
+        owl:NamedIndividual ;
+    rdfs:label "Ancaman HabitatLoss pada Pongo pygmaeus"@id ;
+    ex:aboutTaxon ex:Pongo_pygmaeus ;
+    ex:recordedRelationType "threatenedBy" ;
+    ex:recordsThreat ex:Threat_HabitatLoss ;
+    ex:supportedBySource ex:S02 ;
+    ex:verificationStatus "V" .
+
+ex:ThreatRec_12_Pongo_abelii_IllegalTrade a ex:ThreatRecord,
+        owl:NamedIndividual ;
+    rdfs:label "Ancaman IllegalTrade pada Pongo abelii"@id ;
+    ex:aboutTaxon ex:Pongo_abelii ;
+    ex:notes "Bayi orangutan diperdagangkan sebagai satwa peliharaan." ;
+    ex:recordedRelationType "threatenedBy" ;
+    ex:recordsThreat ex:Threat_IllegalTrade ;
+    ex:supportedBySource ex:S05 ;
+    ex:verificationStatus "V" .
+
+ex:ThreatRec_13_Varanus_komodoensis_Climate a ex:ThreatRecord,
+        owl:NamedIndividual ;
+    rdfs:label "Ancaman Climate pada Varanus komodoensis"@id ;
+    ex:aboutTaxon ex:Varanus_komodoensis ;
+    ex:notes "Habitat sesuai berkurang >=30% dalam 45 tahun (juga S12)." ;
+    ex:recordedRelationType "threatenedBy" ;
+    ex:recordsThreat ex:Threat_Climate ;
+    ex:supportedBySource ex:S11 ;
+    ex:verificationStatus "V" .
+
+ex:ThreatRec_14_Varanus_komodoensis_HabitatLoss a ex:ThreatRecord,
+        owl:NamedIndividual ;
+    rdfs:label "Ancaman HabitatLoss pada Varanus komodoensis"@id ;
+    ex:aboutTaxon ex:Varanus_komodoensis ;
+    ex:notes "Populasi di luar kawasan (Flores) kehilangan habitat." ;
+    ex:recordedRelationType "threatenedBy" ;
+    ex:recordsThreat ex:Threat_HabitatLoss ;
+    ex:supportedBySource ex:S12 ;
+    ex:verificationStatus "V" .
+
+ex:ThreatRec_15_Varanus_komodoensis_Poaching a ex:ThreatRecord,
+        owl:NamedIndividual ;
+    rdfs:label "Ancaman Poaching pada Varanus komodoensis"@id ;
+    ex:aboutTaxon ex:Varanus_komodoensis ;
+    ex:recordedRelationType "threatenedBy" ;
+    ex:recordsThreat ex:Threat_Poaching ;
+    ex:supportedBySource ex:S41 ;
+    ex:verificationStatus "V" .
+
+ex:ThreatRec_16_Leucopsar_rothschildi_IllegalTrade a ex:ThreatRecord,
+        owl:NamedIndividual ;
+    rdfs:label "Ancaman IllegalTrade pada Leucopsar rothschildi"@id ;
+    ex:aboutTaxon ex:Leucopsar_rothschildi ;
+    ex:notes "Penangkapan untuk perdagangan burung sangkar." ;
+    ex:recordedRelationType "threatenedBy" ;
+    ex:recordsThreat ex:Threat_IllegalTrade ;
+    ex:supportedBySource ex:S18 ;
+    ex:verificationStatus "V" .
+
+ex:ThreatRec_17_Leucopsar_rothschildi_Poaching a ex:ThreatRecord,
+        owl:NamedIndividual ;
+    rdfs:label "Ancaman Poaching pada Leucopsar rothschildi"@id ;
+    ex:aboutTaxon ex:Leucopsar_rothschildi ;
+    ex:recordedRelationType "threatenedBy" ;
+    ex:recordsThreat ex:Threat_Poaching ;
+    ex:supportedBySource ex:S15 ;
+    ex:verificationStatus "V" .
+
+ex:ThreatRec_18_Leucopsar_rothschildi_HabitatLoss a ex:ThreatRecord,
+        owl:NamedIndividual ;
+    rdfs:label "Ancaman HabitatLoss pada Leucopsar rothschildi"@id ;
+    ex:aboutTaxon ex:Leucopsar_rothschildi ;
+    ex:notes "Alih fungsi hutan." ;
+    ex:recordedRelationType "threatenedBy" ;
+    ex:recordsThreat ex:Threat_HabitatLoss ;
+    ex:supportedBySource ex:S15 ;
+    ex:verificationStatus "V" .
+
+ex:ThreatRec_19_Leucopsar_rothschildi_Infrastructure a ex:ThreatRecord,
+        owl:NamedIndividual ;
+    rdfs:label "Ancaman Infrastructure pada Leucopsar rothschildi"@id ;
+    ex:aboutTaxon ex:Leucopsar_rothschildi ;
+    ex:notes "Rencana bandara Bali Utara akan mengubah ~64 ha hutan TNBB." ;
+    ex:recordedRelationType "threatenedBy" ;
+    ex:recordsThreat ex:Threat_Infrastructure ;
+    ex:supportedBySource ex:S15 ;
+    ex:verificationStatus "V" .
+
+ex:ThreatRec_20_Leucopsar_rothschildi_SmallPop a ex:ThreatRecord,
+        owl:NamedIndividual ;
+    rdfs:label "Ancaman SmallPop pada Leucopsar rothschildi"@id ;
+    ex:aboutTaxon ex:Leucopsar_rothschildi ;
+    ex:notes "Rentang sangat kecil dan populasi sangat kecil." ;
+    ex:recordedRelationType "threatenedBy" ;
+    ex:recordsThreat ex:Threat_SmallPop ;
+    ex:supportedBySource ex:S18 ;
+    ex:verificationStatus "V" .
+
+ex:ThreatRec_21_Rhincodon_typus_Overfishing a ex:ThreatRecord,
+        owl:NamedIndividual ;
+    rdfs:label "Ancaman Overfishing pada Rhincodon typus"@id ;
+    ex:aboutTaxon ex:Rhincodon_typus ;
+    ex:notes "Interaksi perikanan/bagan tinggi di Kaimana (interpretasi: dipetakan ke kelas Overfishing & interaksi perikanan)." ;
+    ex:recordedRelationType "threatenedBy" ;
+    ex:recordsThreat ex:Threat_Overfishing ;
+    ex:supportedBySource ex:S23 ;
+    ex:verificationStatus "V" .
+
+ex:ThreatRec_22_Rhincodon_typus_MarinePollution a ex:ThreatRecord,
+        owl:NamedIndividual ;
+    rdfs:label "Ancaman MarinePollution pada Rhincodon typus"@id ;
+    ex:aboutTaxon ex:Rhincodon_typus ;
+    ex:notes "Risiko menelan plastik/polutan (filter feeder)." ;
+    ex:recordedRelationType "threatenedBy" ;
+    ex:recordsThreat ex:Threat_MarinePollution ;
+    ex:supportedBySource ex:S21 ;
+    ex:verificationStatus "V" .
+
+ex:ThreatRec_23_Eretmochelys_imbricata_Infrastructure a ex:ThreatRecord,
+        owl:NamedIndividual ;
+    rdfs:label "Ancaman Infrastructure pada Eretmochelys imbricata"@id ;
+    ex:aboutTaxon ex:Eretmochelys_imbricata ;
+    ex:notes "Pembangunan pesisir." ;
+    ex:recordedRelationType "threatenedBy" ;
+    ex:recordsThreat ex:Threat_Infrastructure ;
+    ex:supportedBySource ex:S21 ;
+    ex:verificationStatus "V" .
+
+ex:ThreatRec_24_Eretmochelys_imbricata_MarinePollution a ex:ThreatRecord,
+        owl:NamedIndividual ;
+    rdfs:label "Ancaman MarinePollution pada Eretmochelys imbricata"@id ;
+    ex:aboutTaxon ex:Eretmochelys_imbricata ;
+    ex:recordedRelationType "threatenedBy" ;
+    ex:recordsThreat ex:Threat_MarinePollution ;
+    ex:supportedBySource ex:S21 ;
+    ex:verificationStatus "V" .
+
+ex:ThreatRec_25_Eretmochelys_imbricata_Overfishing a ex:ThreatRecord,
+        owl:NamedIndividual ;
+    rdfs:label "Ancaman Overfishing pada Eretmochelys imbricata"@id ;
+    ex:aboutTaxon ex:Eretmochelys_imbricata ;
+    ex:recordedRelationType "threatenedBy" ;
+    ex:recordsThreat ex:Threat_Overfishing ;
+    ex:supportedBySource ex:S21 ;
+    ex:verificationStatus "V" .
+
+ex:ThreatRec_26_Eretmochelys_imbricata_Poaching a ex:ThreatRecord,
+        owl:NamedIndividual ;
+    rdfs:label "Ancaman Poaching pada Eretmochelys imbricata"@id ;
+    ex:aboutTaxon ex:Eretmochelys_imbricata ;
+    ex:notes "Perburuan." ;
+    ex:recordedRelationType "threatenedBy" ;
+    ex:recordsThreat ex:Threat_Poaching ;
+    ex:supportedBySource ex:S21 ;
+    ex:verificationStatus "V" .
+
+ex:ThreatRec_27_Chelonia_mydas_Poaching a ex:ThreatRecord,
+        owl:NamedIndividual ;
+    rdfs:label "Ancaman Poaching pada Chelonia mydas"@id ;
+    ex:aboutTaxon ex:Chelonia_mydas ;
+    ex:notes "Dugaan perburuan penyu di perairan Raja Ampat." ;
+    ex:recordedRelationType "threatenedBy" ;
+    ex:recordsThreat ex:Threat_Poaching ;
+    ex:supportedBySource ex:S20 ;
+    ex:verificationStatus "V" .
+
+ex:Varanidae a ex:TaxonomicFamily,
+        owl:NamedIndividual ;
+    rdfs:label "Varanidae"@en,
+        "Varanidae"@id ;
+    ex:hasDirectParentTaxon ex:Squamata ;
+    ex:scientificName "Varanidae" ;
+    ex:search_terms "varanidae" ;
+    ex:taxonomicRank "Family" ;
+    ex:verificationStatus "K" ;
+    owl:sameAs dbr:Varanidae,
+        wd:Q3082684 .
+
+ex:Varanus a ex:TaxonomicGenus,
+        owl:NamedIndividual ;
+    rdfs:label "Varanus"@en,
+        "Varanus"@id ;
+    ex:hasDirectParentTaxon ex:Varanidae ;
+    ex:scientificName "Varanus" ;
+    ex:search_terms "varanus" ;
+    ex:taxonomicRank "Genus" ;
+    ex:verificationStatus "K" ;
+    owl:sameAs dbr:Monitor_lizard,
+        wd:Q81228 .
+
+ex:CITES_Appendix_II a ex:CITESAppendix,
+        owl:NamedIndividual ;
+    rdfs:label "CITES Appendix II"@en,
+        "Apendiks II CITES"@id ;
+    ex:citesAppendixCode "Appendix II" ;
+    ex:partOfConvention ex:CITES ;
+    ex:search_terms "apendiks ii",
+        "appendix ii",
+        "cites appendix ii",
+        "cites ii" ;
+    owl:sameAs dbr:List_of_species_protected_by_CITES_Appendix_II,
+        wd:Q2851527 .
+
+ex:Cheloniidae a ex:TaxonomicFamily,
+        owl:NamedIndividual ;
+    rdfs:label "Cheloniidae"@en,
+        "Cheloniidae"@id ;
+    ex:hasDirectParentTaxon ex:Testudines ;
+    ex:scientificName "Cheloniidae" ;
+    ex:search_terms "cheloniidae" ;
+    ex:taxonomicRank "Family" ;
+    ex:verificationStatus "K" ;
+    owl:sameAs dbr:Cheloniidae,
+        wd:Q30143 .
+
+ex:PP_7_1999 a ex:GovernmentRegulation,
+        owl:NamedIndividual ;
+    rdfs:label "PP No. 7 Tahun 1999 tentang Pengawetan Jenis Tumbuhan dan Satwa"@id ;
+    ex:enactmentYear 1999 ;
+    ex:instrumentTitle "PP No. 7 Tahun 1999 tentang Pengawetan Jenis Tumbuhan dan Satwa" ;
+    ex:search_terms "pengawetan jenis tumbuhan dan satwa",
+        "pp 7 1999",
+        "pp 7 tahun 1999",
+        "pp no. 7 tahun 1999",
+        "pp no. 7 tahun 1999 tentang pengawetan jenis tumbuhan dan satwa" ;
+    ex:supportedBySource ex:S28 ;
+    ex:verificationStatus "V" ;
+    owl:sameAs wd:Q129569233 .
+
+ex:Panthera a ex:TaxonomicGenus,
+        owl:NamedIndividual ;
+    rdfs:label "Panthera"@en,
+        "Panthera"@id ;
+    ex:hasDirectParentTaxon ex:Felidae ;
+    ex:scientificName "Panthera" ;
+    ex:search_terms "panthera" ;
+    ex:taxonomicRank "Genus" ;
+    ex:verificationStatus "K" ;
+    owl:sameAs dbr:Panthera,
+        wd:Q127960 .
+
+ex:Reptilia a ex:TaxonomicClass,
+        owl:NamedIndividual ;
+    rdfs:label "Reptilia"@en,
+        "Reptilia"@id ;
+    ex:scientificName "Reptilia" ;
+    ex:search_terms "hewan melata",
+        "reptil",
+        "reptilia" ;
+    ex:taxonomicRank "Class" ;
+    ex:verificationStatus "K" ;
+    owl:sameAs dbr:Reptile,
+        wd:Q10811 .
+
+ex:Rhinocerotidae a ex:TaxonomicFamily,
+        owl:NamedIndividual ;
+    rdfs:label "Rhinocerotidae"@en,
+        "Rhinocerotidae"@id ;
+    ex:hasDirectParentTaxon ex:Perissodactyla ;
+    ex:scientificName "Rhinocerotidae" ;
+    ex:search_terms "rhinocerotidae" ;
+    ex:taxonomicRank "Family" ;
+    ex:verificationStatus "K" ;
+    owl:sameAs dbr:Rhinoceros,
+        wd:Q34718 .
+
+ex:S10 a ex:OrganizationWebpage,
+        owl:NamedIndividual ;
+    rdfs:label "Badak Asia (merujuk Daftar Merah IUCN: Ellis & Talukdar 2020)"@id ;
+    ex:publicationYear 2025 ;
+    ex:publisherName "WWF UK" ;
+    ex:sourceOriginalTitle "Asian Rhinoceros (merujuk IUCN Red List: Ellis & Talukdar 2020)" ;
+    ex:sourceTitle "Badak Asia (merujuk Daftar Merah IUCN: Ellis & Talukdar 2020)" ;
+    ex:sourceType "Halaman organisasi" ;
+    ex:sourceUrl "https://www.wwf.org.uk/node/50296"^^xsd:anyURI .
+
+ex:S13 a ex:OfficialReport,
+        owl:NamedIndividual ;
+    rdfs:label "Lembar fakta komodo: populasi dan status konservasi (merujuk Jessop dkk. 2021)"@id ;
+    ex:publicationYear 2021 ;
+    ex:publisherName "San Diego Zoo Wildlife Alliance Library" ;
+    ex:sourceOriginalTitle "Komodo Dragon Fact Sheet: Population & Conservation Status (merujuk Jessop et al. 2021)" ;
+    ex:sourceTitle "Lembar fakta komodo: populasi dan status konservasi (merujuk Jessop dkk. 2021)" ;
+    ex:sourceType "Lembar fakta" ;
+    ex:sourceUrl "https://ielc.libguides.com/sdzg/factsheets/komododragon/population"^^xsd:anyURI .
+
+ex:S18 a ex:OfficialReport,
+        owl:NamedIndividual ;
+    rdfs:label "Lembar fakta spesies Jalak Bali (BirdLife International)"@id ;
+    ex:publicationYear 2024 ;
+    ex:publisherName "BirdLife International" ;
+    ex:sourceOriginalTitle "Bali Myna Leucopsar rothschildi - species factsheet" ;
+    ex:sourceTitle "Lembar fakta spesies Jalak Bali (BirdLife International)" ;
+    ex:sourceType "Lembar fakta" ;
+    ex:sourceUrl "https://datazone.birdlife.org/species/factsheet/bali-myna-leucopsar-rothschildi/text"^^xsd:anyURI .
+
+ex:S19 a ex:ScientificPublication,
+        owl:NamedIndividual ;
+    rdfs:label "Keberadaan Jalak Bali di Taman Nasional Bali Barat (Ardhana & Rukmana)"@id ;
+    ex:publicationYear 2017 ;
+    ex:publisherName "Simbiosis: Journal of Biological Sciences" ;
+    ex:sourceOriginalTitle "Keberadaan Jalak Bali di Taman Nasional Bali Barat (Ardhana & Rukmana)" ;
+    ex:sourceTitle "Keberadaan Jalak Bali di Taman Nasional Bali Barat (Ardhana & Rukmana)" ;
+    ex:sourceType "Jurnal" ;
+    ex:sourceUrl "https://doi.org/10.24843/JSIMBIOSIS.2017.v05.i01.p01"^^xsd:anyURI .
+
+ex:S27 a ex:RegulatoryDocument,
+        owl:NamedIndividual ;
+    rdfs:label "UU No. 32 Tahun 2024 (perubahan UU 5/1990 tentang KSDAHE)"@id ;
+    ex:publicationYear 2024 ;
+    ex:publisherName "BPK RI (JDIH)" ;
+    ex:sourceOriginalTitle "UU No. 32 Tahun 2024 (perubahan UU 5/1990 tentang KSDAHE)" ;
+    ex:sourceTitle "UU No. 32 Tahun 2024 (perubahan UU 5/1990 tentang KSDAHE)" ;
+    ex:sourceType "Regulasi" ;
+    ex:sourceUrl "https://peraturan.bpk.go.id/Details/295135/uu-no-32-tahun-2024"^^xsd:anyURI .
+
+ex:S28 a ex:NewsArticle,
+        owl:NamedIndividual ;
+    rdfs:label "Jenis kayu keluar dari daftar lindung (riwayat P.20, P.92, P.106)"@id ;
+    ex:publicationYear 2019 ;
+    ex:publisherName "Mongabay Indonesia" ;
+    ex:sourceOriginalTitle "Jenis kayu keluar dari daftar lindung (riwayat P.20, P.92, P.106)" ;
+    ex:sourceTitle "Jenis kayu keluar dari daftar lindung (riwayat P.20, P.92, P.106)" ;
+    ex:sourceType "Berita" ;
+    ex:sourceUrl "https://mongabay.co.id/2019/03/02/jenis-kayu-keluar-dari-daftar-lindung-kuat-kepentingan-usaha-abai-konservasi/"^^xsd:anyURI .
+
+ex:S39 a ex:OrganizationWebpage,
+        owl:NamedIndividual ;
+    rdfs:label "Badak jawa (IFAW)"@id ;
+    ex:publisherName "IFAW" ;
+    ex:sourceOriginalTitle "Javan rhinos" ;
+    ex:sourceTitle "Badak jawa (IFAW)" ;
+    ex:sourceType "Halaman organisasi" ;
+    ex:sourceUrl "https://www.ifaw.org/international/animals/javan-rhinos"^^xsd:anyURI .
+
+ex:S43 a ex:OrganizationWebpage,
+        owl:NamedIndividual ;
+    rdfs:label "Apa arti spesies terancam punah? (foto Pongo abelii di TN Gunung Leuser)"@id ;
+    ex:publisherName "WWF (US)" ;
+    ex:sourceOriginalTitle "What does endangered species mean? (foto Pongo abelii di TN Gunung Leuser)" ;
+    ex:sourceTitle "Apa arti spesies terancam punah? (foto Pongo abelii di TN Gunung Leuser)" ;
+    ex:sourceType "Halaman organisasi" ;
+    ex:sourceUrl "https://worldwildlife.org/resources/explainers/what-does-endangered-species-mean/"^^xsd:anyURI .
+
+ex:TN_Bali_Barat a ex:NationalPark,
+        owl:NamedIndividual ;
+    rdfs:label "Taman Nasional Bali Barat"@id ;
+    ex:areaNameId "Taman Nasional Bali Barat" ;
+    ex:locatedInProvince ex:Province_Bali ;
+    ex:search_terms "taman nasional bali barat",
+        "tn bali barat",
+        "tnbb",
+        "west bali national park" ;
+    ex:supportedBySource ex:S15 ;
+    ex:verificationStatus "V" ;
+    owl:sameAs dbr:West_Bali_National_Park,
+        wd:Q1381311 .
+
+ex:UU_5_1990 a ex:NationalLaw,
+        owl:NamedIndividual ;
+    rdfs:label "UU No. 5 Tahun 1990 tentang Konservasi Sumber Daya Alam Hayati dan Ekosistemnya"@id ;
+    ex:directlyAmendedBy ex:UU_32_2024 ;
+    ex:enactmentYear 1990 ;
+    ex:instrumentTitle "UU No. 5 Tahun 1990 tentang Konservasi Sumber Daya Alam Hayati dan Ekosistemnya" ;
+    ex:search_terms "uu 5 1990",
+        "uu 5 tahun 1990",
+        "uu ksdahe 1990",
+        "uu no. 5 tahun 1990",
+        "uu no. 5 tahun 1990 tentang konservasi sumber daya alam hayati dan ekosistemnya" ;
+    ex:supportedBySource ex:S27 ;
+    ex:verificationStatus "V" ;
+    owl:sameAs wd:Q33113030 .
+
+ex:CITES a ex:InternationalConvention,
+        owl:NamedIndividual ;
+    rdfs:label "Konvensi Perdagangan Internasional Spesies Flora dan Fauna Liar yang Terancam Punah (CITES)"@id ;
+    ex:enactmentYear 1973 ;
+    ex:instrumentTitle "Konvensi Perdagangan Internasional Spesies Flora dan Fauna Liar yang Terancam Punah (CITES)" ;
+    ex:search_terms "cites",
+        "convention on international trade in endangered species",
+        "konvensi cites",
+        "konvensi perdagangan internasional spesies flora dan fauna liar yang terancam punah (cites)" ;
+    ex:supportedBySource ex:S19 ;
+    ex:verificationStatus "V" ;
+    owl:sameAs dbr:CITES,
+        wd:Q191836 .
+
+ex:IUCN_LC a ex:NonThreatenedCategory,
+        owl:NamedIndividual ;
+    rdfs:label "Least Concern"@en,
+        "Risiko Rendah (Least Concern)"@id ;
+    ex:iucnCode "LC" ;
+    ex:search_terms "lc",
+        "least concern",
+        "risiko rendah" ;
+    owl:sameAs dbr:Least-concern_species,
+        wd:Q211005 .
+
+ex:KKP_Kaimana a ex:MarineProtectedArea,
+        owl:NamedIndividual ;
+    rdfs:label "Kawasan Konservasi Perairan Kaimana"@id ;
+    ex:areaNameId "Kawasan Konservasi Perairan Kaimana" ;
+    ex:locatedInProvince ex:Province_Papua_Barat ;
+    ex:search_terms "kaimana",
+        "kaimana lmma",
+        "kkp kaimana" ;
+    ex:supportedBySource ex:S22,
+        ex:S23 ;
+    ex:verificationStatus "V" ;
+    rdfs:seeAlso dbr:Kaimana_Regency,
+        wd:Q26739 .
+
+ex:Kepmen_KP_18_2013 a ex:MinisterialRegulation,
+        owl:NamedIndividual ;
+    rdfs:label "Kepmen KP No. 18/KEPMEN-KP/2013 tentang Penetapan Status Perlindungan Penuh Ikan Hiu Paus"@id ;
+    ex:enactmentYear 2013 ;
+    ex:instrumentTitle "Kepmen KP No. 18/KEPMEN-KP/2013 tentang Penetapan Status Perlindungan Penuh Ikan Hiu Paus" ;
+    ex:search_terms "kepmen kp 18 2013",
+        "kepmen kp 18/2013",
+        "kepmen kp no 18 tahun 2013",
+        "kepmen kp no. 18/kepmen-kp/2013 tentang penetapan status perlindungan penuh ikan hiu paus",
+        "perlindungan penuh hiu paus" ;
+    ex:verificationStatus "K" .
+
+ex:Pongo a ex:TaxonomicGenus,
+        owl:NamedIndividual ;
+    rdfs:label "Pongo"@en,
+        "Pongo"@id ;
+    ex:hasDirectParentTaxon ex:Hominidae ;
+    ex:scientificName "Pongo" ;
+    ex:search_terms "pongo" ;
+    ex:taxonomicRank "Genus" ;
+    ex:verificationStatus "K" ;
+    owl:sameAs dbr:Orangutan,
+        wd:Q41050 .
+
+ex:Realm_Marine a ex:EcosystemRealm,
+        owl:NamedIndividual ;
+    rdfs:label "Marine Realm"@en,
+        "Ekosistem Laut (Marine)"@id ;
+    ex:realmAlignedWithSDG ex:SDG14 ;
+    ex:search_terms "ekosistem laut",
+        "laut",
+        "marine",
+        "perairan" ;
+    owl:sameAs dbr:Marine_ecosystem,
+        wd:Q3304561 .
+
+ex:S01 a ex:NewsArticle,
+        owl:NamedIndividual ;
+    rdfs:label "Badak sumatera kemungkinan punah kecuali ada tindakan mendesak, peringatan IUCN"@id ;
+    ex:publicationYear 2015 ;
+    ex:publisherName "IUCN" ;
+    ex:sourceOriginalTitle "Sumatran rhino likely to go extinct unless action is taken urgently, warns IUCN" ;
+    ex:sourceTitle "Badak sumatera kemungkinan punah kecuali ada tindakan mendesak, peringatan IUCN" ;
+    ex:sourceType "Rilis pers" ;
+    ex:sourceUrl "https://www.iucn.org/content/sumatran-rhino-likely-go-extinct-unless-action-taken-urgently-warns-iucn"^^xsd:anyURI .
+
+ex:S14 a ex:NewsArticle,
+        owl:NamedIndividual ;
+    rdfs:label "Status 'Genting' harus mendorong perlindungan komodo, kata aktivis"@id ;
+    ex:publicationYear 2021 ;
+    ex:publisherName "The Jakarta Post" ;
+    ex:sourceOriginalTitle "'Endangered' status should spur Komodo dragon protection: Activists" ;
+    ex:sourceTitle "Status 'Genting' harus mendorong perlindungan komodo, kata aktivis" ;
+    ex:sourceType "Berita" ;
+    ex:sourceUrl "https://www.thejakartapost.com/news/2021/09/17/endangered-status-should-spur-komodo-dragon-protection-activists"^^xsd:anyURI .
+
+ex:S29 a ex:ScientificPublication,
+        owl:NamedIndividual ;
+    rdfs:label "Skripsi/tesis gajah sumatra di TN Bukit Barisan Selatan (repositori)"@id ;
+    ex:publisherName "IPB University Repository" ;
+    ex:sourceOriginalTitle "Skripsi/tesis gajah sumatra di TN Bukit Barisan Selatan (repositori)" ;
+    ex:sourceTitle "Skripsi/tesis gajah sumatra di TN Bukit Barisan Selatan (repositori)" ;
+    ex:sourceType "Repositori ilmiah" ;
+    ex:sourceUrl "https://repository.ipb.ac.id/handle/123456789/164265"^^xsd:anyURI .
+
+ex:TN_Bukit_Barisan_Selatan a ex:NationalPark,
+        owl:NamedIndividual ;
+    rdfs:label "Taman Nasional Bukit Barisan Selatan"@id ;
+    ex:areaNameId "Taman Nasional Bukit Barisan Selatan" ;
+    ex:locatedInProvince ex:Province_Lampung ;
+    ex:search_terms "bukit barisan selatan",
+        "taman nasional bukit barisan selatan",
+        "tnbbs" ;
+    ex:supportedBySource ex:S29 ;
+    ex:verificationStatus "K" ;
+    owl:sameAs dbr:Bukit_Barisan_Selatan_National_Park,
+        wd:Q1309771 .
+
+ex:TN_Komodo a ex:NationalPark,
+        owl:NamedIndividual ;
+    rdfs:label "Taman Nasional Komodo"@id ;
+    ex:areaNameId "Taman Nasional Komodo" ;
+    ex:locatedInProvince ex:Province_Nusa_Tenggara_Timur ;
+    ex:search_terms "komodo national park",
+        "pulau komodo",
+        "pulau rinca",
+        "taman nasional komodo",
+        "tn komodo" ;
+    ex:supportedBySource ex:S14 ;
+    ex:verificationStatus "V" ;
+    owl:sameAs dbr:Komodo_National_Park,
+        wd:Q4520 .
+
+ex:Threat_Climate a ex:ClimateChangeImpact,
+        owl:NamedIndividual ;
+    rdfs:label "Perubahan iklim dan kenaikan muka laut"@id ;
+    ex:search_terms "climate change",
+        "kenaikan muka laut",
+        "perubahan iklim",
+        "sea level rise" ;
+    owl:sameAs dbr:Climate_change,
+        wd:Q125928 .
+
+ex:UU_32_2024 a ex:NationalLaw,
+        owl:NamedIndividual ;
+    rdfs:label "UU No. 32 Tahun 2024 tentang Perubahan atas UU No. 5 Tahun 1990"@id ;
+    ex:enactmentYear 2024 ;
+    ex:instrumentTitle "UU No. 32 Tahun 2024 tentang Perubahan atas UU No. 5 Tahun 1990" ;
+    ex:search_terms "perubahan uu ksdahe",
+        "uu 32 2024",
+        "uu 32 tahun 2024",
+        "uu no. 32 tahun 2024",
+        "uu no. 32 tahun 2024 tentang perubahan atas uu no. 5 tahun 1990" ;
+    ex:supportedBySource ex:S27 ;
+    ex:verificationStatus "V" ;
+    owl:sameAs wd:Q130294033 .
+
+ex:SDG14 a ex:SDGGoal,
+        owl:NamedIndividual ;
+    rdfs:label "SDG 14: Life Below Water"@en,
+        "SDG 14: Ekosistem Laut"@id ;
+    ex:sdgNumber 14 ;
+    ex:search_terms "ekosistem laut",
+        "goal 14",
+        "life below water",
+        "sdg 14",
+        "sdg14" ;
+    owl:sameAs dbr:Sustainable_Development_Goal_14,
+        wd:Q53581239 .
+
+ex:Threat_Disease a ex:Disease,
+        owl:NamedIndividual ;
+    rdfs:label "Penyakit (mis. septicemia epizootica pada kerbau)"@id ;
+    ex:search_terms "disease",
+        "hemorrhagic septicemia",
+        "penyakit",
+        "septicemia epizootica" ;
+    owl:sameAs dbr:Wildlife_disease,
+        wd:Q2570736 .
+
+ex:Mammalia a ex:TaxonomicClass,
+        owl:NamedIndividual ;
+    rdfs:label "Mammalia"@en,
+        "Mammalia"@id ;
+    ex:scientificName "Mammalia" ;
+    ex:search_terms "hewan menyusui",
+        "mamalia",
+        "mammalia" ;
+    ex:taxonomicRank "Class" ;
+    ex:verificationStatus "K" ;
+    owl:sameAs dbr:Mammal,
+        wd:Q7377 .
+
+ex:S04 a ex:NewsArticle,
+        owl:NamedIndividual ;
+    rdfs:label "Gajah sumatera kian dekat ke kepunahan, kata WWF"@id ;
+    ex:publicationYear 2012 ;
+    ex:publisherName "TimesLIVE" ;
+    ex:sourceOriginalTitle "Sumatran elephants driven closer to extinction - WWF" ;
+    ex:sourceTitle "Gajah sumatera kian dekat ke kepunahan, kata WWF" ;
+    ex:sourceType "Berita" ;
+    ex:sourceUrl "https://www.timeslive.co.za/news/sci-tech/2012-01-24-sumatran-elephants-driven-closer-to-extinction-wwf/"^^xsd:anyURI .
+
+ex:S05 a ex:NewsArticle,
+        owl:NamedIndividual ;
+    rdfs:label "Grafik: satwa terancam Sumatra-Kalimantan (WWF/IUCN/BBC)"@id ;
+    ex:publicationYear 2016 ;
+    ex:publisherName "The Straits Times" ;
+    ex:sourceOriginalTitle "Grafik: spesies terancam Sumatra-Kalimantan (WWF/IUCN/BBC)" ;
+    ex:sourceTitle "Grafik: satwa terancam Sumatra-Kalimantan (WWF/IUCN/BBC)" ;
+    ex:sourceType "Infografis" ;
+    ex:sourceUrl "https://static1.straitstimes.com.sg/s3fs-public/attachments/2016/12/30/st_20161230_wwf30_2840129.pdf"^^xsd:anyURI .
+
+ex:S07 a ex:NewsArticle,
+        owl:NamedIndividual ;
+    rdfs:label "Menyelamatkan 100 terakhir: badak jawa dan badak sumatera terancam"@id ;
+    ex:publicationYear 2025 ;
+    ex:publisherName "RRI / Voice of Indonesia" ;
+    ex:sourceOriginalTitle "Saving the Last 100: Javan and Sumatran Rhinos in Peril" ;
+    ex:sourceTitle "Menyelamatkan 100 terakhir: badak jawa dan badak sumatera terancam" ;
+    ex:sourceType "Berita" ;
+    ex:sourceUrl "https://rri.co.id/en/archipelago/1849199/saving-the-last-100-javan-and-sumatran-rhinos-in-peril"^^xsd:anyURI .
+
+ex:S21 a ex:NewsArticle,
+        owl:NamedIndividual ;
+    rdfs:label "11 spesies laut paling terancam punah tahun 2024"@id ;
+    ex:publicationYear 2024 ;
+    ex:publisherName "Earth.Org" ;
+    ex:sourceOriginalTitle "11 of the Most Endangered Species in the Ocean in 2024" ;
+    ex:sourceTitle "11 spesies laut paling terancam punah tahun 2024" ;
+    ex:sourceType "Artikel" ;
+    ex:sourceUrl "https://earth.org/endangered-species-in-the-ocean/"^^xsd:anyURI .
+
+ex:S22 a ex:OfficialReport,
+        owl:NamedIndividual ;
+    rdfs:label "Lembar fakta Busur Banda ISRA (merujuk Pierce & Norman 2016)"@id ;
+    ex:publicationYear 2024 ;
+    ex:publisherName "IUCN SSC Shark Specialist Group" ;
+    ex:sourceOriginalTitle "Banda Arc ISRA Factsheet (merujuk Pierce & Norman 2016)" ;
+    ex:sourceTitle "Lembar fakta Busur Banda ISRA (merujuk Pierce & Norman 2016)" ;
+    ex:sourceType "Lembar fakta" ;
+    ex:sourceUrl "https://sharkrayareas.org/wp-content/uploads/isra-factsheets/09Asia/Banda-Arc-09Asia.pdf"^^xsd:anyURI .
+
+ex:TN_Gunung_Leuser a ex:NationalPark,
+        owl:NamedIndividual ;
+    rdfs:label "Taman Nasional Gunung Leuser"@id ;
+    ex:areaNameId "Taman Nasional Gunung Leuser" ;
+    ex:locatedInProvince ex:Province_Aceh ;
+    ex:search_terms "gunung leuser",
+        "gunung leuser national park",
+        "taman nasional gunung leuser",
+        "tn gunung leuser" ;
+    ex:supportedBySource ex:S43 ;
+    ex:verificationStatus "K" ;
+    owl:sameAs dbr:Gunung_Leuser_National_Park,
+        wd:Q1335616 .
+
+ex:Threat_Overfishing a ex:Overfishing,
+        owl:NamedIndividual ;
+    rdfs:label "Penangkapan berlebih dan interaksi perikanan"@id ;
+    ex:search_terms "interaksi perikanan",
+        "overfishing",
+        "penangkapan berlebih",
+        "perikanan bagan" ;
+    owl:sameAs dbr:Overfishing,
+        wd:Q331828 .
+
+ex:Panthera_pardus_melas a ex:Subspecies,
+        owl:NamedIndividual ;
+    rdfs:label "Macan Tutul Jawa"@id ;
+    ex:commonNameId "Macan Tutul Jawa" ;
+    ex:hasAssessment ex:Assessment_10_Panthera_pardus_melas_CR_undated,
+        ex:NLP_Assess_DOC_10_02_3cee2cc1_Panthera_pardus_melas_IUCN_CR ;
+    ex:hasCurrentIUCNStatus ex:IUCN_CR ;
+    ex:hasDirectParentTaxon ex:Panthera_pardus ;
+    ex:hasLegalProtectionRecord ex:LegalRec_08_Panthera_pardus_melas_Permen_LHK_P106_2018,
+        ex:LegalRec_23_Panthera_pardus_melas_Appendix_I ;
+    ex:hasOccurrenceRecord ex:NLP_Occurrence_DOC_10_01_3cee2cc1_Panthera_pardus_melas_TN_Ujung_Kulon,
+        ex:Occurrence_02_Panthera_pardus_melas_TN_Ujung_Kulon ;
+    ex:inhabitsRealm ex:Realm_Terrestrial ;
+    ex:listedInCITES ex:CITES_Appendix_I ;
+    ex:occursIn ex:TN_Ujung_Kulon ;
+    ex:protectedBy ex:Permen_LHK_P106_2018 ;
+    ex:scientificName "Panthera pardus melas" ;
+    ex:search_terms "javan leopard",
+        "macan kumbang",
+        "macan tutul jawa",
+        "panthera pardus melas" ;
+    ex:taxonAlignedWithSDG ex:SDG15 ;
+    ex:taxonomicRank "Subspecies" ;
+    ex:verificationStatus "K" ;
+    owl:sameAs dbr:Javan_leopard,
+        wd:Q841950 .
+
+ex:Pongo_tapanuliensis a ex:MammalSpecies,
+        owl:NamedIndividual ;
+    rdfs:label "Orangutan Tapanuli"@id ;
+    ex:commonNameId "Orangutan Tapanuli" ;
+    ex:hasAssessment ex:Assessment_05_Pongo_tapanuliensis_CR_2017,
+        ex:NLP_Assess_DOC_07_03_538a08d5_Pongo_tapanuliensis_IUCN_CR ;
+    ex:hasCurrentIUCNStatus ex:IUCN_CR ;
+    ex:hasDirectParentTaxon ex:Pongo ;
+    ex:hasLegalProtectionRecord ex:LegalRec_04_Pongo_tapanuliensis_Permen_LHK_P106_2018,
+        ex:LegalRec_21_Pongo_tapanuliensis_Appendix_I ;
+    ex:hasThreatRecord ex:NLP_ThreatRec_DOC_07_04_538a08d5_Pongo_tapanuliensis_Threat_Infrastructure,
+        ex:NLP_ThreatRec_DOC_07_05_538a08d5_Pongo_tapanuliensis_Threat_SmallPop ;
+    ex:inhabitsRealm ex:Realm_Terrestrial ;
+    ex:listedInCITES ex:CITES_Appendix_I ;
+    ex:protectedBy ex:Permen_LHK_P106_2018 ;
+    ex:scientificName "Pongo tapanuliensis" ;
+    ex:search_terms "orangutan tapanuli",
+        "pongo tapanuliensis",
+        "tapanuli orangutan" ;
+    ex:taxonAlignedWithSDG ex:SDG15 ;
+    ex:taxonomicRank "Species" ;
+    ex:threatenedBy ex:Threat_Infrastructure,
+        ex:Threat_SmallPop ;
+    ex:verificationStatus "K" ;
+    owl:sameAs dbr:Tapanuli_orangutan,
+        wd:Q42564025 .
+
+ex:S08 a ex:OfficialReport,
+        owl:NamedIndividual ;
+    rdfs:label "Taman Nasional Ujung Kulon, Prospek Warisan Dunia IUCN"@id ;
+    ex:publicationYear 2025 ;
+    ex:publisherName "IUCN" ;
+    ex:sourceOriginalTitle "Ujung Kulon National Park - IUCN World Heritage Outlook" ;
+    ex:sourceTitle "Taman Nasional Ujung Kulon, Prospek Warisan Dunia IUCN" ;
+    ex:sourceType "Laporan IUCN" ;
+    ex:sourceUrl "https://worldheritageoutlook.iucn.org/node/1052"^^xsd:anyURI .
+
+ex:S11 a ex:NewsArticle,
+        owl:NamedIndividual ;
+    rdfs:label "Komodo kini berstatus Genting karena kenaikan muka laut mengancam kelangsungan hidupnya"@id ;
+    ex:publicationYear 2021 ;
+    ex:publisherName "Natural History Museum (London)" ;
+    ex:sourceOriginalTitle "Komodo dragon is now listed as Endangered as rising sea levels threaten its survival" ;
+    ex:sourceTitle "Komodo kini berstatus Genting karena kenaikan muka laut mengancam kelangsungan hidupnya" ;
+    ex:sourceType "Berita" ;
+    ex:sourceUrl "https://www.nhm.ac.uk/discover/news/2021/september/komodo-dragon-is-now-listed-as-endangered-from-rising-sea-levels.html"^^xsd:anyURI .
+
+ex:S42 a ex:NewsArticle,
+        owl:NamedIndividual ;
+    rdfs:label "5 hewan terancam punah di Sumatra, habitat rusak akibat sawit"@id ;
+    ex:publisherName "IDN Times" ;
+    ex:sourceOriginalTitle "5 hewan terancam punah di Sumatra, habitat rusak akibat sawit" ;
+    ex:sourceTitle "5 hewan terancam punah di Sumatra, habitat rusak akibat sawit" ;
+    ex:sourceType "Berita" ;
+    ex:sourceUrl "https://www.idntimes.com/science/discovery/5-hewan-terancam-punah-di-sumatra-habitat-rusak-akibat-sawit-c1c2-01-b11wj-yn9b87"^^xsd:anyURI .
+
+ex:Threat_Infrastructure a ex:InfrastructureDevelopment,
+        owl:NamedIndividual ;
+    rdfs:label "Pembangunan infrastruktur di habitat"@id ;
+    ex:search_terms "coastal development",
+        "pembangunan bandara",
+        "pembangunan infrastruktur",
+        "pembangunan pesisir" ;
+    owl:sameAs dbr:Infrastructure,
+        wd:Q121359 .
+
+ex:Threat_MarinePollution a ex:MarinePollution,
+        owl:NamedIndividual ;
+    rdfs:label "Pencemaran laut dan sampah plastik"@id ;
+    ex:search_terms "marine pollution",
+        "pencemaran laut",
+        "plastik",
+        "sampah plastik" ;
+    owl:sameAs dbr:Marine_pollution,
+        wd:Q1058325 .
+
+ex:Bos_javanicus a ex:MammalSpecies,
+        owl:NamedIndividual ;
+    rdfs:label "Banteng"@id ;
+    ex:commonNameId "Banteng" ;
+    ex:hasAssessment ex:Assessment_18_Bos_javanicus_EN_undated,
+        ex:NLP_Assess_DOC_10_03_cb1c4d0e_Bos_javanicus_IUCN_EN ;
+    ex:hasCurrentIUCNStatus ex:IUCN_EN ;
+    ex:hasDirectParentTaxon ex:Bos ;
+    ex:hasLegalProtectionRecord ex:LegalRec_13_Bos_javanicus_Permen_LHK_P106_2018,
+        ex:NLP_LegalRec_DOC_10_06_cb1c4d0e_Bos_javanicus_UU_32_2024 ;
+    ex:hasOccurrenceRecord ex:Occurrence_03_Bos_javanicus_TN_Ujung_Kulon ;
+    ex:hasThreatRecord ex:NLP_ThreatRec_DOC_10_04_cb1c4d0e_Bos_javanicus_Threat_Poaching,
+        ex:NLP_ThreatRec_DOC_10_05_cb1c4d0e_Bos_javanicus_Threat_Disease ;
+    ex:inhabitsRealm ex:Realm_Terrestrial ;
+    ex:occursIn ex:TN_Ujung_Kulon ;
+    ex:protectedBy ex:Permen_LHK_P106_2018,
+        ex:UU_32_2024 ;
+    ex:scientificName "Bos javanicus" ;
+    ex:search_terms "banteng",
+        "banteng javan",
+        "bos javanicus",
+        "sapi banteng",
+        "tembadau" ;
+    ex:taxonAlignedWithSDG ex:SDG15 ;
+    ex:taxonomicRank "Species" ;
+    ex:threatenedBy ex:Threat_Disease,
+        ex:Threat_Poaching ;
+    ex:verificationStatus "K" ;
+    owl:sameAs dbr:Banteng,
+        wd:Q183035 .
+
+ex:Panthera_tigris_sumatrae a ex:Subspecies,
+        owl:NamedIndividual ;
+    rdfs:label "Harimau Sumatera"@id ;
+    ex:commonNameId "Harimau Sumatera" ;
+    ex:hasAssessment ex:Assessment_01_Panthera_tigris_sumatrae_CR_undated ;
+    ex:hasCurrentIUCNStatus ex:IUCN_CR ;
+    ex:hasDirectParentTaxon ex:Panthera_tigris ;
+    ex:hasLegalProtectionRecord ex:LegalRec_01_Panthera_tigris_sumatrae_Permen_LHK_P106_2018,
+        ex:LegalRec_18_Panthera_tigris_sumatrae_Appendix_I ;
+    ex:hasPopulationEstimate ex:PopEst_07_Panthera_tigris_sumatrae_2016 ;
+    ex:hasThreatRecord ex:NLP_ThreatRec_DOC_02_01_7f1fd65c_Panthera_tigris_sumatrae_Threat_HabitatLoss,
+        ex:NLP_ThreatRec_DOC_02_02_7f1fd65c_Panthera_tigris_sumatrae_Threat_Poaching,
+        ex:ThreatRec_09_Panthera_tigris_sumatrae_HabitatLoss ;
+    ex:inhabitsRealm ex:Realm_Terrestrial ;
+    ex:listedInCITES ex:CITES_Appendix_I ;
+    ex:protectedBy ex:Permen_LHK_P106_2018 ;
+    ex:scientificName "Panthera tigris sumatrae" ;
+    ex:search_terms "harimau sumatera",
+        "harimau sumatra",
+        "macan loreng sumatera",
+        "p. t. sumatrae",
+        "panthera tigris sumatrae",
+        "sumatran tiger" ;
+    ex:taxonAlignedWithSDG ex:SDG15 ;
+    ex:taxonomicRank "Subspecies" ;
+    ex:threatenedBy ex:Threat_HabitatLoss,
+        ex:Threat_Poaching ;
+    ex:verificationStatus "K" ;
+    owl:sameAs dbr:Sumatran_tiger,
+        wd:Q191129 .
+
+ex:S44 a ex:RegulatoryDocument,
+        owl:NamedIndividual ;
+    rdfs:label "Lampiran Permen LHK P.20/2018 (memuat Bos javanicus, Bubalus depressicornis)"@id ;
+    ex:publicationYear 2018 ;
+    ex:publisherName "Tahura R. Soerjo (Dishut Jatim)" ;
+    ex:sourceOriginalTitle "Lampiran Permen LHK P.20/2018 (memuat Bos javanicus, Bubalus depressicornis)" ;
+    ex:sourceTitle "Lampiran Permen LHK P.20/2018 (memuat Bos javanicus, Bubalus depressicornis)" ;
+    ex:sourceType "Regulasi" ;
+    ex:sourceUrl "https://tahurarsoerjo.dishut.jatimprov.go.id/docs/Permenlhk%20No.%20P.20%20Tahun%202018.pdf"^^xsd:anyURI .
+
+ex:Chelonia_mydas a ex:ReptileSpecies,
+        owl:NamedIndividual ;
+    rdfs:label "Penyu Hijau"@id ;
+    ex:commonNameId "Penyu Hijau" ;
+    ex:hasAssessment ex:Assessment_15_Chelonia_mydas_EN_undated,
+        ex:Assessment_16_Chelonia_mydas_LC_2025,
+        ex:NLP_Assess_DOC_06_05_2e67220c_Chelonia_mydas_IUCN_LC ;
+    ex:hasCurrentIUCNStatus ex:IUCN_LC ;
+    ex:hasDirectParentTaxon ex:Chelonia ;
+    ex:hasLegalProtectionRecord ex:LegalRec_12_Chelonia_mydas_Permen_LHK_P106_2018,
+        ex:LegalRec_26_Chelonia_mydas_Appendix_I,
+        ex:NLP_LegalRec_DOC_06_06_2e67220c_Chelonia_mydas_PP_7_1999 ;
+    ex:hasOccurrenceRecord ex:Occurrence_10_Chelonia_mydas_KKP_Raja_Ampat ;
+    ex:hasThreatRecord ex:ThreatRec_27_Chelonia_mydas_Poaching ;
+    ex:inhabitsRealm ex:Realm_Marine ;
+    ex:listedInCITES ex:CITES_Appendix_I ;
+    ex:occursIn ex:KKP_Raja_Ampat ;
+    ex:protectedBy ex:PP_7_1999,
+        ex:Permen_LHK_P106_2018 ;
+    ex:scientificName "Chelonia mydas" ;
+    ex:search_terms "chelonia mydas",
+        "green sea turtle",
+        "green turtle",
+        "penyu hijau" ;
+    ex:taxonAlignedWithSDG ex:SDG14 ;
+    ex:taxonomicRank "Species" ;
+    ex:threatenedBy ex:Threat_Poaching ;
+    ex:verificationStatus "K" ;
+    owl:sameAs dbr:Green_sea_turtle,
+        wd:Q199458 .
+
+ex:Dicerorhinus_sumatrensis a ex:MammalSpecies,
+        owl:NamedIndividual ;
+    rdfs:label "Badak Sumatera"@id ;
+    ex:commonNameId "Badak Sumatera" ;
+    ex:hasAssessment ex:Assessment_07_Dicerorhinus_sumatrensis_CR_2020 ;
+    ex:hasCurrentIUCNStatus ex:IUCN_CR ;
+    ex:hasDirectParentTaxon ex:Dicerorhinus ;
+    ex:hasLegalProtectionRecord ex:LegalRec_06_Dicerorhinus_sumatrensis_Permen_LHK_P106_2018,
+        ex:LegalRec_17_Dicerorhinus_sumatrensis_Appendix_I ;
+    ex:hasOccurrenceRecord ex:NLP_Occurrence_DOC_09_01_a8f14845_Dicerorhinus_sumatrensis_TN_Gunung_Leuser ;
+    ex:hasPopulationEstimate ex:PopEst_04_Dicerorhinus_sumatrensis_2015 ;
+    ex:hasThreatRecord ex:NLP_ThreatRec_DOC_09_02_2fea5aa5_Dicerorhinus_sumatrensis_Threat_SmallPop,
+        ex:ThreatRec_06_Dicerorhinus_sumatrensis_HabitatLoss,
+        ex:ThreatRec_07_Dicerorhinus_sumatrensis_SmallPop ;
+    ex:inhabitsRealm ex:Realm_Terrestrial ;
+    ex:listedInCITES ex:CITES_Appendix_I ;
+    ex:occursIn ex:TN_Gunung_Leuser ;
+    ex:protectedBy ex:Permen_LHK_P106_2018 ;
+    ex:scientificName "Dicerorhinus sumatrensis" ;
+    ex:search_terms "badak bercula dua",
+        "badak sumatera",
+        "badak sumatra",
+        "dicerorhinus sumatrensis",
+        "sumatran rhino",
+        "sumatran rhinoceros" ;
+    ex:taxonAlignedWithSDG ex:SDG15 ;
+    ex:taxonomicRank "Species" ;
+    ex:threatenedBy ex:Threat_HabitatLoss,
+        ex:Threat_SmallPop ;
+    ex:verificationStatus "K" ;
+    owl:sameAs dbr:Sumatran_rhinoceros,
+        wd:Q29220 .
+
+ex:Elephas_maximus_sumatranus a ex:Subspecies,
+        owl:NamedIndividual ;
+    rdfs:label "Gajah Sumatera"@id ;
+    ex:commonNameId "Gajah Sumatera" ;
+    ex:hasAssessment ex:Assessment_08_Elephas_maximus_sumatranus_EN_undated,
+        ex:Assessment_09_Elephas_maximus_sumatranus_CR_2011 ;
+    ex:hasCurrentIUCNStatus ex:IUCN_CR ;
+    ex:hasDirectParentTaxon ex:Elephas_maximus ;
+    ex:hasLegalProtectionRecord ex:LegalRec_07_Elephas_maximus_sumatranus_Permen_LHK_P106_2018,
+        ex:LegalRec_22_Elephas_maximus_sumatranus_Appendix_I ;
+    ex:hasOccurrenceRecord ex:NLP_Occurrence_DOC_08_01_b304cf23_Elephas_maximus_sumatranus_TN_Bukit_Barisan_Selatan,
+        ex:Occurrence_06_Elephas_maximus_sumatranus_TN_Bukit_Barisan_Selatan ;
+    ex:hasPopulationEstimate ex:PopEst_05_Elephas_maximus_sumatranus_2016 ;
+    ex:hasThreatRecord ex:ThreatRec_08_Elephas_maximus_sumatranus_HabitatLoss ;
+    ex:inhabitsRealm ex:Realm_Terrestrial ;
+    ex:listedInCITES ex:CITES_Appendix_I ;
+    ex:occursIn ex:TN_Bukit_Barisan_Selatan ;
+    ex:protectedBy ex:Permen_LHK_P106_2018 ;
+    ex:scientificName "Elephas maximus sumatranus" ;
+    ex:search_terms "elephas maximus sumatranus",
+        "elephas maximus sumatrensis",
+        "gajah sumatera",
+        "gajah sumatra",
+        "sumatran elephant" ;
+    ex:taxonAlignedWithSDG ex:SDG15 ;
+    ex:taxonomicRank "Subspecies" ;
+    ex:threatenedBy ex:Threat_HabitatLoss ;
+    ex:verificationStatus "K" ;
+    owl:sameAs dbr:Sumatran_elephant,
+        wd:Q1926485 .
+
+ex:Pongo_pygmaeus a ex:MammalSpecies,
+        owl:NamedIndividual ;
+    rdfs:label "Orangutan Kalimantan"@id ;
+    ex:commonNameId "Orangutan Kalimantan" ;
+    ex:hasAssessment ex:Assessment_03_Pongo_pygmaeus_EN_undated,
+        ex:Assessment_04_Pongo_pygmaeus_CR_2016 ;
+    ex:hasCurrentIUCNStatus ex:IUCN_CR ;
+    ex:hasDirectParentTaxon ex:Pongo ;
+    ex:hasLegalProtectionRecord ex:LegalRec_03_Pongo_pygmaeus_Permen_LHK_P106_2018,
+        ex:LegalRec_20_Pongo_pygmaeus_Appendix_I ;
+    ex:hasThreatRecord ex:NLP_ThreatRec_DOC_07_01_ad2d82d6_Pongo_pygmaeus_Threat_HabitatLoss,
+        ex:NLP_ThreatRec_DOC_07_02_ad2d82d6_Pongo_pygmaeus_Threat_Poaching,
+        ex:ThreatRec_10_Pongo_pygmaeus_Poaching,
+        ex:ThreatRec_11_Pongo_pygmaeus_HabitatLoss ;
+    ex:inhabitsRealm ex:Realm_Terrestrial ;
+    ex:listedInCITES ex:CITES_Appendix_I ;
+    ex:protectedBy ex:Permen_LHK_P106_2018 ;
+    ex:scientificName "Pongo pygmaeus" ;
+    ex:search_terms "bornean orangutan",
+        "borneo orangutan",
+        "orangutan borneo",
+        "orangutan kalimantan",
+        "pongo pygmaeus" ;
+    ex:taxonAlignedWithSDG ex:SDG15 ;
+    ex:taxonomicRank "Species" ;
+    ex:threatenedBy ex:Threat_HabitatLoss,
+        ex:Threat_Poaching ;
+    ex:verificationStatus "K" ;
+    owl:sameAs dbr:Bornean_orangutan,
+        wd:Q599672 .
+
+ex:S06 a ex:NewsArticle,
+        owl:NamedIndividual ;
+    rdfs:label "Estimasi 87-100 badak jawa di TN Ujung Kulon (ANTARA)"@id ;
+    ex:publicationYear 2025 ;
+    ex:publisherName "ANTARA" ;
+    ex:sourceOriginalTitle "Estimates suggest 87-100 Javan rhinos in Ujung Kulon (ANTARA)" ;
+    ex:sourceTitle "Estimasi 87-100 badak jawa di TN Ujung Kulon (ANTARA)" ;
+    ex:sourceType "Berita" ;
+    ex:sourceUrl "https://en.antaranews.com/news/372125/homepage-v2.html"^^xsd:anyURI .
+
+ex:S15 a ex:NewsArticle,
+        owl:NamedIndividual ;
+    rdfs:label "Jalak Bali, burung eksotis Indonesia yang terancam punah"@id ;
+    ex:publicationYear 2025 ;
+    ex:publisherName "Mongabay Indonesia" ;
+    ex:sourceOriginalTitle "Jalak Bali, burung eksotis Indonesia yang terancam punah" ;
+    ex:sourceTitle "Jalak Bali, burung eksotis Indonesia yang terancam punah" ;
+    ex:sourceType "Berita" ;
+    ex:sourceUrl "https://mongabay.co.id/2025/04/13/jalak-bali-burung-eksotis-indonesia-yang-terancam-punah/"^^xsd:anyURI .
+
+ex:S23 a ex:NewsArticle,
+        owl:NamedIndividual ;
+    rdfs:label "Riset ungkap hiu paus betah di Bentang Laut Kepala Burung Papua"@id ;
+    ex:publicationYear 2025 ;
+    ex:publisherName "Mongabay Indonesia" ;
+    ex:sourceOriginalTitle "Riset ungkap hiu paus betah di Bentang Laut Kepala Burung Papua" ;
+    ex:sourceTitle "Riset ungkap hiu paus betah di Bentang Laut Kepala Burung Papua" ;
+    ex:sourceType "Berita" ;
+    ex:sourceUrl "https://mongabay.co.id/2025/08/30/riset-ungkap-hiu-paus-betah-di-bentang-kepala-burung-papua/"^^xsd:anyURI .
+
+ex:KKP_Raja_Ampat a ex:MarineProtectedArea,
+        owl:NamedIndividual ;
+    rdfs:label "Kawasan Konservasi Perairan Kepulauan Raja Ampat"@id ;
+    ex:areaNameId "Kawasan Konservasi Perairan Kepulauan Raja Ampat" ;
+    ex:locatedInProvince ex:Province_Papua_Barat_Daya ;
+    ex:search_terms "kepulauan raja ampat",
+        "kkp raja ampat",
+        "raja ampat",
+        "raja ampat marine" ;
+    ex:supportedBySource ex:S20,
+        ex:S22 ;
+    ex:verificationStatus "V" ;
+    rdfs:seeAlso dbr:Raja_Ampat_Islands,
+        wd:Q15088317 .
+
+ex:TN_Ujung_Kulon a ex:NationalPark,
+        owl:NamedIndividual ;
+    rdfs:label "Taman Nasional Ujung Kulon"@id ;
+    ex:areaNameId "Taman Nasional Ujung Kulon" ;
+    ex:locatedInProvince ex:Province_Banten ;
+    ex:search_terms "taman nasional ujung kulon",
+        "tn ujung kulon",
+        "ujung kulon",
+        "ujung kulon national park" ;
+    ex:supportedBySource ex:S06,
+        ex:S08 ;
+    ex:verificationStatus "V" ;
+    owl:sameAs dbr:Ujung_Kulon_National_Park,
+        wd:Q4522 .
+
+ex:Threat_IllegalTrade a ex:IllegalWildlifeTrade,
+        owl:NamedIndividual ;
+    rdfs:label "Perdagangan satwa liar ilegal"@id ;
+    ex:search_terms "cagebird trade",
+        "illegal pet trade",
+        "illegal wildlife trade",
+        "perdagangan ilegal",
+        "perdagangan satwa ilegal",
+        "perdagangan satwa liar" ;
+    owl:sameAs dbr:Wildlife_smuggling,
+        wd:Q8001464 .
+
+ex:Pongo_abelii a ex:MammalSpecies,
+        owl:NamedIndividual ;
+    rdfs:label "Orangutan Sumatera"@id ;
+    ex:commonNameId "Orangutan Sumatera" ;
+    ex:hasAssessment ex:Assessment_02_Pongo_abelii_CR_2008 ;
+    ex:hasCurrentIUCNStatus ex:IUCN_CR ;
+    ex:hasDirectParentTaxon ex:Pongo ;
+    ex:hasLegalProtectionRecord ex:LegalRec_02_Pongo_abelii_Permen_LHK_P106_2018,
+        ex:LegalRec_19_Pongo_abelii_Appendix_I,
+        ex:NLP_LegalRec_DOC_02_06_e7b4b478_Pongo_abelii_CITES_Appendix_I ;
+    ex:hasOccurrenceRecord ex:NLP_Occurrence_DOC_02_03_e7b4b478_Pongo_abelii_TN_Gunung_Leuser,
+        ex:Occurrence_07_Pongo_abelii_TN_Gunung_Leuser ;
+    ex:hasPopulationEstimate ex:PopEst_06_Pongo_abelii_2016 ;
+    ex:hasThreatRecord ex:NLP_ThreatRec_DOC_02_04_e7b4b478_Pongo_abelii_Threat_HabitatLoss,
+        ex:NLP_ThreatRec_DOC_02_05_e7b4b478_Pongo_abelii_Threat_IllegalTrade,
+        ex:ThreatRec_12_Pongo_abelii_IllegalTrade ;
+    ex:inhabitsRealm ex:Realm_Terrestrial ;
+    ex:listedInCITES ex:CITES_Appendix_I ;
+    ex:occursIn ex:TN_Gunung_Leuser ;
+    ex:protectedBy ex:Permen_LHK_P106_2018 ;
+    ex:scientificName "Pongo abelii" ;
+    ex:search_terms "mawas sumatera",
+        "orangutan sumatera",
+        "orangutan sumatra",
+        "pongo abelii",
+        "sumatran orangutan" ;
+    ex:taxonAlignedWithSDG ex:SDG15 ;
+    ex:taxonomicRank "Species" ;
+    ex:threatenedBy ex:Threat_HabitatLoss,
+        ex:Threat_IllegalTrade ;
+    ex:verificationStatus "K" ;
+    owl:sameAs dbr:Sumatran_orangutan,
+        wd:Q543424 .
+
+ex:S02 a ex:NewsArticle,
+        owl:NamedIndividual ;
+    rdfs:label "Lembaga konservasi: orangutan Kalimantan kini sangat terancam punah (AP)"@id ;
+    ex:publicationYear 2016 ;
+    ex:publisherName "Associated Press / Fox News" ;
+    ex:sourceOriginalTitle "Conservation group: Bornean orangutan now critically endangered (AP)" ;
+    ex:sourceTitle "Lembaga konservasi: orangutan Kalimantan kini sangat terancam punah (AP)" ;
+    ex:sourceType "Berita" ;
+    ex:sourceUrl "https://www.foxnews.com/world/conservation-group-bornean-orangutan-critically-endangered"^^xsd:anyURI .
+
+ex:Threat_SmallPop a ex:SmallPopulationEffect,
+        owl:NamedIndividual ;
+    rdfs:label "Populasi kecil, inbreeding, rentang sempit"@id ;
+    ex:search_terms "inbreeding",
+        "perkawinan sedarah",
+        "populasi kecil",
+        "rentang terbatas",
+        "small population" ;
+    owl:sameAs dbr:Small_population_size,
+        wd:Q7543566 .
+
+ex:IUCN_EN a ex:ThreatenedCategory,
+        owl:NamedIndividual ;
+    rdfs:label "Endangered"@en,
+        "Genting / Terancam Punah (Endangered)"@id ;
+    ex:iucnCode "EN" ;
+    ex:search_terms "en",
+        "endangered",
+        "genting",
+        "terancam punah" ;
+    owl:sameAs dbr:Endangered_species_\(IUCN_status\),
+        wd:Q96377276 .
+
+ex:Realm_Terrestrial a ex:EcosystemRealm,
+        owl:NamedIndividual ;
+    rdfs:label "Terrestrial Realm"@en,
+        "Ekosistem Darat (Terrestrial)"@id ;
+    ex:realmAlignedWithSDG ex:SDG15 ;
+    ex:search_terms "darat",
+        "ekosistem darat",
+        "terrestrial" ;
+    owl:sameAs dbr:Terrestrial_ecosystem,
+        wd:Q3718755 .
+
+ex:Rhincodon_typus a ex:FishSpecies,
+        owl:NamedIndividual ;
+    rdfs:label "Hiu Paus"@id ;
+    ex:commonNameId "Hiu Paus" ;
+    ex:hasAssessment ex:Assessment_17_Rhincodon_typus_EN_2016 ;
+    ex:hasCurrentIUCNStatus ex:IUCN_EN ;
+    ex:hasDirectParentTaxon ex:Rhincodon ;
+    ex:hasLegalProtectionRecord ex:LegalRec_14_Rhincodon_typus_Kepmen_KP_18_2013,
+        ex:LegalRec_27_Rhincodon_typus_Appendix_II,
+        ex:NLP_LegalRec_DOC_05_05_d80a408b_Rhincodon_typus_Kepmen_KP_18_2013 ;
+    ex:hasOccurrenceRecord ex:NLP_Occurrence_DOC_05_01_4008ca9d_Rhincodon_typus_KKP_Kaimana,
+        ex:NLP_Occurrence_DOC_05_02_4008ca9d_Rhincodon_typus_KKP_Raja_Ampat,
+        ex:Occurrence_08_Rhincodon_typus_KKP_Raja_Ampat,
+        ex:Occurrence_09_Rhincodon_typus_KKP_Kaimana ;
+    ex:hasThreatRecord ex:NLP_ThreatRec_DOC_05_03_d80a408b_Rhincodon_typus_Threat_Overfishing,
+        ex:NLP_ThreatRec_DOC_05_04_d80a408b_Rhincodon_typus_Threat_MarinePollution,
+        ex:ThreatRec_21_Rhincodon_typus_Overfishing,
+        ex:ThreatRec_22_Rhincodon_typus_MarinePollution ;
+    ex:inhabitsRealm ex:Realm_Marine ;
+    ex:listedInCITES ex:CITES_Appendix_II ;
+    ex:occursIn ex:KKP_Kaimana,
+        ex:KKP_Raja_Ampat ;
+    ex:protectedBy ex:Kepmen_KP_18_2013 ;
+    ex:scientificName "Rhincodon typus" ;
+    ex:search_terms "hiu paus",
+        "hiu tutul",
+        "rhincodon typus",
+        "whale shark" ;
+    ex:taxonAlignedWithSDG ex:SDG14 ;
+    ex:taxonomicRank "Species" ;
+    ex:threatenedBy ex:Threat_MarinePollution,
+        ex:Threat_Overfishing ;
+    ex:verificationStatus "K" ;
+    owl:sameAs dbr:Whale_shark,
+        wd:Q80378 .
+
+ex:SDG15 a ex:SDGGoal,
+        owl:NamedIndividual ;
+    rdfs:label "SDG 15: Life on Land"@en,
+        "SDG 15: Ekosistem Darat"@id ;
+    ex:sdgNumber 15 ;
+    ex:search_terms "ekosistem darat",
+        "goal 15",
+        "life on land",
+        "sdg 15",
+        "sdg15" ;
+    owl:sameAs dbr:Sustainable_Development_Goal_15,
+        wd:Q53581245 .
+
+ex:Eretmochelys_imbricata a ex:ReptileSpecies,
+        owl:NamedIndividual ;
+    rdfs:label "Penyu Sisik"@id ;
+    ex:commonNameId "Penyu Sisik" ;
+    ex:hasAssessment ex:Assessment_14_Eretmochelys_imbricata_CR_undated,
+        ex:NLP_Assess_DOC_06_02_1bf27b97_Eretmochelys_imbricata_IUCN_CR ;
+    ex:hasCurrentIUCNStatus ex:IUCN_CR ;
+    ex:hasDirectParentTaxon ex:Eretmochelys ;
+    ex:hasLegalProtectionRecord ex:LegalRec_11_Eretmochelys_imbricata_Permen_LHK_P106_2018,
+        ex:LegalRec_25_Eretmochelys_imbricata_Appendix_I ;
+    ex:hasOccurrenceRecord ex:NLP_Occurrence_DOC_06_01_1bf27b97_Eretmochelys_imbricata_KKP_Raja_Ampat,
+        ex:NLP_Occurrence_DOC_12_01_5b5b1e14_Eretmochelys_imbricata_KKP_Raja_Ampat,
+        ex:Occurrence_11_Eretmochelys_imbricata_KKP_Raja_Ampat ;
+    ex:hasThreatRecord ex:NLP_ThreatRec_DOC_06_03_1bf27b97_Eretmochelys_imbricata_Threat_MarinePollution,
+        ex:NLP_ThreatRec_DOC_06_04_1bf27b97_Eretmochelys_imbricata_Threat_Poaching,
+        ex:ThreatRec_23_Eretmochelys_imbricata_Infrastructure,
+        ex:ThreatRec_24_Eretmochelys_imbricata_MarinePollution,
+        ex:ThreatRec_25_Eretmochelys_imbricata_Overfishing,
+        ex:ThreatRec_26_Eretmochelys_imbricata_Poaching ;
+    ex:inhabitsRealm ex:Realm_Marine ;
+    ex:listedInCITES ex:CITES_Appendix_I ;
+    ex:occursIn ex:KKP_Raja_Ampat ;
+    ex:protectedBy ex:Permen_LHK_P106_2018 ;
+    ex:scientificName "Eretmochelys imbricata" ;
+    ex:search_terms "eretmochelys imbricata",
+        "hawksbill",
+        "hawksbill turtle",
+        "penyu sisik" ;
+    ex:taxonAlignedWithSDG ex:SDG14 ;
+    ex:taxonomicRank "Species" ;
+    ex:threatenedBy ex:Threat_Infrastructure,
+        ex:Threat_MarinePollution,
+        ex:Threat_Overfishing,
+        ex:Threat_Poaching ;
+    ex:verificationStatus "K" ;
+    owl:sameAs dbr:Hawksbill_sea_turtle,
+        wd:Q203538 .
+
+ex:Leucopsar_rothschildi a ex:BirdSpecies,
+        owl:NamedIndividual ;
+    rdfs:label "Jalak Bali"@id ;
+    ex:commonNameId "Jalak Bali" ;
+    ex:hasAssessment ex:Assessment_11_Leucopsar_rothschildi_CR_1994,
+        ex:NLP_Assess_DOC_03_03_f20dcce3_Leucopsar_rothschildi_IUCN_CR ;
+    ex:hasCurrentIUCNStatus ex:IUCN_CR ;
+    ex:hasDirectParentTaxon ex:Leucopsar ;
+    ex:hasLegalProtectionRecord ex:LegalRec_09_Leucopsar_rothschildi_Permen_LHK_P106_2018,
+        ex:LegalRec_15_Leucopsar_rothschildi_Appendix_I ;
+    ex:hasOccurrenceRecord ex:Occurrence_05_Leucopsar_rothschildi_TN_Bali_Barat ;
+    ex:hasPopulationEstimate ex:PopEst_11_Leucopsar_rothschildi_2020 ;
+    ex:hasThreatRecord ex:NLP_ThreatRec_DOC_03_01_f20dcce3_Leucopsar_rothschildi_Threat_IllegalTrade,
+        ex:NLP_ThreatRec_DOC_03_02_f20dcce3_Leucopsar_rothschildi_Threat_SmallPop,
+        ex:ThreatRec_16_Leucopsar_rothschildi_IllegalTrade,
+        ex:ThreatRec_17_Leucopsar_rothschildi_Poaching,
+        ex:ThreatRec_18_Leucopsar_rothschildi_HabitatLoss,
+        ex:ThreatRec_19_Leucopsar_rothschildi_Infrastructure,
+        ex:ThreatRec_20_Leucopsar_rothschildi_SmallPop ;
+    ex:inhabitsRealm ex:Realm_Terrestrial ;
+    ex:listedInCITES ex:CITES_Appendix_I ;
+    ex:occursIn ex:TN_Bali_Barat ;
+    ex:protectedBy ex:Permen_LHK_P106_2018 ;
+    ex:scientificName "Leucopsar rothschildi" ;
+    ex:search_terms "bali myna",
+        "bali starling",
+        "curik bali",
+        "jalak bali",
+        "jalak putih bali",
+        "leucopsar rothschildi",
+        "rothschild's mynah" ;
+    ex:taxonAlignedWithSDG ex:SDG15 ;
+    ex:taxonomicRank "Species" ;
+    ex:threatenedBy ex:Threat_HabitatLoss,
+        ex:Threat_IllegalTrade,
+        ex:Threat_Infrastructure,
+        ex:Threat_Poaching,
+        ex:Threat_SmallPop ;
+    ex:verificationStatus "K" ;
+    owl:sameAs dbr:Bali_myna,
+        wd:Q756868 .
+
+ex:S20 a ex:NewsArticle,
+        owl:NamedIndividual ;
+    rdfs:label "Insiden Raja Ampat jadi peringatan peran penyu vital bagi ekosistem"@id ;
+    ex:publicationYear 2025 ;
+    ex:publisherName "Fimela" ;
+    ex:sourceOriginalTitle "Insiden Raja Ampat jadi peringatan peran penyu vital bagi ekosistem" ;
+    ex:sourceTitle "Insiden Raja Ampat jadi peringatan peran penyu vital bagi ekosistem" ;
+    ex:sourceType "Berita" ;
+    ex:sourceUrl "https://www.fimela.com/info/read/8292830/insiden-raja-ampat-jadi-peringatan-peran-penyu-vital-bagi-ekosistem"^^xsd:anyURI .
+
+ex:Varanus_komodoensis a ex:ReptileSpecies,
+        owl:NamedIndividual ;
+    rdfs:label "Komodo"@id ;
+    ex:commonNameId "Komodo" ;
+    ex:hasAssessment ex:Assessment_12_Varanus_komodoensis_VU_1996,
+        ex:Assessment_13_Varanus_komodoensis_EN_2021,
+        ex:NLP_Assess_DOC_04_02_95290e91_Varanus_komodoensis_IUCN_EN ;
+    ex:hasCurrentIUCNStatus ex:IUCN_EN ;
+    ex:hasDirectParentTaxon ex:Varanus ;
+    ex:hasLegalProtectionRecord ex:LegalRec_10_Varanus_komodoensis_Permen_LHK_P106_2018,
+        ex:LegalRec_24_Varanus_komodoensis_Appendix_I ;
+    ex:hasOccurrenceRecord ex:NLP_Occurrence_DOC_04_01_95290e91_Varanus_komodoensis_TN_Komodo,
+        ex:Occurrence_04_Varanus_komodoensis_TN_Komodo ;
+    ex:hasPopulationEstimate ex:PopEst_08_Varanus_komodoensis_2021,
+        ex:PopEst_09_Varanus_komodoensis_2021,
+        ex:PopEst_10_Varanus_komodoensis_2012 ;
+    ex:hasThreatRecord ex:NLP_ThreatRec_DOC_04_03_ba51d3e6_Varanus_komodoensis_Threat_Climate,
+        ex:ThreatRec_13_Varanus_komodoensis_Climate,
+        ex:ThreatRec_14_Varanus_komodoensis_HabitatLoss,
+        ex:ThreatRec_15_Varanus_komodoensis_Poaching ;
+    ex:inhabitsRealm ex:Realm_Terrestrial ;
+    ex:listedInCITES ex:CITES_Appendix_I ;
+    ex:occursIn ex:TN_Komodo ;
+    ex:protectedBy ex:Permen_LHK_P106_2018 ;
+    ex:scientificName "Varanus komodoensis" ;
+    ex:search_terms "biawak komodo",
+        "komodo",
+        "komodo dragon",
+        "ora",
+        "varanus komodoensis" ;
+    ex:taxonAlignedWithSDG ex:SDG15 ;
+    ex:taxonomicRank "Species" ;
+    ex:threatenedBy ex:Threat_Climate,
+        ex:Threat_HabitatLoss,
+        ex:Threat_Poaching ;
+    ex:verificationStatus "K" ;
+    owl:sameAs dbr:Komodo_dragon,
+        wd:Q4504 .
+
+ex:Org_IUCN a ex:ConservationOrganization,
+        owl:NamedIndividual ;
+    rdfs:label "IUCN"@en ;
+    ex:search_terms "iucn" ;
+    owl:sameAs dbr:International_Union_for_Conservation_of_Nature,
+        wd:Q48268 .
+
+ex:Rhinoceros_sondaicus a ex:MammalSpecies,
+        owl:NamedIndividual ;
+    rdfs:label "Badak Jawa"@id ;
+    ex:commonNameId "Badak Jawa" ;
+    ex:hasAssessment ex:Assessment_06_Rhinoceros_sondaicus_CR_2020,
+        ex:NLP_Assess_DOC_01_01_6613a70f_Rhinoceros_sondaicus_IUCN_CR ;
+    ex:hasCurrentIUCNStatus ex:IUCN_CR ;
+    ex:hasDirectParentTaxon ex:Rhinoceros ;
+    ex:hasLegalProtectionRecord ex:LegalRec_05_Rhinoceros_sondaicus_Permen_LHK_P106_2018,
+        ex:LegalRec_16_Rhinoceros_sondaicus_Appendix_I,
+        ex:NLP_LegalRec_DOC_01_04_b31bbd62_Rhinoceros_sondaicus_UU_5_1990,
+        ex:NLP_LegalRec_DOC_01_05_b31bbd62_Rhinoceros_sondaicus_Permen_LHK_P106_2018 ;
+    ex:hasOccurrenceRecord ex:NLP_Occurrence_DOC_01_03_b31bbd62_Rhinoceros_sondaicus_TN_Ujung_Kulon,
+        ex:Occurrence_01_Rhinoceros_sondaicus_TN_Ujung_Kulon ;
+    ex:hasPopulationEstimate ex:PopEst_01_Rhinoceros_sondaicus_2025,
+        ex:PopEst_02_Rhinoceros_sondaicus_2019,
+        ex:PopEst_03_Rhinoceros_sondaicus_2025 ;
+    ex:hasThreatRecord ex:NLP_ThreatRec_DOC_01_02_6613a70f_Rhinoceros_sondaicus_Threat_Poaching,
+        ex:NLP_ThreatRec_DOC_11_01_5277ff74_Rhinoceros_sondaicus_Threat_IllegalTrade,
+        ex:ThreatRec_01_Rhinoceros_sondaicus_Poaching,
+        ex:ThreatRec_02_Rhinoceros_sondaicus_IllegalTrade,
+        ex:ThreatRec_03_Rhinoceros_sondaicus_HabitatLoss,
+        ex:ThreatRec_04_Rhinoceros_sondaicus_SmallPop,
+        ex:ThreatRec_05_Rhinoceros_sondaicus_Disease ;
+    ex:inhabitsRealm ex:Realm_Terrestrial ;
+    ex:listedInCITES ex:CITES_Appendix_I ;
+    ex:occursIn ex:TN_Ujung_Kulon ;
+    ex:protectedBy ex:Permen_LHK_P106_2018,
+        ex:UU_5_1990 ;
+    ex:scientificName "Rhinoceros sondaicus" ;
+    ex:search_terms "badak bercula satu",
+        "badak jawa",
+        "javan rhino",
+        "javan rhinoceros",
+        "lesser one-horned rhinoceros",
+        "rhinoceros sondaicus" ;
+    ex:soleWildPopulationIn ex:TN_Ujung_Kulon ;
+    ex:taxonAlignedWithSDG ex:SDG15 ;
+    ex:taxonomicRank "Species" ;
+    ex:threatenedBy ex:Threat_Disease,
+        ex:Threat_HabitatLoss,
+        ex:Threat_IllegalTrade,
+        ex:Threat_Poaching,
+        ex:Threat_SmallPop ;
+    ex:verificationStatus "K" ;
+    owl:sameAs dbr:Javan_rhinoceros,
+        wd:Q170311 .
+
+ex:Threat_HabitatLoss a ex:HabitatLoss,
+        owl:NamedIndividual ;
+    rdfs:label "Kehilangan dan fragmentasi habitat"@id ;
+    ex:search_terms "alih fungsi hutan",
+        "alih fungsi lahan",
+        "deforestasi",
+        "deforestation",
+        "fragmentasi habitat",
+        "habitat loss",
+        "kerusakan habitat" ;
+    owl:sameAs dbr:Habitat_destruction,
+        wd:Q552431 .
+
+ex:Threat_Poaching a ex:Poaching,
+        owl:NamedIndividual ;
+    rdfs:label "Perburuan liar"@id ;
+    ex:search_terms "hunting",
+        "pemburuan",
+        "perburuan",
+        "perburuan liar",
+        "poaching" ;
+    owl:sameAs dbr:Poaching,
+        wd:Q34577 .
+
+ex:CITES_Appendix_I a ex:CITESAppendix,
+        owl:NamedIndividual ;
+    rdfs:label "CITES Appendix I"@en,
+        "Apendiks I CITES"@id ;
+    ex:citesAppendixCode "Appendix I" ;
+    ex:partOfConvention ex:CITES ;
+    ex:search_terms "apendiks i",
+        "appendix i",
+        "cites appendix i",
+        "cites i" ;
+    owl:sameAs dbr:List_of_species_protected_by_CITES_Appendix_I,
+        wd:Q2851528 .
+
+ex:IUCN_CR a ex:ThreatenedCategory,
+        owl:NamedIndividual ;
+    rdfs:label "Critically Endangered"@en,
+        "Kritis (Critically Endangered)"@id ;
+    ex:iucnCode "CR" ;
+    ex:search_terms "cr",
+        "critically endangered",
+        "kritis",
+        "sangat terancam punah" ;
+    owl:sameAs dbr:Critically_Endangered,
+        wd:Q219127 .
+
+ex:Permen_LHK_P106_2018 a ex:MinisterialRegulation,
+        owl:NamedIndividual ;
+    rdfs:label "Permen LHK No. P.106/MENLHK/SETJEN/KUM.1/12/2018 tentang Jenis Tumbuhan dan Satwa yang Dilindungi"@id ;
+    ex:enactmentYear 2018 ;
+    ex:instrumentTitle "Permen LHK No. P.106/MENLHK/SETJEN/KUM.1/12/2018 tentang Jenis Tumbuhan dan Satwa yang Dilindungi" ;
+    ex:search_terms "daftar satwa dilindungi",
+        "permen lhk no 106 tahun 2018",
+        "permen lhk no. p.106/menlhk/setjen/kum.1/12/2018 tentang jenis tumbuhan dan satwa yang dilindungi",
+        "permen lhk p.106/2018",
+        "permen lhk p106 2018" ;
+    ex:supportedBySource ex:S24 ;
+    ex:verificationStatus "V" .
+

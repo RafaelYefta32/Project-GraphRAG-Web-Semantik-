@@ -1,0 +1,36 @@
+# =============================================================================
+# 04. Federated Query (Fuseki Lokal + Wikidata):
+#     Regulasi Nasional Indonesia & Konvensi CITES + Rantai Perubahan Hukum
+# Catatan: VALUES di dalam SERVICE mengirim tepat 1 request ke Wikidata.
+# =============================================================================
+PREFIX ex:     <http://example.org/konservasi#>
+PREFIX owl:    <http://www.w3.org/2002/07/owl#>
+PREFIX rdfs:   <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX schema: <http://schema.org/>
+PREFIX wd:     <http://www.wikidata.org/entity/>
+
+SELECT DISTINCT ?regulasiLokal ?tahun ?diubahOleh ?wdLaw ?labelIdWd ?descIdWd
+WHERE {
+  SERVICE <https://query.wikidata.org/sparql> {
+    VALUES ?wdLaw {
+      wd:Q191836    # CITES
+      wd:Q33113030  # UU No. 5 Tahun 1990
+      wd:Q130294033 # UU No. 32 Tahun 2024
+      wd:Q129569233 # PP No. 7 Tahun 1999
+    }
+    OPTIONAL {
+      ?wdLaw rdfs:label ?labelIdWd .
+      FILTER(LANG(?labelIdWd) = "id")
+    }
+    OPTIONAL {
+      ?wdLaw schema:description ?descIdWd .
+      FILTER(LANG(?descIdWd) = "id")
+    }
+  }
+
+  ?law owl:sameAs ?wdLaw ;
+       ex:instrumentTitle ?regulasiLokal ;
+       ex:enactmentYear ?tahun .
+  OPTIONAL { ?law ex:directlyAmendedBy/ex:instrumentTitle ?diubahOleh . }
+}
+ORDER BY ?tahun

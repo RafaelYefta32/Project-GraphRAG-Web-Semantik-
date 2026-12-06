@@ -1,0 +1,149 @@
+{
+  "eval_sentences": 20,
+  "configured_er_threshold": 0.85,
+  "ner_overall": {
+    "tp": 54,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+  },
+  "ner_by_label": {
+    "CONSERVATION_STATUS": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "LEGAL_INSTRUMENT": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "PROTECTED_AREA": {
+      "tp": 11,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "TAXON": {
+      "tp": 20,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "THREAT": {
+      "tp": 13,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    }
+  },
+  "er_threshold_sweep": [
+    {
+      "threshold": 0.6,
+      "in_ontology_correct": "52/52",
+      "out_of_ontology_rejected": "0/2",
+      "accuracy": 0.963,
+      "tp": 52,
+      "fp": 2,
+      "fn": 0,
+      "precision": 0.963,
+      "recall": 1.0,
+      "f1": 0.9811
+    },
+    {
+      "threshold": 0.65,
+      "in_ontology_correct": "52/52",
+      "out_of_ontology_rejected": "0/2",
+      "accuracy": 0.963,
+      "tp": 52,
+      "fp": 2,
+      "fn": 0,
+      "precision": 0.963,
+      "recall": 1.0,
+      "f1": 0.9811
+    },
+    {
+      "threshold": 0.7,
+      "in_ontology_correct": "52/52",
+      "out_of_ontology_rejected": "0/2",
+      "accuracy": 0.963,
+      "tp": 52,
+      "fp": 2,
+      "fn": 0,
+      "precision": 0.963,
+      "recall": 1.0,
+      "f1": 0.9811
+    },
+    {
+      "threshold": 0.72,
+      "in_ontology_correct": "52/52",
+      "out_of_ontology_rejected": "0/2",
+      "accuracy": 0.963,
+      "tp": 52,
+      "fp": 2,
+      "fn": 0,
+      "precision": 0.963,
+      "recall": 1.0,
+      "f1": 0.9811
+    },
+    {
+      "threshold": 0.75,
+      "in_ontology_correct": "52/52",
+      "out_of_ontology_rejected": "0/2",
+      "accuracy": 0.963,
+      "tp": 52,
+      "fp": 2,
+      "fn": 0,
+      "precision": 0.963,
+      "recall": 1.0,
+      "f1": 0.9811
+    },
+    {
+      "threshold": 0.8,
+      "in_ontology_correct": "52/52",
+      "out_of_ontology_rejected": "1/2",
+      "accuracy": 0.9815,
+      "tp": 52,
+      "fp": 1,
+      "fn": 0,
+      "precision": 0.9811,
+      "recall": 1.0,
+      "f1": 0.9905
+    },
+    {
+      "threshold": 0.85,
+      "in_ontology_correct": "52/52",
+      "out_of_ontology_rejected": "2/2",
+      "accuracy": 1.0,
+      "tp": 52,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    }
+  ],
+  "re_overall": {
+    "tp": 33,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+  },
+  "re_error_cases": []
+}

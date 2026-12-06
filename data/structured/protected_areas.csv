@@ -1,0 +1,8 @@
+id,kelas_ontologi,nama,provinsi,search_terms,verifikasi,source_id
+TN_Ujung_Kulon,NationalPark,Taman Nasional Ujung Kulon,Banten,ujung kulon|tn ujung kulon|taman nasional ujung kulon|ujung kulon national park,V,"S06,S08"
+TN_Komodo,NationalPark,Taman Nasional Komodo,Nusa Tenggara Timur,taman nasional komodo|tn komodo|komodo national park|pulau komodo|pulau rinca,V,S14
+TN_Bali_Barat,NationalPark,Taman Nasional Bali Barat,Bali,taman nasional bali barat|tn bali barat|tnbb|west bali national park,V,S15
+TN_Gunung_Leuser,NationalPark,Taman Nasional Gunung Leuser,Aceh,gunung leuser|tn gunung leuser|taman nasional gunung leuser|gunung leuser national park,K,S43
+TN_Bukit_Barisan_Selatan,NationalPark,Taman Nasional Bukit Barisan Selatan,Lampung,bukit barisan selatan|tnbbs|taman nasional bukit barisan selatan,K,S29
+KKP_Raja_Ampat,MarineProtectedArea,Kawasan Konservasi Perairan Kepulauan Raja Ampat,Papua Barat Daya,raja ampat|kkp raja ampat|kepulauan raja ampat|raja ampat marine,V,"S20,S22"
+KKP_Kaimana,MarineProtectedArea,Kawasan Konservasi Perairan Kaimana,Papua Barat,kaimana|kkp kaimana|kaimana lmma,V,"S22,S23"

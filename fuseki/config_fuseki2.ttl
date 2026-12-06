@@ -1,0 +1,53 @@
+# =============================================================================
+# Apache Jena Fuseki 2.x Configuration (TDB1 Persisten) — Tahap 3
+# Kompatibel dengan Apache Jena Fuseki 2.4.1 (Jena 3.1.x)
+#
+# Perbedaan dengan fuseki/config.ttl (Fuseki 4.x/5.x):
+#   - Menggunakan tdb:DatasetTDB (TDB1), karena TDB2 baru tersedia di Fuseki 3.6+
+#   - Menggunakan properti klasik fuseki:serviceQuery / serviceUpdate / dll.
+#   - Mengaktifkan arq:serviceAllowed "true" untuk Federated Query (SERVICE)
+# =============================================================================
+
+@prefix :       <#> .
+@prefix fuseki: <http://jena.apache.org/fuseki#> .
+@prefix rdf:    <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs:   <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix tdb:    <http://jena.hpl.hp.com/2008/tdb#> .
+@prefix ja:     <http://jena.hpl.hp.com/2005/11/Assembler#> .
+
+[] rdf:type fuseki:Server ;
+   ja:context [
+       ja:cxtName  "arq:serviceAllowed" ;
+       ja:cxtValue "true"
+   ] ;
+   ja:context [
+       ja:cxtName  "arq:queryTimeout" ;
+       ja:cxtValue "60000,120000"
+   ] ;
+   fuseki:services (
+       <#service_konservasi>
+   ) .
+
+# Muat assembler TDB1 untuk Fuseki 2.x
+[] ja:loadClass "org.apache.jena.tdb.TDB" .
+tdb:DatasetTDB rdfs:subClassOf ja:RDFDataset .
+tdb:GraphTDB   rdfs:subClassOf ja:Model .
+
+<#service_konservasi> rdf:type fuseki:Service ;
+   rdfs:label "Konservasi & Taksonomi Satwa Terancam Punah (TDB1 Persisten)" ;
+   fuseki:name "konservasi" ;
+   fuseki:serviceQuery               "sparql" ;
+   fuseki:serviceQuery               "query" ;
+   fuseki:serviceUpdate              "update" ;
+   fuseki:serviceUpload              "upload" ;
+   fuseki:serviceReadWriteGraphStore "data" ;
+   fuseki:serviceReadGraphStore      "get" ;
+   fuseki:dataset <#dataset_tdb1> .
+
+<#dataset_tdb1> rdf:type tdb:DatasetTDB ;
+   # Folder terpisah dari TDB2 agar tidak bentrok jika nanti upgrade ke Fuseki 4/5
+   tdb:location "fuseki/databases/konservasi_tdb1" ;
+   ja:context [
+       ja:cxtName  "arq:serviceAllowed" ;
+       ja:cxtValue "true"
+   ] .

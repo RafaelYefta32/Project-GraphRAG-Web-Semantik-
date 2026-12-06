@@ -1,0 +1,628 @@
+{
+  "info": {
+    "_postman_id": "a7b4c9e2-3d18-4f5a-9b21-161415c0ffee",
+    "name": "IN264 Tahap 3 - Konservasi GraphRAG (Fuseki + LOD)",
+    "description": "Koleksi Postman untuk Capstone Project IN264 Web Semantik — Tahap 3:\n1. Setup & Upload T-Box (ontology_tbox.ttl) dan A-Box+LOD (data_abox.ttl) ke Apache Jena Fuseki TDB2.\n2. Verifikasi data lokal & tautan owl:sameAs (168 triples: 88 Wikidata + 80 DBpedia).\n3. Eksekusi Federated Query lintas-server menggunakan klausa SERVICE ke Wikidata & DBpedia.\n\nTips: Atur Postman Settings -> General -> Request timeout in ms = 60000 (atau 0) sebelum menjalankan kueri federasi.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "fuseki_url",
+      "value": "http://localhost:3030",
+      "type": "string"
+    },
+    {
+      "key": "dataset",
+      "value": "konservasi",
+      "type": "string"
+    }
+  ],
+  "item": [
+    {
+      "name": "1. Setup & Upload Dataset (Poin 1)",
+      "description": "Cek status server Fuseki dan unggah ontology_tbox.ttl + data_abox.ttl ke TDB2 persisten.",
+      "item": [
+        {
+          "name": "1.1 Ping Server Fuseki",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{fuseki_url}}/$/ping",
+              "host": [
+                "{{fuseki_url}}"
+              ],
+              "path": [
+                "$",
+                "ping"
+              ]
+            },
+            "description": "Pastikan Fuseki berjalan (status 200 OK dengan timestamp)."
+          },
+          "response": []
+        },
+        {
+          "name": "1.2 Cek Info Server & Daftar Dataset",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "{{fuseki_url}}/$/server",
+              "host": [
+                "{{fuseki_url}}"
+              ],
+              "path": [
+                "$",
+                "server"
+              ]
+            },
+            "description": "Verifikasi dataset /konservasi sudah termuat dari fuseki/config.ttl."
+          },
+          "response": []
+        },
+        {
+          "name": "1.3 Upload T-Box (ontology_tbox.ttl)",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "text/turtle; charset=utf-8",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "file",
+              "file": {
+                "src": "ontology/ontology_tbox.ttl"
+              }
+            },
+            "url": {
+              "raw": "{{fuseki_url}}/{{dataset}}/data?default",
+              "host": [
+                "{{fuseki_url}}"
+              ],
+              "path": [
+                "{{dataset}}",
+                "data"
+              ],
+              "query": [
+                {
+                  "key": "default",
+                  "value": ""
+                }
+              ]
+            },
+            "description": "Di tab Body -> binary, klik 'Select File' lalu pilih file:\nontology\\ontology_tbox.ttl (944 triples).\nGunakan POST (bukan PUT) agar data ditambahkan tanpa menimpa graf lain."
+          },
+          "response": []
+        },
+        {
+          "name": "1.4 Upload A-Box + LOD (data_abox.ttl)",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "text/turtle; charset=utf-8",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "file",
+              "file": {
+                "src": "ontology/data_abox.ttl"
+              }
+            },
+            "url": {
+              "raw": "{{fuseki_url}}/{{dataset}}/data?default",
+              "host": [
+                "{{fuseki_url}}"
+              ],
+              "path": [
+                "{{dataset}}",
+                "data"
+              ],
+              "query": [
+                {
+                  "key": "default",
+                  "value": ""
+                }
+              ]
+            },
+            "description": "Di tab Body -> binary, klik 'Select File' lalu pilih file:\nontology\\data_abox.ttl (2.830 triples: CSV + NLP + 168 owl:sameAs + 4 rdfs:seeAlso).\nSetelah T-Box & A-Box diunggah, total triples = 3.774."
+          },
+          "response": []
+        },
+        {
+          "name": "1.5 [Opsional] Kosongkan Default Graph (Reset)",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/sparql-update",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "CLEAR DEFAULT\n"
+            },
+            "url": {
+              "raw": "{{fuseki_url}}/{{dataset}}/update",
+              "host": [
+                "{{fuseki_url}}"
+              ],
+              "path": [
+                "{{dataset}}",
+                "update"
+              ]
+            },
+            "description": "Gunakan HANYA jika ingin menghapus semua triple lalu upload ulang dari awal."
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "2. Verifikasi Lokal & owl:sameAs (Poin 1 & 2)",
+      "description": "Pastikan seluruh triple T-Box, A-Box, dan tautan owl:sameAs masuk dengan benar.",
+      "item": [
+        {
+          "name": "2.1 Hitung Total Triples (Harus 3.774)",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/sparql-query; charset=utf-8",
+                "type": "text"
+              },
+              {
+                "key": "Accept",
+                "value": "application/sparql-results+json",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "# Ringkasan cepat jumlah triple total di dataset konservasi\nSELECT (COUNT(*) AS ?totalTriples)\nWHERE {\n  ?s ?p ?o .\n}\n",
+              "options": {
+                "raw": {
+                  "language": "text"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{fuseki_url}}/{{dataset}}/sparql",
+              "host": [
+                "{{fuseki_url}}"
+              ],
+              "path": [
+                "{{dataset}}",
+                "sparql"
+              ]
+            },
+            "description": "Cek total triples di default graph setelah upload ontology_tbox.ttl (944) + data_abox.ttl (2.830)."
+          },
+          "response": []
+        },
+        {
+          "name": "2.2 Statistik Kelas, Individu & owl:sameAs",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/sparql-query; charset=utf-8",
+                "type": "text"
+              },
+              {
+                "key": "Accept",
+                "value": "application/sparql-results+json",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "# Menghitung total triple, kelas T-Box, individu A-Box, dan tautan owl:sameAs\nPREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>\nPREFIX owl: <http://www.w3.org/2002/07/owl#>\n\nSELECT ?totalTriples ?jumlahKelasTBox ?jumlahIndividuABox ?totalOwlSameAs\nWHERE {\n  { SELECT (COUNT(*) AS ?totalTriples) WHERE { ?s ?p ?o . } }\n  { SELECT (COUNT(DISTINCT ?c) AS ?jumlahKelasTBox) WHERE { ?c rdf:type owl:Class . FILTER(isIRI(?c)) } }\n  { SELECT (COUNT(DISTINCT ?i) AS ?jumlahIndividuABox) WHERE { ?i rdf:type owl:NamedIndividual . } }\n  { SELECT (COUNT(*) AS ?totalOwlSameAs) WHERE { ?e owl:sameAs ?ext . } }\n}\n",
+              "options": {
+                "raw": {
+                  "language": "text"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{fuseki_url}}/{{dataset}}/sparql",
+              "host": [
+                "{{fuseki_url}}"
+              ],
+              "path": [
+                "{{dataset}}",
+                "sparql"
+              ]
+            },
+            "description": "Rekap jumlah triples, kelas T-Box, individu A-Box, dan total triple owl:sameAs (168)."
+          },
+          "response": []
+        },
+        {
+          "name": "2.3 Daftar 14 Satwa Target + Link Wikidata & DBpedia",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/sparql-query; charset=utf-8",
+                "type": "text"
+              },
+              {
+                "key": "Accept",
+                "value": "application/sparql-results+json",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "# =============================================================================\n# 01. Verifikasi Dataset Lokal (14 Satwa Target + Tautan owl:sameAs)\n# Endpoint: http://localhost:3030/konservasi/sparql\n# =============================================================================\nPREFIX ex:  <http://example.org/konservasi#>\nPREFIX owl: <http://www.w3.org/2002/07/owl#>\n\nSELECT DISTINCT ?namaIndonesia ?namaIlmiah ?statusLokal ?wdEntity ?dbrEntity\nWHERE {\n  ?sp ex:commonNameId ?namaIndonesia ;\n      ex:scientificName ?namaIlmiah ;\n      ex:hasCurrentIUCNStatus/ex:iucnCode ?statusLokal ;\n      owl:sameAs ?wdEntity ;\n      owl:sameAs ?dbrEntity .\n  FILTER(STRSTARTS(STR(?wdEntity),  \"http://www.wikidata.org/entity/\"))\n  FILTER(STRSTARTS(STR(?dbrEntity), \"http://dbpedia.org/resource/\"))\n}\nORDER BY ?namaIndonesia\n",
+              "options": {
+                "raw": {
+                  "language": "text"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{fuseki_url}}/{{dataset}}/sparql",
+              "host": [
+                "{{fuseki_url}}"
+              ],
+              "path": [
+                "{{dataset}}",
+                "sparql"
+              ]
+            },
+            "description": "Membaca 14 satwa target lengkap dengan URI wd:Q-ID dan dbr:Resource."
+          },
+          "response": []
+        },
+        {
+          "name": "2.4 Rekap owl:sameAs per Kelas Ontologi",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/sparql-query; charset=utf-8",
+                "type": "text"
+              },
+              {
+                "key": "Accept",
+                "value": "application/sparql-results+json",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "# Rekap jumlah tautan owl:sameAs ke Wikidata & DBpedia per tipe kelas\nPREFIX ex:  <http://example.org/konservasi#>\nPREFIX owl: <http://www.w3.org/2002/07/owl#>\n\nSELECT ?tipeKelas\n       (COUNT(DISTINCT ?s) AS ?entitasTertaut)\n       (COUNT(DISTINCT ?wd) AS ?linkWikidata)\n       (COUNT(DISTINCT ?dbr) AS ?linkDBpedia)\nWHERE {\n  ?s a ?tipeKelas ;\n     owl:sameAs ?ext .\n  FILTER(?tipeKelas != owl:NamedIndividual)\n  OPTIONAL { ?s owl:sameAs ?wd .  FILTER(STRSTARTS(STR(?wd),  \"http://www.wikidata.org/entity/\")) }\n  OPTIONAL { ?s owl:sameAs ?dbr . FILTER(STRSTARTS(STR(?dbr), \"http://dbpedia.org/resource/\")) }\n}\nGROUP BY ?tipeKelas\nORDER BY DESC(?entitasTertaut) ?tipeKelas\n",
+              "options": {
+                "raw": {
+                  "language": "text"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{fuseki_url}}/{{dataset}}/sparql",
+              "host": [
+                "{{fuseki_url}}"
+              ],
+              "path": [
+                "{{dataset}}",
+                "sparql"
+              ]
+            },
+            "description": "Mengelompokkan jumlah entitas yang tertaut owl:sameAs ke Wikidata & DBpedia per rdf:type."
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "3. Federated Query — Wikidata (Poin 3)",
+      "description": "Menarik data real-time dari https://query.wikidata.org/sparql via SERVICE.",
+      "item": [
+        {
+          "name": "3.1 [WD] Bandingkan Status IUCN Lokal vs Wikidata + Foto",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/sparql-query; charset=utf-8",
+                "type": "text"
+              },
+              {
+                "key": "Accept",
+                "value": "application/sparql-results+json",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "# =============================================================================\n# 02. Federated Query (Fuseki Lokal + Wikidata):\n#     Perbandingan Status IUCN Lokal vs Wikidata (P141), Gambar (P18),\n#     & CITES Species+ ID (P2040)\n# Catatan: VALUES diletakkan DI DALAM blok SERVICE agar Fuseki 2.x/4.x/5.x\n#          mengirim 1 HTTP request terikat (hanya 5 Q-ID), bukan scan seluruh\n#          Wikidata (mencegah HTTP 504 Gateway Timeout & HTTP 429 rate-limit).\n# =============================================================================\nPREFIX ex:   <http://example.org/konservasi#>\nPREFIX owl:  <http://www.w3.org/2002/07/owl#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX wd:   <http://www.wikidata.org/entity/>\nPREFIX wdt:  <http://www.wikidata.org/prop/direct/>\n\nSELECT DISTINCT ?namaLokal ?iucnLokal ?wdEntity ?iucnWikidata ?citesId ?gambar\nWHERE {\n  SERVICE <https://query.wikidata.org/sparql> {\n    VALUES ?wdEntity {\n      wd:Q191129   # Harimau Sumatera (Panthera tigris sumatrae)\n      wd:Q170311   # Badak Jawa (Rhinoceros sondaicus)\n      wd:Q4504     # Komodo (Varanus komodoensis)\n      wd:Q80378    # Hiu Paus (Rhincodon typus)\n      wd:Q183035   # Banteng (Bos javanicus)\n    }\n    OPTIONAL { ?wdEntity wdt:P18 ?gambar . }\n    OPTIONAL { ?wdEntity wdt:P2040 ?citesId . }\n    OPTIONAL {\n      ?wdEntity wdt:P141 ?iucnWdNode .\n      ?iucnWdNode rdfs:label ?iucnWikidata .\n      FILTER(LANG(?iucnWikidata) = \"en\")\n    }\n  }\n\n  ?sp owl:sameAs ?wdEntity ;\n      ex:commonNameId ?namaLokal ;\n      ex:hasCurrentIUCNStatus/ex:iucnCode ?iucnLokal .\n}\nORDER BY ?namaLokal\n",
+              "options": {
+                "raw": {
+                  "language": "text"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{fuseki_url}}/{{dataset}}/sparql",
+              "host": [
+                "{{fuseki_url}}"
+              ],
+              "path": [
+                "{{dataset}}",
+                "sparql"
+              ]
+            },
+            "description": "Membandingkan ex:iucnCode lokal dengan wdt:P141 Wikidata, plus wdt:P18 (foto) & wdt:P2040 (CITES ID)."
+          },
+          "response": []
+        },
+        {
+          "name": "3.2 [WD] Koordinat GPS, Luas & Tahun Berdiri Taman Nasional",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/sparql-query; charset=utf-8",
+                "type": "text"
+              },
+              {
+                "key": "Accept",
+                "value": "application/sparql-results+json",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "# =============================================================================\n# 03. Federated Query (Fuseki Lokal + Wikidata):\n#     Koordinat GPS (P625), Luas (P2046), Tahun Berdiri (P571), & Foto (P18)\n#     untuk 5 Taman Nasional di Dataset Lokal\n# Catatan: VALUES di dalam SERVICE mengirim tepat 1 request ke Wikidata.\n# =============================================================================\nPREFIX ex:   <http://example.org/konservasi#>\nPREFIX owl:  <http://www.w3.org/2002/07/owl#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX wd:   <http://www.wikidata.org/entity/>\nPREFIX wdt:  <http://www.wikidata.org/prop/direct/>\n\nSELECT DISTINCT ?tamanNasional ?provinsi ?wdPark ?koordinat ?luas ?berdiri ?gambar\nWHERE {\n  SERVICE <https://query.wikidata.org/sparql> {\n    VALUES ?wdPark {\n      wd:Q4522     # TN Ujung Kulon\n      wd:Q4520     # TN Komodo\n      wd:Q1381311  # TN Bali Barat\n      wd:Q1335616  # TN Gunung Leuser\n      wd:Q1309771  # TN Bukit Barisan Selatan\n    }\n    OPTIONAL { ?wdPark wdt:P625 ?koordinat . }\n    OPTIONAL { ?wdPark wdt:P2046 ?luas . }\n    OPTIONAL { ?wdPark wdt:P571 ?berdiri . }\n    OPTIONAL { ?wdPark wdt:P18 ?gambar . }\n  }\n\n  ?pa a ex:NationalPark ;\n      owl:sameAs ?wdPark ;\n      ex:areaNameId ?tamanNasional ;\n      ex:locatedInProvince/rdfs:label ?provinsi .\n  FILTER(LANG(?provinsi) = \"id\")\n}\nORDER BY ?tamanNasional\n",
+              "options": {
+                "raw": {
+                  "language": "text"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{fuseki_url}}/{{dataset}}/sparql",
+              "host": [
+                "{{fuseki_url}}"
+              ],
+              "path": [
+                "{{dataset}}",
+                "sparql"
+              ]
+            },
+            "description": "Menarik wdt:P625, wdt:P2046, wdt:P571, dan wdt:P18 untuk 5 Taman Nasional Indonesia."
+          },
+          "response": []
+        },
+        {
+          "name": "3.3 [WD] Regulasi Nasional Indonesia & CITES",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/sparql-query; charset=utf-8",
+                "type": "text"
+              },
+              {
+                "key": "Accept",
+                "value": "application/sparql-results+json",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "# =============================================================================\n# 04. Federated Query (Fuseki Lokal + Wikidata):\n#     Regulasi Nasional Indonesia & Konvensi CITES + Rantai Perubahan Hukum\n# Catatan: VALUES di dalam SERVICE mengirim tepat 1 request ke Wikidata.\n# =============================================================================\nPREFIX ex:     <http://example.org/konservasi#>\nPREFIX owl:    <http://www.w3.org/2002/07/owl#>\nPREFIX rdfs:   <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX schema: <http://schema.org/>\nPREFIX wd:     <http://www.wikidata.org/entity/>\n\nSELECT DISTINCT ?regulasiLokal ?tahun ?diubahOleh ?wdLaw ?labelIdWd ?descIdWd\nWHERE {\n  SERVICE <https://query.wikidata.org/sparql> {\n    VALUES ?wdLaw {\n      wd:Q191836    # CITES\n      wd:Q33113030  # UU No. 5 Tahun 1990\n      wd:Q130294033 # UU No. 32 Tahun 2024\n      wd:Q129569233 # PP No. 7 Tahun 1999\n    }\n    OPTIONAL {\n      ?wdLaw rdfs:label ?labelIdWd .\n      FILTER(LANG(?labelIdWd) = \"id\")\n    }\n    OPTIONAL {\n      ?wdLaw schema:description ?descIdWd .\n      FILTER(LANG(?descIdWd) = \"id\")\n    }\n  }\n\n  ?law owl:sameAs ?wdLaw ;\n       ex:instrumentTitle ?regulasiLokal ;\n       ex:enactmentYear ?tahun .\n  OPTIONAL { ?law ex:directlyAmendedBy/ex:instrumentTitle ?diubahOleh . }\n}\nORDER BY ?tahun\n",
+              "options": {
+                "raw": {
+                  "language": "text"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{fuseki_url}}/{{dataset}}/sparql",
+              "host": [
+                "{{fuseki_url}}"
+              ],
+              "path": [
+                "{{dataset}}",
+                "sparql"
+              ]
+            },
+            "description": "Menarik label & deskripsi Bahasa Indonesia dari Wikidata untuk UU 5/1990, UU 32/2024, PP 7/1999, dan CITES."
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "4. Federated Query — DBpedia (Poin 3)",
+      "description": "Menarik data real-time dari https://dbpedia.org/sparql via SERVICE.",
+      "item": [
+        {
+          "name": "4.1 [DBP] Abstrak Deskripsi & Thumbnail Satwa",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/sparql-query; charset=utf-8",
+                "type": "text"
+              },
+              {
+                "key": "Accept",
+                "value": "application/sparql-results+json",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "# =============================================================================\n# 05. Federated Query (Fuseki Lokal + DBpedia):\n#     Penarikan Abstrak Deskripsi (dbo:abstract) & Thumbnail (dbo:thumbnail)\n#     untuk Satwa Terancam Punah\n# Catatan: VALUES di dalam SERVICE mengirim tepat 1 request terikat ke DBpedia.\n# =============================================================================\nPREFIX ex:  <http://example.org/konservasi#>\nPREFIX owl: <http://www.w3.org/2002/07/owl#>\nPREFIX dbr: <http://dbpedia.org/resource/>\nPREFIX dbo: <http://dbpedia.org/ontology/>\n\nSELECT DISTINCT ?namaLokal ?namaIlmiah ?statusLokal ?dbrEntity ?thumbnail (SUBSTR(?abstrakFull, 1, 280) AS ?ringkasanEn)\nWHERE {\n  SERVICE <https://dbpedia.org/sparql> {\n    VALUES ?dbrEntity {\n      dbr:Sumatran_tiger\n      dbr:Komodo_dragon\n      dbr:Bali_myna\n      dbr:Whale_shark\n    }\n    ?dbrEntity dbo:abstract ?abstrakFull .\n    FILTER(LANG(?abstrakFull) = \"en\")\n    OPTIONAL { ?dbrEntity dbo:thumbnail ?thumbnail . }\n  }\n\n  ?sp owl:sameAs ?dbrEntity ;\n      ex:commonNameId ?namaLokal ;\n      ex:scientificName ?namaIlmiah ;\n      ex:hasCurrentIUCNStatus/ex:iucnCode ?statusLokal .\n}\nORDER BY ?namaLokal\n",
+              "options": {
+                "raw": {
+                  "language": "text"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{fuseki_url}}/{{dataset}}/sparql",
+              "host": [
+                "{{fuseki_url}}"
+              ],
+              "path": [
+                "{{dataset}}",
+                "sparql"
+              ]
+            },
+            "description": "Menarik dbo:abstract (EN) dan dbo:thumbnail dari DBpedia untuk 4 satwa utama."
+          },
+          "response": []
+        },
+        {
+          "name": "4.2 [DBP] Taman Nasional + Abstrak & Luas (Handle Redirect)",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/sparql-query; charset=utf-8",
+                "type": "text"
+              },
+              {
+                "key": "Accept",
+                "value": "application/sparql-results+json",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "# =============================================================================\n# 06. Federated Query (Fuseki Lokal + DBpedia):\n#     Taman Nasional & Provinsi Lokal + Abstrak/Luas dari DBpedia\n#     Menghindari property path transitif (*) agar cepat di Virtuoso DBpedia;\n#     redirect 1-hop (TN Gunung Leuser -> Mount_Leuser_National_Park) ditangani\n#     lewat OPTIONAL + COALESCE.\n# =============================================================================\nPREFIX ex:   <http://example.org/konservasi#>\nPREFIX owl:  <http://www.w3.org/2002/07/owl#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX dbr:  <http://dbpedia.org/resource/>\nPREFIX dbo:  <http://dbpedia.org/ontology/>\n\nSELECT DISTINCT\n  ?tamanNasional\n  ?provinsi\n  ?dbrPark\n  ?luasTotal\n  (IF(BOUND(?absPark), SUBSTR(?absPark, 1, 220), \"\") AS ?deskripsiPark)\nWHERE {\n  SERVICE <https://dbpedia.org/sparql> {\n    VALUES ?dbrPark {\n      dbr:Ujung_Kulon_National_Park\n      dbr:Komodo_National_Park\n      dbr:West_Bali_National_Park\n      dbr:Gunung_Leuser_National_Park\n      dbr:Bukit_Barisan_Selatan_National_Park\n    }\n    OPTIONAL {\n      ?dbrPark dbo:abstract ?absDirect .\n      FILTER(LANG(?absDirect) = \"en\")\n    }\n    OPTIONAL {\n      ?dbrPark dbo:areaTotal ?luasDirect .\n    }\n    OPTIONAL {\n      ?dbrPark dbo:wikiPageRedirects ?redir .\n      ?redir dbo:abstract ?absRedir .\n      FILTER(LANG(?absRedir) = \"en\")\n      OPTIONAL { ?redir dbo:areaTotal ?luasRedir . }\n    }\n  }\n\n  BIND(COALESCE(?absDirect, ?absRedir) AS ?absPark)\n  BIND(COALESCE(?luasDirect, ?luasRedir) AS ?luasTotal)\n\n  ?pa a ex:NationalPark ;\n      owl:sameAs ?dbrPark ;\n      ex:areaNameId ?tamanNasional ;\n      ex:locatedInProvince/rdfs:label ?provinsi .\n  FILTER(LANG(?provinsi) = \"id\")\n}\nORDER BY ?tamanNasional\n",
+              "options": {
+                "raw": {
+                  "language": "text"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{fuseki_url}}/{{dataset}}/sparql",
+              "host": [
+                "{{fuseki_url}}"
+              ],
+              "path": [
+                "{{dataset}}",
+                "sparql"
+              ]
+            },
+            "description": "Menarik abstrak & luas 5 Taman Nasional dari DBpedia dengan dbo:wikiPageRedirects* (aman untuk TN Gunung Leuser)."
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "5. Federated Query — Hybrid 3-Server (Live Demo)",
+      "description": "Menggabungkan Fuseki Lokal + Wikidata + DBpedia sekaligus dalam 1 kueri (SERVICE SILENT).",
+      "item": [
+        {
+          "name": "5.1 [HYBRID] Lokal + Wikidata + DBpedia (SERVICE SILENT)",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/sparql-query; charset=utf-8",
+                "type": "text"
+              },
+              {
+                "key": "Accept",
+                "value": "application/sparql-results+json",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "# =============================================================================\n# 07. Federated Query Hybrid 3-Server (Fuseki Lokal + Wikidata + DBpedia):\n#     - Memakai variabel kunci terpisah (?wdKey, ?dbrKey) di dalam subquery\n#       SERVICE SILENT agar bebas error \"Incompatible bindings\" di Fuseki 2.4.1\n#       sekaligus mengirim tepat 1 HTTP request ke Wikidata & 1 ke DBpedia.\n#     - Jika salah satu server eksternal timeout/rate-limit, data dari server\n#       lain & Fuseki lokal tetap tampil.\n# =============================================================================\nPREFIX ex:   <http://example.org/konservasi#>\nPREFIX owl:  <http://www.w3.org/2002/07/owl#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX wd:   <http://www.wikidata.org/entity/>\nPREFIX wdt:  <http://www.wikidata.org/prop/direct/>\nPREFIX dbr:  <http://dbpedia.org/resource/>\nPREFIX dbo:  <http://dbpedia.org/ontology/>\n\nSELECT DISTINCT\n  ?namaLokal\n  ?statusLokal\n  ?kawasanLokal\n  ?iucnWikidata\n  ?gambarWikidata\n  (IF(BOUND(?absDbpedia), SUBSTR(?absDbpedia, 1, 200), \"\") AS ?ringkasanDbpedia)\nWHERE {\n  {\n    SELECT ?wdKey ?iucnWikidata ?gambarWikidata WHERE {\n      SERVICE SILENT <https://query.wikidata.org/sparql> {\n        VALUES ?wdKey { wd:Q191129 wd:Q170311 wd:Q4504 }\n        OPTIONAL { ?wdKey wdt:P18 ?gambarWikidata . }\n        OPTIONAL {\n          ?wdKey wdt:P141 ?iucnNode .\n          ?iucnNode rdfs:label ?iucnWikidata .\n          FILTER(LANG(?iucnWikidata) = \"en\")\n        }\n      }\n    }\n  }\n\n  {\n    SELECT ?dbrKey ?absDbpedia WHERE {\n      SERVICE SILENT <https://dbpedia.org/sparql> {\n        VALUES ?dbrKey { dbr:Sumatran_tiger dbr:Javan_rhinoceros dbr:Komodo_dragon }\n        OPTIONAL {\n          ?dbrKey dbo:abstract ?absDbpedia .\n          FILTER(LANG(?absDbpedia) = \"en\")\n        }\n      }\n    }\n  }\n\n  VALUES ?sp {\n    ex:Panthera_tigris_sumatrae\n    ex:Rhinoceros_sondaicus\n    ex:Varanus_komodoensis\n  }\n  ?sp ex:commonNameId ?namaLokal ;\n      ex:hasCurrentIUCNStatus/ex:iucnCode ?statusLokal ;\n      owl:sameAs ?wdEntity ;\n      owl:sameAs ?dbrEntity .\n  FILTER(STRSTARTS(STR(?wdEntity),  \"http://www.wikidata.org/entity/\"))\n  FILTER(STRSTARTS(STR(?dbrEntity), \"http://dbpedia.org/resource/\"))\n  FILTER(!BOUND(?wdKey)  || ?wdKey  = ?wdEntity)\n  FILTER(!BOUND(?dbrKey) || ?dbrKey = ?dbrEntity)\n  OPTIONAL { ?sp (ex:occursIn|ex:soleWildPopulationIn)/ex:areaNameId ?kawasanLokal . }\n}\nORDER BY ?namaLokal\n",
+              "options": {
+                "raw": {
+                  "language": "text"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{fuseki_url}}/{{dataset}}/sparql",
+              "host": [
+                "{{fuseki_url}}"
+              ],
+              "path": [
+                "{{dataset}}",
+                "sparql"
+              ]
+            },
+            "description": "Cocok untuk Live Demo 7 menit: tetap mengembalikan hasil parsial jika salah satu server eksternal timeout/rate-limit."
+          },
+          "response": []
+        },
+        {
+          "name": "5.2 [HYBRID - CSV] Format Tabel CSV untuk Laporan",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/sparql-query; charset=utf-8",
+                "type": "text"
+              },
+              {
+                "key": "Accept",
+                "value": "text/csv",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "# =============================================================================\n# 07. Federated Query Hybrid 3-Server (Fuseki Lokal + Wikidata + DBpedia):\n#     - Memakai variabel kunci terpisah (?wdKey, ?dbrKey) di dalam subquery\n#       SERVICE SILENT agar bebas error \"Incompatible bindings\" di Fuseki 2.4.1\n#       sekaligus mengirim tepat 1 HTTP request ke Wikidata & 1 ke DBpedia.\n#     - Jika salah satu server eksternal timeout/rate-limit, data dari server\n#       lain & Fuseki lokal tetap tampil.\n# =============================================================================\nPREFIX ex:   <http://example.org/konservasi#>\nPREFIX owl:  <http://www.w3.org/2002/07/owl#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX wd:   <http://www.wikidata.org/entity/>\nPREFIX wdt:  <http://www.wikidata.org/prop/direct/>\nPREFIX dbr:  <http://dbpedia.org/resource/>\nPREFIX dbo:  <http://dbpedia.org/ontology/>\n\nSELECT DISTINCT\n  ?namaLokal\n  ?statusLokal\n  ?kawasanLokal\n  ?iucnWikidata\n  ?gambarWikidata\n  (IF(BOUND(?absDbpedia), SUBSTR(?absDbpedia, 1, 200), \"\") AS ?ringkasanDbpedia)\nWHERE {\n  {\n    SELECT ?wdKey ?iucnWikidata ?gambarWikidata WHERE {\n      SERVICE SILENT <https://query.wikidata.org/sparql> {\n        VALUES ?wdKey { wd:Q191129 wd:Q170311 wd:Q4504 }\n        OPTIONAL { ?wdKey wdt:P18 ?gambarWikidata . }\n        OPTIONAL {\n          ?wdKey wdt:P141 ?iucnNode .\n          ?iucnNode rdfs:label ?iucnWikidata .\n          FILTER(LANG(?iucnWikidata) = \"en\")\n        }\n      }\n    }\n  }\n\n  {\n    SELECT ?dbrKey ?absDbpedia WHERE {\n      SERVICE SILENT <https://dbpedia.org/sparql> {\n        VALUES ?dbrKey { dbr:Sumatran_tiger dbr:Javan_rhinoceros dbr:Komodo_dragon }\n        OPTIONAL {\n          ?dbrKey dbo:abstract ?absDbpedia .\n          FILTER(LANG(?absDbpedia) = \"en\")\n        }\n      }\n    }\n  }\n\n  VALUES ?sp {\n    ex:Panthera_tigris_sumatrae\n    ex:Rhinoceros_sondaicus\n    ex:Varanus_komodoensis\n  }\n  ?sp ex:commonNameId ?namaLokal ;\n      ex:hasCurrentIUCNStatus/ex:iucnCode ?statusLokal ;\n      owl:sameAs ?wdEntity ;\n      owl:sameAs ?dbrEntity .\n  FILTER(STRSTARTS(STR(?wdEntity),  \"http://www.wikidata.org/entity/\"))\n  FILTER(STRSTARTS(STR(?dbrEntity), \"http://dbpedia.org/resource/\"))\n  FILTER(!BOUND(?wdKey)  || ?wdKey  = ?wdEntity)\n  FILTER(!BOUND(?dbrKey) || ?dbrKey = ?dbrEntity)\n  OPTIONAL { ?sp (ex:occursIn|ex:soleWildPopulationIn)/ex:areaNameId ?kawasanLokal . }\n}\nORDER BY ?namaLokal\n",
+              "options": {
+                "raw": {
+                  "language": "text"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{fuseki_url}}/{{dataset}}/sparql",
+              "host": [
+                "{{fuseki_url}}"
+              ],
+              "path": [
+                "{{dataset}}",
+                "sparql"
+              ]
+            },
+            "description": "Sama seperti 5.1, namun Header Accept = text/csv sehingga mudah disalin ke Excel/Word Laporan BAB III."
+          },
+          "response": []
+        }
+      ]
+    }
+  ]
+}

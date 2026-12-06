@@ -1,0 +1,53 @@
+# =============================================================================
+# 06. Federated Query (Fuseki Lokal + DBpedia):
+#     Taman Nasional & Provinsi Lokal + Abstrak/Luas dari DBpedia
+#     Menghindari property path transitif (*) agar cepat di Virtuoso DBpedia;
+#     redirect 1-hop (TN Gunung Leuser -> Mount_Leuser_National_Park) ditangani
+#     lewat OPTIONAL + COALESCE.
+# =============================================================================
+PREFIX ex:   <http://example.org/konservasi#>
+PREFIX owl:  <http://www.w3.org/2002/07/owl#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX dbr:  <http://dbpedia.org/resource/>
+PREFIX dbo:  <http://dbpedia.org/ontology/>
+
+SELECT DISTINCT
+  ?tamanNasional
+  ?provinsi
+  ?dbrPark
+  ?luasTotal
+  (IF(BOUND(?absPark), SUBSTR(?absPark, 1, 220), "") AS ?deskripsiPark)
+WHERE {
+  SERVICE <https://dbpedia.org/sparql> {
+    VALUES ?dbrPark {
+      dbr:Ujung_Kulon_National_Park
+      dbr:Komodo_National_Park
+      dbr:West_Bali_National_Park
+      dbr:Gunung_Leuser_National_Park
+      dbr:Bukit_Barisan_Selatan_National_Park
+    }
+    OPTIONAL {
+      ?dbrPark dbo:abstract ?absDirect .
+      FILTER(LANG(?absDirect) = "en")
+    }
+    OPTIONAL {
+      ?dbrPark dbo:areaTotal ?luasDirect .
+    }
+    OPTIONAL {
+      ?dbrPark dbo:wikiPageRedirects ?redir .
+      ?redir dbo:abstract ?absRedir .
+      FILTER(LANG(?absRedir) = "en")
+      OPTIONAL { ?redir dbo:areaTotal ?luasRedir . }
+    }
+  }
+
+  BIND(COALESCE(?absDirect, ?absRedir) AS ?absPark)
+  BIND(COALESCE(?luasDirect, ?luasRedir) AS ?luasTotal)
+
+  ?pa a ex:NationalPark ;
+      owl:sameAs ?dbrPark ;
+      ex:areaNameId ?tamanNasional ;
+      ex:locatedInProvince/rdfs:label ?provinsi .
+  FILTER(LANG(?provinsi) = "id")
+}
+ORDER BY ?tamanNasional

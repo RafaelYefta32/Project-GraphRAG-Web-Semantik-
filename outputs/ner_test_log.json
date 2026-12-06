@@ -1,0 +1,2463 @@
+[
+  {
+    "doc_id": "DOC_01",
+    "source_id": "S06",
+    "title": "Populasi Badak Bercula Satu di TN Ujung Kulon",
+    "text": "Badak bercula satu saat ini memiliki status Critically Endangered menurut daftar merah IUCN dan terancam oleh perburuan liar serta penyakit. Satu-satunya populasi liar Rhinoceros sondaicus bertahan hidup di TN Ujung Kulon dan dilindungi oleh UU No. 5 Tahun 1990 serta Permen LHK P.106/2018.",
+    "sentences": [
+      "Badak bercula satu saat ini memiliki status Critically Endangered menurut daftar merah IUCN dan terancam oleh perburuan liar serta penyakit.",
+      "Satu-satunya populasi liar Rhinoceros sondaicus bertahan hidup di TN Ujung Kulon dan dilindungi oleh UU No. 5 Tahun 1990 serta Permen LHK P.106/2018."
+    ],
+    "token_count": 48,
+    "sample_dependencies": [
+      {
+        "text": "Badak",
+        "lemma": "Badak",
+        "pos": "PROPN",
+        "dep": "nsubj",
+        "head": "bercula"
+      },
+      {
+        "text": "bercula",
+        "lemma": "bercula",
+        "pos": "NOUN",
+        "dep": "nmod",
+        "head": "penyakit"
+      },
+      {
+        "text": "satu",
+        "lemma": "satu",
+        "pos": "PROPN",
+        "dep": "compound",
+        "head": "menurut"
+      },
+      {
+        "text": "saat",
+        "lemma": "saat",
+        "pos": "PROPN",
+        "dep": "compound",
+        "head": "menurut"
+      },
+      {
+        "text": "ini",
+        "lemma": "ini",
+        "pos": "PROPN",
+        "dep": "nmod",
+        "head": "menurut"
+      },
+      {
+        "text": "memiliki",
+        "lemma": "memiliki",
+        "pos": "PROPN",
+        "dep": "compound",
+        "head": "status"
+      },
+      {
+        "text": "status",
+        "lemma": "status",
+        "pos": "PROPN",
+        "dep": "nmod",
+        "head": "menurut"
+      },
+      {
+        "text": "Critically",
+        "lemma": "Critically",
+        "pos": "PROPN",
+        "dep": "compound",
+        "head": "menurut"
+      },
+      {
+        "text": "Endangered",
+        "lemma": "Endangered",
+        "pos": "PROPN",
+        "dep": "compound",
+        "head": "menurut"
+      },
+      {
+        "text": "menurut",
+        "lemma": "menurut",
+        "pos": "PROPN",
+        "dep": "dobj",
+        "head": "bercula"
+      },
+      {
+        "text": "daftar",
+        "lemma": "daftar",
+        "pos": "PROPN",
+        "dep": "compound",
+        "head": "IUCN"
+      },
+      {
+        "text": "merah",
+        "lemma": "merah",
+        "pos": "PROPN",
+        "dep": "compound",
+        "head": "IUCN"
+      },
+      {
+        "text": "IUCN",
+        "lemma": "IUCN",
+        "pos": "PROPN",
+        "dep": "appos",
+        "head": "menurut"
+      },
+      {
+        "text": "dan",
+        "lemma": "dan",
+        "pos": "PROPN",
+        "dep": "compound",
+        "head": "terancam"
+      },
+      {
+        "text": "terancam",
+        "lemma": "terancam",
+        "pos": "PROPN",
+        "dep": "appos",
+        "head": "menurut"
+      }
+    ],
+    "transformer_raw_entities": [
+      {
+        "text": "IUCN",
+        "start": 87,
+        "end": 91,
+        "label": "LAW",
+        "score": 0.4127
+      },
+      {
+        "text": "Rhin",
+        "start": 168,
+        "end": 172,
+        "label": "PRD",
+        "score": 0.591
+      },
+      {
+        "text": "os sond",
+        "start": 176,
+        "end": 183,
+        "label": "PRD",
+        "score": 0.4422
+      },
+      {
+        "text": "TN Ujung Kulon",
+        "start": 207,
+        "end": 221,
+        "label": "LOC",
+        "score": 0.9566
+      },
+      {
+        "text": "UU No. 5 Tahun 1990",
+        "start": 242,
+        "end": 261,
+        "label": "LAW",
+        "score": 0.9893
+      },
+      {
+        "text": "Permen LHK P.106/2018",
+        "start": 268,
+        "end": 289,
+        "label": "LAW",
+        "score": 0.9746
+      }
+    ],
+    "merged_entities": [
+      {
+        "text": "Badak bercula satu",
+        "label": "TAXON",
+        "start_char": 0,
+        "end_char": 18,
+        "sent_idx": 0
+      },
+      {
+        "text": "Critically Endangered",
+        "label": "CONSERVATION_STATUS",
+        "start_char": 44,
+        "end_char": 65,
+        "sent_idx": 0
+      },
+      {
+        "text": "perburuan liar",
+        "label": "THREAT",
+        "start_char": 110,
+        "end_char": 124,
+        "sent_idx": 0
+      },
+      {
+        "text": "penyakit",
+        "label": "THREAT",
+        "start_char": 131,
+        "end_char": 139,
+        "sent_idx": 0
+      },
+      {
+        "text": "Rhinoceros sondaicus",
+        "label": "TAXON",
+        "start_char": 168,
+        "end_char": 188,
+        "sent_idx": 1
+      },
+      {
+        "text": "TN Ujung Kulon",
+        "label": "PROTECTED_AREA",
+        "start_char": 207,
+        "end_char": 221,
+        "sent_idx": 1
+      },
+      {
+        "text": "UU No. 5 Tahun 1990",
+        "label": "LEGAL_INSTRUMENT",
+        "start_char": 242,
+        "end_char": 261,
+        "sent_idx": 1
+      },
+      {
+        "text": "Permen LHK P.106/2018",
+        "label": "LEGAL_INSTRUMENT",
+        "start_char": 268,
+        "end_char": 289,
+        "sent_idx": 1
+      }
+    ]
+  },
+  {
+    "doc_id": "DOC_02",
+    "source_id": "S42",
+    "title": "Tekanan Deforestasi terhadap Macan Loreng Sumatera dan Mawas Sumatera",
+    "text": "Macan loreng sumatera menghadapi ancaman serius akibat alih fungsi lahan dan perburuan liar di ekosistem hutan Sumatra. Di kawasan TN Gunung Leuser, mawas sumatera turut terancam oleh deforestasi serta perdagangan satwa ilegal meskipun terdaftar dalam Apendiks I CITES.",
+    "sentences": [
+      "Macan loreng sumatera menghadapi ancaman serius akibat alih fungsi lahan dan perburuan liar di ekosistem hutan Sumatra.",
+      "Di kawasan TN Gunung Leuser, mawas sumatera turut terancam oleh deforestasi serta perdagangan satwa ilegal meskipun terdaftar dalam Apendiks I CITES."
+    ],
+    "token_count": 41,
+    "sample_dependencies": [
+      {
+        "text": "Macan",
+        "lemma": "Macan",
+        "pos": "PROPN",
+        "dep": "compound",
+        "head": "loreng"
+      },
+      {
+        "text": "loreng",
+        "lemma": "loreng",
+        "pos": "NOUN",
+        "dep": "nsubj",
+        "head": "ancaman"
+      },
+      {
+        "text": "sumatera",
+        "lemma": "sumatera",
+        "pos": "PROPN",
+        "dep": "compound",
+        "head": "menghadapi"
+      },
+      {
+        "text": "menghadapi",
+        "lemma": "menghadapi",
+        "pos": "PROPN",
+        "dep": "appos",
+        "head": "loreng"
+      },
+      {
+        "text": "ancaman",
+        "lemma": "ancaman",
+        "pos": "PROPN",
+        "dep": "ROOT",
+        "head": "ancaman"
+      },
+      {
+        "text": "serius",
+        "lemma": "serius",
+        "pos": "PROPN",
+        "dep": "compound",
+        "head": "fungsi"
+      },
+      {
+        "text": "akibat",
+        "lemma": "akibat",
+        "pos": "PROPN",
+        "dep": "compound",
+        "head": "fungsi"
+      },
+      {
+        "text": "alih",
+        "lemma": "alih",
+        "pos": "PROPN",
+        "dep": "compound",
+        "head": "fungsi"
+      },
+      {
+        "text": "fungsi",
+        "lemma": "fungsi",
+        "pos": "PROPN",
+        "dep": "compound",
+        "head": "lahan"
+      },
+      {
+        "text": "lahan",
+        "lemma": "lahan",
+        "pos": "PROPN",
+        "dep": "compound",
+        "head": "liar"
+      },
+      {
+        "text": "dan",
+        "lemma": "dan",
+        "pos": "PROPN",
+        "dep": "compound",
+        "head": "liar"
+      },
+      {
+        "text": "perburuan",
+        "lemma": "perburuan",
+        "pos": "PROPN",
+        "dep": "compound",
+        "head": "liar"
+      },
+      {
+        "text": "liar",
+        "lemma": "liar",
+        "pos": "PROPN",
+        "dep": "dobj",
+        "head": "ancaman"
+      },
+      {
+        "text": "di",
+        "lemma": "di",
+        "pos": "PROPN",
+        "dep": "compound",
+        "head": "ekosistem"
+      },
+      {
+        "text": "ekosistem",
+        "lemma": "ekosistem",
+        "pos": "PROPN",
+        "dep": "compound",
+        "head": "Sumatra"
+      }
+    ],
+    "transformer_raw_entities": [
+      {
+        "text": "Macan loreng sumatera",
+        "start": 0,
+        "end": 21,
+        "label": "ORG",
+        "score": 0.6947
+      },
+      {
+        "text": "hutan Sumatra",
+        "start": 105,
+        "end": 118,
+        "label": "LOC",
+        "score": 0.7861
+      },
+      {
+        "text": "TN Gunung Leuser",
+        "start": 131,
+        "end": 147,
+        "label": "LOC",
+        "score": 0.9252
+      },
+      {
+        "text": "maw",
+        "start": 149,
+        "end": 152,
+        "label": "GPE",
+        "score": 0.562
+      },
+      {
+        "text": "as sumatera",
+        "start": 152,
+        "end": 163,
+        "label": "LOC",
+        "score": 0.7821
+      },
+      {
+        "text": "Apendi",
+        "start": 252,
+        "end": 258,
+        "label": "LAW",
+        "score": 0.597
+      },
+      {
+        "text": "I CITES",
+        "start": 261,
+        "end": 268,
+        "label": "LAW",
+        "score": 0.5681
+      }
+    ],
+    "merged_entities": [
+      {
+        "text": "Macan loreng sumatera",
+        "label": "TAXON",
+        "start_char": 0,
+        "end_char": 21,
+        "sent_idx": 0
+      },
+      {
+        "text": "alih fungsi lahan",
+        "label": "THREAT",
+        "start_char": 55,
+        "end_char": 72,
+        "sent_idx": 0
+      },
+      {
+        "text": "perburuan liar",
+        "label": "THREAT",
+        "start_char": 77,
+        "end_char": 91,
+        "sent_idx": 0
+      },
+      {
+        "text": "hutan Sumatra",
+        "label": "LOC",
+        "start_char": 105,
+        "end_char": 118,
+        "sent_idx": 0
+      },
+      {
+        "text": "TN Gunung Leuser",
+        "label": "PROTECTED_AREA",
+        "start_char": 131,
+        "end_char": 147,
+        "sent_idx": 1
+      },
+      {
+        "text": "mawas sumatera",
+        "label": "TAXON",
+        "start_char": 149,
+        "end_char": 163,
+        "sent_idx": 1
+      },
+      {
+        "text": "deforestasi",
+        "label": "THREAT",
+        "start_char": 184,
+        "end_char": 195,
+        "sent_idx": 1
+      },
+      {
+        "text": "perdagangan satwa ilegal",
+        "label": "THREAT",
+        "start_char": 202,
+        "end_char": 226,
+        "sent_idx": 1
+      },
+      {
+        "text": "Apendiks I CITES",
+        "label": "CONSERVATION_STATUS",
+        "start_char": 252,
+        "end_char": 268,
+        "sent_idx": 1
+      }
+    ]
+  },
+  {
+    "doc_id": "DOC_03",
+    "source_id": "S15",
+    "title": "Jalak Bali dan Ancaman Perdagangan Burung Kicau",
+    "text": "Curik bali merupakan burung endemik yang ditemukan di Taman Nasional Bali Barat dan terdaftar dalam Apendiks I CITES. Populasi Leucopsar rothschildi terus tertekan oleh cagebird trade dan efek populasi kecil sehingga berstatus Critically Endangered.",
+    "sentences": [
+      "Curik bali merupakan burung endemik yang ditemukan di Taman Nasional Bali Barat",
+      "dan terdaftar dalam Apendiks",
+      "I CITES.",
+      "Populasi Leucopsar rothschildi terus tertekan oleh cagebird trade dan efek populasi kecil sehingga berstatus Critically Endangered."
+    ],
+    "token_count": 36,
+    "sample_dependencies": [
+      {
+        "text": "Curik",
+        "lemma": "Curik",
+        "pos": "PROPN",
+        "dep": "compound",
+        "head": "burung"
+      },
+      {
+        "text": "bali",
+        "lemma": "bali",
+        "pos": "PROPN",
+        "dep": "compound",
+        "head": "burung"
+      },
+      {
+        "text": "merupakan",
+        "lemma": "merupakan",
+        "pos": "PROPN",
+        "dep": "compound",
+        "head": "burung"
+      },
+      {
+        "text": "burung",
+        "lemma": "burung",
+        "pos": "PROPN",
+        "dep": "nsubj",
+        "head": "endemik"
+      },
+      {
+        "text": "endemik",
+        "lemma": "endemik",
+        "pos": "VERB",
+        "dep": "ROOT",
+        "head": "endemik"
+      },
+      {
+        "text": "yang",
+        "lemma": "yang",
+        "pos": "PROPN",
+        "dep": "compound",
+        "head": "Nasional"
+      },
+      {
+        "text": "ditemukan",
+        "lemma": "ditemukan",
+        "pos": "PROPN",
+        "dep": "compound",
+        "head": "Nasional"
+      },
+      {
+        "text": "di",
+        "lemma": "di",
+        "pos": "PROPN",
+        "dep": "compound",
+        "head": "Nasional"
+      },
+      {
+        "text": "Taman",
+        "lemma": "Taman",
+        "pos": "PROPN",
+        "dep": "compound",
+        "head": "Nasional"
+      },
+      {
+        "text": "Nasional",
+        "lemma": "Nasional",
+        "pos": "PROPN",
+        "dep": "dobj",
+        "head": "endemik"
+      },
+      {
+        "text": "Bali",
+        "lemma": "Bali",
+        "pos": "PROPN",
+        "dep": "compound",
+        "head": "Barat"
+      },
+      {
+        "text": "Barat",
+        "lemma": "Barat",
+        "pos": "PROPN",
+        "dep": "appos",
+        "head": "Nasional"
+      },
+      {
+        "text": "dan",
+        "lemma": "dan",
+        "pos": "PROPN",
+        "dep": "compound",
+        "head": "dalam"
+      },
+      {
+        "text": "terdaftar",
+        "lemma": "terdaftar",
+        "pos": "PROPN",
+        "dep": "compound",
+        "head": "dalam"
+      },
+      {
+        "text": "dalam",
+        "lemma": "dalam",
+        "pos": "PROPN",
+        "dep": "compound",
+        "head": "Apendiks"
+      }
+    ],
+    "transformer_raw_entities": [
+      {
+        "text": "k bali",
+        "start": 4,
+        "end": 10,
+        "label": "PRD",
+        "score": 0.6203
+      },
+      {
+        "text": "Taman Nasional Bali Barat",
+        "start": 54,
+        "end": 79,
+        "label": "LOC",
+        "score": 0.9745
+      },
+      {
+        "text": "Apendi",
+        "start": 100,
+        "end": 106,
+        "label": "LAW",
+        "score": 0.585
+      },
+      {
+        "text": "I CITES",
+        "start": 109,
+        "end": 116,
+        "label": "LAW",
+        "score": 0.5643
+      },
+      {
+        "text": "opsar",
+        "start": 131,
+        "end": 136,
+        "label": "ORG",
+        "score": 0.4761
+      },
+      {
+        "text": "rothschild",
+        "start": 137,
+        "end": 147,
+        "label": "PRD",
+        "score": 0.3483
+      }
+    ],
+    "merged_entities": [
+      {
+        "text": "Curik bali",
+        "label": "TAXON",
+        "start_char": 0,
+        "end_char": 10,
+        "sent_idx": 0
+      },
+      {
+        "text": "Taman Nasional Bali Barat",
+        "label": "PROTECTED_AREA",
+        "start_char": 54,
+        "end_char": 79,
+        "sent_idx": 0
+      },
+      {
+        "text": "Apendiks I CITES",
+        "label": "CONSERVATION_STATUS",
+        "start_char": 100,
+        "end_char": 116,
+        "sent_idx": 0
+      },
+      {
+        "text": "Leucopsar rothschildi",
+        "label": "TAXON",
+        "start_char": 127,
+        "end_char": 148,
+        "sent_idx": 3
+      },
+      {
+        "text": "cagebird trade",
+        "label": "THREAT",
+        "start_char": 169,
+        "end_char": 183,
+        "sent_idx": 3
+      },
+      {
+        "text": "populasi kecil",
+        "label": "THREAT",
+        "start_char": 193,
+        "end_char": 207,
+        "sent_idx": 3
+      },
+      {
+        "text": "Critically Endangered",
+        "label": "CONSERVATION_STATUS",
+        "start_char": 227,
+        "end_char": 248,
+        "sent_idx": 3
+      }
+    ]
+  },
+  {
+    "doc_id": "DOC_04",
+    "source_id": "S11",
+    "title": "Dampak Perubahan Iklim terhadap Biawak Komodo",
+    "text": "Biawak komodo yang hidup di Taman Nasional Komodo kini berstatus Endangered dalam evaluasi IUCN. Kenaikan muka laut akibat perubahan iklim serta pembangunan infrastruktur mengancam habitat Varanus komodoensis di pulau-pulau kecil.",
+    "sentences": [
+      "Biawak komodo yang hidup di Taman Nasional Komodo kini berstatus Endangered dalam evaluasi IUCN.",
+      "Kenaikan muka laut akibat perubahan iklim serta pembangunan infrastruktur mengancam habitat Varanus komodoensis di pulau-pulau kecil."
+    ],
+    "token_count": 34,
+    "sample_dependencies": [
+      {
+        "text": "Biawak",
+        "lemma": "Biawak",
+        "pos": "PROPN",
+        "dep": "compound",
+        "head": "komodo"
+      },
+      {
+        "text": "komodo",
+        "lemma": "komodo",
+        "pos": "PROPN",
+        "dep": "compound",
+        "head": "yang"
+      },
+      {
+        "text": "yang",
+        "lemma": "yang",
+        "pos": "PROPN",
+        "dep": "nmod",
+        "head": "berstatus"
+      },
+      {
+        "text": "hidup",
+        "lemma": "hidup",
+        "pos": "PROPN",
+        "dep": "nmod",
+        "head": "berstatus"
+      },
+      {
+        "text": "di",
+        "lemma": "di",
+        "pos": "X",
+        "dep": "nmod",
+        "head": "berstatus"
+      },
+      {
+        "text": "Taman",
+        "lemma": "Taman",
+        "pos": "PROPN",
+        "dep": "compound",
+        "head": "kini"
+      },
+      {
+        "text": "Nasional",
+        "lemma": "Nasional",
+        "pos": "PROPN",
+        "dep": "compound",
+        "head": "kini"
+      },
+      {
+        "text": "Komodo",
+        "lemma": "Komodo",
+        "pos": "PROPN",
+        "dep": "compound",
+        "head": "kini"
+      },
+      {
+        "text": "kini",
+        "lemma": "kini",
+        "pos": "PROPN",
+        "dep": "compound",
+        "head": "berstatus"
+      },
+      {
+        "text": "berstatus",
+        "lemma": "berstatus",
+        "pos": "PROPN",
+        "dep": "ROOT",
+        "head": "berstatus"
+      },
+      {
+        "text": "Endangered",
+        "lemma": "Endangered",
+        "pos": "PROPN",
+        "dep": "compound",
+        "head": "evaluasi"
+      },
+      {
+        "text": "dalam",
+        "lemma": "dalam",
+        "pos": "PROPN",
+        "dep": "compound",
+        "head": "evaluasi"
+      },
+      {
+        "text": "evaluasi",
+        "lemma": "evaluasi",
+        "pos": "PROPN",
+        "dep": "appos",
+        "head": "berstatus"
+      },
+      {
+        "text": "IUCN",
+        "lemma": "IUCN",
+        "pos": "PROPN",
+        "dep": "appos",
+        "head": "evaluasi"
+      },
+      {
+        "text": ".",
+        "lemma": ".",
+        "pos": "PUNCT",
+        "dep": "punct",
+        "head": "berstatus"
+      }
+    ],
+    "transformer_raw_entities": [
+      {
+        "text": "komodo",
+        "start": 7,
+        "end": 13,
+        "label": "PRD",
+        "score": 0.4572
+      },
+      {
+        "text": "Taman Nasional Komodo",
+        "start": 28,
+        "end": 49,
+        "label": "LOC",
+        "score": 0.9868
+      },
+      {
+        "text": "Varanus komodoensis",
+        "start": 189,
+        "end": 208,
+        "label": "LOC",
+        "score": 0.7272
+      }
+    ],
+    "merged_entities": [
+      {
+        "text": "Biawak komodo",
+        "label": "TAXON",
+        "start_char": 0,
+        "end_char": 13,
+        "sent_idx": 0
+      },
+      {
+        "text": "Taman Nasional Komodo",
+        "label": "PROTECTED_AREA",
+        "start_char": 28,
+        "end_char": 49,
+        "sent_idx": 0
+      },
+      {
+        "text": "Endangered",
+        "label": "CONSERVATION_STATUS",
+        "start_char": 65,
+        "end_char": 75,
+        "sent_idx": 0
+      },
+      {
+        "text": "Kenaikan muka laut",
+        "label": "THREAT",
+        "start_char": 97,
+        "end_char": 115,
+        "sent_idx": 1
+      },
+      {
+        "text": "perubahan iklim",
+        "label": "THREAT",
+        "start_char": 123,
+        "end_char": 138,
+        "sent_idx": 1
+      },
+      {
+        "text": "pembangunan infrastruktur",
+        "label": "THREAT",
+        "start_char": 145,
+        "end_char": 170,
+        "sent_idx": 1
+      },
+      {
+        "text": "Varanus komodoensis",
+        "label": "TAXON",
+        "start_char": 189,
+        "end_char": 208,
+        "sent_idx": 1
+      }
+    ]
+  },
+  {
+    "doc_id": "DOC_05",
+    "source_id": "S23",
+    "title": "Hiu Tutul di KKP Kaimana dan Raja Ampat",
+    "text": "Hiu tutul sering ditemukan di KKP Kaimana dan perairan Kepulauan Raja Ampat sebagai lokasi pencarian makan. Spesies Rhincodon typus ini terancam oleh interaksi perikanan serta sampah plastik, dan dilindungi oleh Kepmen KP No. 18/KEPMEN-KP/2013.",
+    "sentences": [
+      "Hiu tutul sering ditemukan di KKP Kaimana dan perairan Kepulauan Raja Ampat sebagai lokasi pencarian makan.",
+      "Spesies Rhincodon typus ini terancam oleh interaksi perikanan serta sampah plastik, dan dilindungi oleh Kepmen KP No. 18/KEPMEN-KP/2013."
+    ],
+    "token_count": 42,
+    "sample_dependencies": [
+      {
+        "text": "Hiu",
+        "lemma": "Hiu",
+        "pos": "PROPN",
+        "dep": "compound",
+        "head": "tutul"
+      },
+      {
+        "text": "tutul",
+        "lemma": "tutul",
+        "pos": "PROPN",
+        "dep": "nsubj",
+        "head": "sering"
+      },
+      {
+        "text": "sering",
+        "lemma": "sere",
+        "pos": "VERB",
+        "dep": "ROOT",
+        "head": "sering"
+      },
+      {
+        "text": "ditemukan",
+        "lemma": "ditemukan",
+        "pos": "PROPN",
+        "dep": "compound",
+        "head": "KKP"
+      },
+      {
+        "text": "di",
+        "lemma": "di",
+        "pos": "PROPN",
+        "dep": "compound",
+        "head": "KKP"
+      },
+      {
+        "text": "KKP",
+        "lemma": "KKP",
+        "pos": "PROPN",
+        "dep": "dobj",
+        "head": "sering"
+      },
+      {
+        "text": "Kaimana",
+        "lemma": "Kaimana",
+        "pos": "PROPN",
+        "dep": "compound",
+        "head": "perairan"
+      },
+      {
+        "text": "dan",
+        "lemma": "dan",
+        "pos": "PROPN",
+        "dep": "compound",
+        "head": "perairan"
+      },
+      {
+        "text": "perairan",
+        "lemma": "perairan",
+        "pos": "PROPN",
+        "dep": "conj",
+        "head": "sering"
+      },
+      {
+        "text": "Kepulauan",
+        "lemma": "Kepulauan",
+        "pos": "PROPN",
+        "dep": "compound",
+        "head": "lokasi"
+      },
+      {
+        "text": "Raja",
+        "lemma": "Raja",
+        "pos": "PROPN",
+        "dep": "compound",
+        "head": "Ampat"
+      },
+      {
+        "text": "Ampat",
+        "lemma": "Ampat",
+        "pos": "PROPN",
+        "dep": "compound",
+        "head": "lokasi"
+      },
+      {
+        "text": "sebagai",
+        "lemma": "sebagai",
+        "pos": "PROPN",
+        "dep": "compound",
+        "head": "lokasi"
+      },
+      {
+        "text": "lokasi",
+        "lemma": "lokasi",
+        "pos": "PROPN",
+        "dep": "appos",
+        "head": "perairan"
+      },
+      {
+        "text": "pencarian",
+        "lemma": "pencarian",
+        "pos": "PROPN",
+        "dep": "compound",
+        "head": "makan"
+      }
+    ],
+    "transformer_raw_entities": [
+      {
+        "text": "KKP Kaimana",
+        "start": 30,
+        "end": 41,
+        "label": "LOC",
+        "score": 0.9158
+      },
+      {
+        "text": "perairan",
+        "start": 46,
+        "end": 54,
+        "label": "LOC",
+        "score": 0.8586
+      },
+      {
+        "text": "Kepulauan Raja Ampat",
+        "start": 55,
+        "end": 75,
+        "label": "LOC",
+        "score": 0.8726
+      },
+      {
+        "text": "don",
+        "start": 122,
+        "end": 125,
+        "label": "PRD",
+        "score": 0.4954
+      },
+      {
+        "text": "Kepmen KP No. 18/KEPMEN-KP/2013",
+        "start": 212,
+        "end": 243,
+        "label": "LAW",
+        "score": 0.9348
+      }
+    ],
+    "merged_entities": [
+      {
+        "text": "Hiu tutul",
+        "label": "TAXON",
+        "start_char": 0,
+        "end_char": 9,
+        "sent_idx": 0
+      },
+      {
+        "text": "KKP Kaimana",
+        "label": "PROTECTED_AREA",
+        "start_char": 30,
+        "end_char": 41,
+        "sent_idx": 0
+      },
+      {
+        "text": "Kepulauan Raja Ampat",
+        "label": "PROTECTED_AREA",
+        "start_char": 55,
+        "end_char": 75,
+        "sent_idx": 0
+      },
+      {
+        "text": "Rhincodon typus",
+        "label": "TAXON",
+        "start_char": 116,
+        "end_char": 131,
+        "sent_idx": 1
+      },
+      {
+        "text": "interaksi perikanan",
+        "label": "THREAT",
+        "start_char": 150,
+        "end_char": 169,
+        "sent_idx": 1
+      },
+      {
+        "text": "sampah plastik",
+        "label": "THREAT",
+        "start_char": 176,
+        "end_char": 190,
+        "sent_idx": 1
+      },
+      {
+        "text": "Kepmen KP No. 18/KEPMEN-KP/2013",
+        "label": "LEGAL_INSTRUMENT",
+        "start_char": 212,
+        "end_char": 243,
+        "sent_idx": 1
+      }
+    ]
+  },
+  {
+    "doc_id": "DOC_06",
+    "source_id": "S20",
+    "title": "Penyu Sisik dan Penyu Hijau di Kawasan Konservasi Perairan",
+    "text": "Penyu sisik yang hidup di KKP Raja Ampat berstatus Critically Endangered dan menghadapi pencemaran laut serta perburuan liar. Sementara itu, penyu hijau berstatus Least Concern pada penilaian terbaru namun tetap dilindungi oleh PP No. 7 Tahun 1999.",
+    "sentences": [
+      "Penyu sisik yang hidup di KKP Raja Ampat berstatus Critically Endangered dan menghadapi pencemaran laut serta perburuan liar.",
+      "Sementara itu, penyu hijau berstatus Least Concern pada penilaian terbaru namun tetap dilindungi oleh PP No. 7 Tahun 1999."
+    ],
+    "token_count": 41,
+    "sample_dependencies": [
+      {
+        "text": "Penyu",
+        "lemma": "Penyu",
+        "pos": "PROPN",
+        "dep": "compound",
+        "head": "sisik"
+      },
+      {
+        "text": "sisik",
+        "lemma": "sisik",
+        "pos": "NOUN",
+        "dep": "compound",
+        "head": "KKP"
+      },
+      {
+        "text": "yang",
+        "lemma": "yang",
+        "pos": "PROPN",
+        "dep": "compound",
+        "head": "KKP"
+      },
+      {
+        "text": "hidup",
+        "lemma": "hidup",
+        "pos": "PROPN",
+        "dep": "nmod",
+        "head": "KKP"
+      },
+      {
+        "text": "di",
+        "lemma": "di",
+        "pos": "PROPN",
+        "dep": "compound",
+        "head": "KKP"
+      },
+      {
+        "text": "KKP",
+        "lemma": "KKP",
+        "pos": "PROPN",
+        "dep": "compound",
+        "head": "Ampat"
+      },
+      {
+        "text": "Raja",
+        "lemma": "Raja",
+        "pos": "PROPN",
+        "dep": "compound",
+        "head": "Ampat"
+      },
+      {
+        "text": "Ampat",
+        "lemma": "Ampat",
+        "pos": "PROPN",
+        "dep": "nsubj",
+        "head": "berstatus"
+      },
+      {
+        "text": "berstatus",
+        "lemma": "berstatus",
+        "pos": "NOUN",
+        "dep": "ROOT",
+        "head": "berstatus"
+      },
+      {
+        "text": "Critically",
+        "lemma": "Critically",
+        "pos": "PROPN",
+        "dep": "compound",
+        "head": "Endangered"
+      },
+      {
+        "text": "Endangered",
+        "lemma": "Endangered",
+        "pos": "PROPN",
+        "dep": "compound",
+        "head": "dan"
+      },
+      {
+        "text": "dan",
+        "lemma": "dan",
+        "pos": "PROPN",
+        "dep": "compound",
+        "head": "menghadapi"
+      },
+      {
+        "text": "menghadapi",
+        "lemma": "menghadapi",
+        "pos": "PROPN",
+        "dep": "compound",
+        "head": "liar"
+      },
+      {
+        "text": "pencemaran",
+        "lemma": "pencemaran",
+        "pos": "PROPN",
+        "dep": "compound",
+        "head": "liar"
+      },
+      {
+        "text": "laut",
+        "lemma": "laut",
+        "pos": "PROPN",
+        "dep": "compound",
+        "head": "liar"
+      }
+    ],
+    "transformer_raw_entities": [
+      {
+        "text": "KK",
+        "start": 26,
+        "end": 28,
+        "label": "LOC",
+        "score": 0.923
+      },
+      {
+        "text": "P",
+        "start": 28,
+        "end": 29,
+        "label": "ORG",
+        "score": 0.3255
+      },
+      {
+        "text": "Raja Ampat",
+        "start": 30,
+        "end": 40,
+        "label": "LOC",
+        "score": 0.5217
+      },
+      {
+        "text": "PP No. 7 Tahun 1999",
+        "start": 228,
+        "end": 247,
+        "label": "LAW",
+        "score": 0.9861
+      }
+    ],
+    "merged_entities": [
+      {
+        "text": "Penyu sisik",
+        "label": "TAXON",
+        "start_char": 0,
+        "end_char": 11,
+        "sent_idx": 0
+      },
+      {
+        "text": "KKP Raja Ampat",
+        "label": "PROTECTED_AREA",
+        "start_char": 26,
+        "end_char": 40,
+        "sent_idx": 0
+      },
+      {
+        "text": "Critically Endangered",
+        "label": "CONSERVATION_STATUS",
+        "start_char": 51,
+        "end_char": 72,
+        "sent_idx": 0
+      },
+      {
+        "text": "pencemaran laut",
+        "label": "THREAT",
+        "start_char": 88,
+        "end_char": 103,
+        "sent_idx": 0
+      },
+      {
+        "text": "perburuan liar",
+        "label": "THREAT",
+        "start_char": 110,
+        "end_char": 124,
+        "sent_idx": 0
+      },
+      {
+        "text": "penyu hijau",
+        "label": "TAXON",
+        "start_char": 141,
+        "end_char": 152,
+        "sent_idx": 1
+      },
+      {
+        "text": "Least Concern",
+        "label": "CONSERVATION_STATUS",
+        "start_char": 163,
+        "end_char": 176,
+        "sent_idx": 1
+      },
+      {
+        "text": "PP No. 7 Tahun 1999",
+        "label": "LEGAL_INSTRUMENT",
+        "start_char": 228,
+        "end_char": 247,
+        "sent_idx": 1
+      }
+    ]
+  },
+  {
+    "doc_id": "DOC_07",
+    "source_id": "S02",
+    "title": "Orangutan Borneo dan Orangutan Tapanuli",
+    "text": "Orangutan borneo terancam oleh fragmentasi habitat dan perburuan di Pulau Kalimantan. Di Sumatra Utara, Pongo tapanuliensis berstatus Critically Endangered dan terancam oleh pembangunan infrastruktur serta perkawinan sedarah.",
+    "sentences": [
+      "Orangutan borneo terancam oleh fragmentasi habitat dan perburuan di Pulau Kalimantan.",
+      "Di Sumatra Utara, Pongo tapanuliensis berstatus Critically Endangered dan terancam oleh pembangunan infrastruktur serta perkawinan sedarah."
+    ],
+    "token_count": 30,
+    "sample_dependencies": [
+      {
+        "text": "Orangutan",
+        "lemma": "Orangutan",
+        "pos": "PROPN",
+        "dep": "compound",
+        "head": "borneo"
+      },
+      {
+        "text": "borneo",
+        "lemma": "borneo",
+        "pos": "PROPN",
+        "dep": "compound",
+        "head": "Kalimantan"
+      },
+      {
+        "text": "terancam",
+        "lemma": "terancam",
+        "pos": "PROPN",
+        "dep": "compound",
+        "head": "habitat"
+      },
+      {
+        "text": "oleh",
+        "lemma": "oleh",
+        "pos": "NOUN",
+        "dep": "compound",
+        "head": "fragmentasi"
+      },
+      {
+        "text": "fragmentasi",
+        "lemma": "fragmentasi",
+        "pos": "PROPN",
+        "dep": "compound",
+        "head": "habitat"
+      },
+      {
+        "text": "habitat",
+        "lemma": "habitat",
+        "pos": "PROPN",
+        "dep": "compound",
+        "head": "Kalimantan"
+      },
+      {
+        "text": "dan",
+        "lemma": "dan",
+        "pos": "PROPN",
+        "dep": "compound",
+        "head": "Kalimantan"
+      },
+      {
+        "text": "perburuan",
+        "lemma": "perburuan",
+        "pos": "PROPN",
+        "dep": "compound",
+        "head": "Kalimantan"
+      },
+      {
+        "text": "di",
+        "lemma": "di",
+        "pos": "PROPN",
+        "dep": "compound",
+        "head": "Kalimantan"
+      },
+      {
+        "text": "Pulau",
+        "lemma": "Pulau",
+        "pos": "PROPN",
+        "dep": "compound",
+        "head": "Kalimantan"
+      },
+      {
+        "text": "Kalimantan",
+        "lemma": "Kalimantan",
+        "pos": "PROPN",
+        "dep": "ROOT",
+        "head": "Kalimantan"
+      },
+      {
+        "text": ".",
+        "lemma": ".",
+        "pos": "PUNCT",
+        "dep": "punct",
+        "head": "Kalimantan"
+      },
+      {
+        "text": "Di",
+        "lemma": "Di",
+        "pos": "PROPN",
+        "dep": "compound",
+        "head": "Utara"
+      },
+      {
+        "text": "Sumatra",
+        "lemma": "Sumatra",
+        "pos": "PROPN",
+        "dep": "compound",
+        "head": "Utara"
+      },
+      {
+        "text": "Utara",
+        "lemma": "Utara",
+        "pos": "PROPN",
+        "dep": "nsubj",
+        "head": "berstatus"
+      }
+    ],
+    "transformer_raw_entities": [
+      {
+        "text": "Pulau Kalimantan",
+        "start": 68,
+        "end": 84,
+        "label": "GPE",
+        "score": 0.5903
+      },
+      {
+        "text": "Sumatra Utara",
+        "start": 89,
+        "end": 102,
+        "label": "GPE",
+        "score": 0.9889
+      },
+      {
+        "text": "Pongo tapanuli",
+        "start": 104,
+        "end": 118,
+        "label": "LOC",
+        "score": 0.488
+      }
+    ],
+    "merged_entities": [
+      {
+        "text": "Orangutan borneo",
+        "label": "TAXON",
+        "start_char": 0,
+        "end_char": 16,
+        "sent_idx": 0
+      },
+      {
+        "text": "fragmentasi habitat",
+        "label": "THREAT",
+        "start_char": 31,
+        "end_char": 50,
+        "sent_idx": 0
+      },
+      {
+        "text": "perburuan",
+        "label": "THREAT",
+        "start_char": 55,
+        "end_char": 64,
+        "sent_idx": 0
+      },
+      {
+        "text": "Pulau Kalimantan",
+        "label": "GPE",
+        "start_char": 68,
+        "end_char": 84,
+        "sent_idx": 0
+      },
+      {
+        "text": "Sumatra Utara",
+        "label": "GPE",
+        "start_char": 89,
+        "end_char": 102,
+        "sent_idx": 1
+      },
+      {
+        "text": "Pongo tapanuliensis",
+        "label": "TAXON",
+        "start_char": 104,
+        "end_char": 123,
+        "sent_idx": 1
+      },
+      {
+        "text": "Critically Endangered",
+        "label": "CONSERVATION_STATUS",
+        "start_char": 134,
+        "end_char": 155,
+        "sent_idx": 1
+      },
+      {
+        "text": "pembangunan infrastruktur",
+        "label": "THREAT",
+        "start_char": 174,
+        "end_char": 199,
+        "sent_idx": 1
+      },
+      {
+        "text": "perkawinan sedarah",
+        "label": "THREAT",
+        "start_char": 206,
+        "end_char": 224,
+        "sent_idx": 1
+      }
+    ]
+  },
+  {
+    "doc_id": "DOC_08",
+    "source_id": "S04",
+    "title": "Gajah Sumatera di Taman Nasional Bukit Barisan Selatan",
+    "text": "Gajah sumatera ditemukan di TN Bukit Barisan Selatan dengan populasi yang terus menurun akibat konflik lahan dan alih fungsi hutan. Elephas maximus sumatranus tercatat dalam Apendiks I CITES dan dilindungi oleh Permen LHK P.20/2018.",
+    "sentences": [
+      "Gajah sumatera ditemukan di TN Bukit Barisan Selatan dengan populasi yang terus menurun akibat konflik lahan dan alih fungsi hutan.",
+      "Elephas maximus sumatranus",
+      "tercatat dalam Apendiks I CITES dan dilindungi oleh Permen LHK P.20/2018."
+    ],
+    "token_count": 36,
+    "sample_dependencies": [
+      {
+        "text": "Gajah",
+        "lemma": "Gajah",
+        "pos": "PROPN",
+        "dep": "compound",
+        "head": "sumatera"
+      },
+      {
+        "text": "sumatera",
+        "lemma": "sumatera",
+        "pos": "PROPN",
+        "dep": "compound",
+        "head": "ditemukan"
+      },
+      {
+        "text": "ditemukan",
+        "lemma": "ditemukan",
+        "pos": "PROPN",
+        "dep": "nmod",
+        "head": "hutan"
+      },
+      {
+        "text": "di",
+        "lemma": "di",
+        "pos": "PROPN",
+        "dep": "compound",
+        "head": "Bukit"
+      },
+      {
+        "text": "TN",
+        "lemma": "TN",
+        "pos": "PROPN",
+        "dep": "compound",
+        "head": "Bukit"
+      },
+      {
+        "text": "Bukit",
+        "lemma": "Bukit",
+        "pos": "PROPN",
+        "dep": "appos",
+        "head": "ditemukan"
+      },
+      {
+        "text": "Barisan",
+        "lemma": "Barisan",
+        "pos": "PROPN",
+        "dep": "compound",
+        "head": "Selatan"
+      },
+      {
+        "text": "Selatan",
+        "lemma": "Selatan",
+        "pos": "PROPN",
+        "dep": "appos",
+        "head": "Bukit"
+      },
+      {
+        "text": "dengan",
+        "lemma": "dengan",
+        "pos": "NOUN",
+        "dep": "compound",
+        "head": "populasi"
+      },
+      {
+        "text": "populasi",
+        "lemma": "populasi",
+        "pos": "PROPN",
+        "dep": "compound",
+        "head": "hutan"
+      },
+      {
+        "text": "yang",
+        "lemma": "yang",
+        "pos": "PROPN",
+        "dep": "compound",
+        "head": "terus"
+      },
+      {
+        "text": "terus",
+        "lemma": "terus",
+        "pos": "PROPN",
+        "dep": "nmod",
+        "head": "lahan"
+      },
+      {
+        "text": "menurun",
+        "lemma": "menurun",
+        "pos": "PROPN",
+        "dep": "amod",
+        "head": "lahan"
+      },
+      {
+        "text": "akibat",
+        "lemma": "akibat",
+        "pos": "NOUN",
+        "dep": "compound",
+        "head": "lahan"
+      },
+      {
+        "text": "konflik",
+        "lemma": "konflik",
+        "pos": "NOUN",
+        "dep": "compound",
+        "head": "lahan"
+      }
+    ],
+    "transformer_raw_entities": [
+      {
+        "text": "Gajah sumatera",
+        "start": 0,
+        "end": 14,
+        "label": "PRD",
+        "score": 0.4073
+      },
+      {
+        "text": "TN Bukit Barisan Selatan",
+        "start": 28,
+        "end": 52,
+        "label": "LOC",
+        "score": 0.9716
+      },
+      {
+        "text": "Elephas maximus sumatranus",
+        "start": 132,
+        "end": 158,
+        "label": "PRD",
+        "score": 0.3902
+      },
+      {
+        "text": "ks I CITES",
+        "start": 180,
+        "end": 190,
+        "label": "EVT",
+        "score": 0.429
+      },
+      {
+        "text": "Permen LHK P.20/2018",
+        "start": 211,
+        "end": 231,
+        "label": "LAW",
+        "score": 0.9242
+      }
+    ],
+    "merged_entities": [
+      {
+        "text": "Gajah sumatera",
+        "label": "TAXON",
+        "start_char": 0,
+        "end_char": 14,
+        "sent_idx": 0
+      },
+      {
+        "text": "TN Bukit Barisan Selatan",
+        "label": "PROTECTED_AREA",
+        "start_char": 28,
+        "end_char": 52,
+        "sent_idx": 0
+      },
+      {
+        "text": "alih fungsi hutan",
+        "label": "THREAT",
+        "start_char": 113,
+        "end_char": 130,
+        "sent_idx": 0
+      },
+      {
+        "text": "Elephas maximus sumatranus",
+        "label": "TAXON",
+        "start_char": 132,
+        "end_char": 158,
+        "sent_idx": 1
+      },
+      {
+        "text": "Apendiks I CITES",
+        "label": "CONSERVATION_STATUS",
+        "start_char": 174,
+        "end_char": 190,
+        "sent_idx": 2
+      },
+      {
+        "text": "Permen LHK P.20/2018",
+        "label": "LEGAL_INSTRUMENT",
+        "start_char": 211,
+        "end_char": 231,
+        "sent_idx": 2
+      }
+    ]
+  },
+  {
+    "doc_id": "DOC_09",
+    "source_id": "S01",
+    "title": "Badak Bercula Dua di Ambang Kepunahan",
+    "text": "Badak bercula dua di Sumatra bertahan hidup di Taman Nasional Gunung Leuser dalam kantong populasi yang terisolasi. Dicerorhinus sumatrensis terancam oleh kehilangan habitat dan small population effect.",
+    "sentences": [
+      "Badak bercula dua di Sumatra bertahan hidup di Taman Nasional Gunung Leuser dalam kantong populasi yang terisolasi.",
+      "Dicerorhinus sumatrensis terancam oleh kehilangan habitat dan small population effect."
+    ],
+    "token_count": 29,
+    "sample_dependencies": [
+      {
+        "text": "Badak",
+        "lemma": "Badak",
+        "pos": "PROPN",
+        "dep": "nsubj",
+        "head": "bercula"
+      },
+      {
+        "text": "bercula",
+        "lemma": "bercula",
+        "pos": "PROPN",
+        "dep": "nsubj",
+        "head": "dalam"
+      },
+      {
+        "text": "dua",
+        "lemma": "dua",
+        "pos": "PROPN",
+        "dep": "compound",
+        "head": "Sumatra"
+      },
+      {
+        "text": "di",
+        "lemma": "di",
+        "pos": "PROPN",
+        "dep": "compound",
+        "head": "Sumatra"
+      },
+      {
+        "text": "Sumatra",
+        "lemma": "Sumatra",
+        "pos": "PROPN",
+        "dep": "appos",
+        "head": "bercula"
+      },
+      {
+        "text": "bertahan",
+        "lemma": "bertahan",
+        "pos": "PROPN",
+        "dep": "nmod",
+        "head": "Leuser"
+      },
+      {
+        "text": "hidup",
+        "lemma": "hidup",
+        "pos": "PROPN",
+        "dep": "nmod",
+        "head": "Leuser"
+      },
+      {
+        "text": "di",
+        "lemma": "di",
+        "pos": "X",
+        "dep": "compound",
+        "head": "Leuser"
+      },
+      {
+        "text": "Taman",
+        "lemma": "Taman",
+        "pos": "PROPN",
+        "dep": "compound",
+        "head": "Leuser"
+      },
+      {
+        "text": "Nasional",
+        "lemma": "Nasional",
+        "pos": "PROPN",
+        "dep": "compound",
+        "head": "Leuser"
+      },
+      {
+        "text": "Gunung",
+        "lemma": "Gunung",
+        "pos": "PROPN",
+        "dep": "compound",
+        "head": "Leuser"
+      },
+      {
+        "text": "Leuser",
+        "lemma": "Leuser",
+        "pos": "PROPN",
+        "dep": "appos",
+        "head": "bercula"
+      },
+      {
+        "text": "dalam",
+        "lemma": "dalam",
+        "pos": "VERB",
+        "dep": "ROOT",
+        "head": "dalam"
+      },
+      {
+        "text": "kantong",
+        "lemma": "kantong",
+        "pos": "PROPN",
+        "dep": "compound",
+        "head": "populasi"
+      },
+      {
+        "text": "populasi",
+        "lemma": "populasi",
+        "pos": "PROPN",
+        "dep": "compound",
+        "head": "terisolasi"
+      }
+    ],
+    "transformer_raw_entities": [
+      {
+        "text": "dua",
+        "start": 14,
+        "end": 17,
+        "label": "CRD",
+        "score": 0.4563
+      },
+      {
+        "text": "Sumatra",
+        "start": 21,
+        "end": 28,
+        "label": "GPE",
+        "score": 0.9795
+      },
+      {
+        "text": "Taman Nasional Gunung Leuser",
+        "start": 47,
+        "end": 75,
+        "label": "LOC",
+        "score": 0.9901
+      },
+      {
+        "text": "sumatren",
+        "start": 129,
+        "end": 137,
+        "label": "ORG",
+        "score": 0.3977
+      }
+    ],
+    "merged_entities": [
+      {
+        "text": "Badak bercula dua",
+        "label": "TAXON",
+        "start_char": 0,
+        "end_char": 17,
+        "sent_idx": 0
+      },
+      {
+        "text": "Sumatra",
+        "label": "GPE",
+        "start_char": 21,
+        "end_char": 28,
+        "sent_idx": 0
+      },
+      {
+        "text": "Taman Nasional Gunung Leuser",
+        "label": "PROTECTED_AREA",
+        "start_char": 47,
+        "end_char": 75,
+        "sent_idx": 0
+      },
+      {
+        "text": "Dicerorhinus sumatrensis",
+        "label": "TAXON",
+        "start_char": 116,
+        "end_char": 140,
+        "sent_idx": 1
+      },
+      {
+        "text": "small population",
+        "label": "THREAT",
+        "start_char": 178,
+        "end_char": 194,
+        "sent_idx": 1
+      }
+    ]
+  },
+  {
+    "doc_id": "DOC_10",
+    "source_id": "S44",
+    "title": "Macan Kumbang dan Sapi Banteng di Pulau Jawa",
+    "text": "Macan tutul jawa yang juga dikenal sebagai macan kumbang hidup di TN Ujung Kulon dengan status Critically Endangered. Sementara itu, sapi banteng berstatus Endangered dan terancam oleh perburuan serta penyakit, namun dilindungi oleh UU No. 32 Tahun 2024.",
+    "sentences": [
+      "Macan tutul jawa yang juga dikenal sebagai macan kumbang hidup di TN Ujung Kulon dengan status Critically Endangered.",
+      "Sementara itu, sapi banteng berstatus Endangered dan terancam oleh perburuan serta penyakit, namun dilindungi oleh UU No. 32 Tahun 2024."
+    ],
+    "token_count": 43,
+    "sample_dependencies": [
+      {
+        "text": "Macan",
+        "lemma": "Macan",
+        "pos": "PROPN",
+        "dep": "compound",
+        "head": "yang"
+      },
+      {
+        "text": "tutul",
+        "lemma": "tutul",
+        "pos": "PROPN",
+        "dep": "compound",
+        "head": "yang"
+      },
+      {
+        "text": "jawa",
+        "lemma": "jawa",
+        "pos": "PROPN",
+        "dep": "compound",
+        "head": "yang"
+      },
+      {
+        "text": "yang",
+        "lemma": "yang",
+        "pos": "PROPN",
+        "dep": "compound",
+        "head": "juga"
+      },
+      {
+        "text": "juga",
+        "lemma": "juga",
+        "pos": "PROPN",
+        "dep": "ROOT",
+        "head": "juga"
+      },
+      {
+        "text": "dikenal",
+        "lemma": "dikenal",
+        "pos": "PROPN",
+        "dep": "compound",
+        "head": "macan"
+      },
+      {
+        "text": "sebagai",
+        "lemma": "sebagai",
+        "pos": "PROPN",
+        "dep": "compound",
+        "head": "macan"
+      },
+      {
+        "text": "macan",
+        "lemma": "macan",
+        "pos": "PROPN",
+        "dep": "compound",
+        "head": "status"
+      },
+      {
+        "text": "kumbang",
+        "lemma": "kumbang",
+        "pos": "PROPN",
+        "dep": "compound",
+        "head": "status"
+      },
+      {
+        "text": "hidup",
+        "lemma": "hidup",
+        "pos": "PROPN",
+        "dep": "nmod",
+        "head": "status"
+      },
+      {
+        "text": "di",
+        "lemma": "di",
+        "pos": "PROPN",
+        "dep": "compound",
+        "head": "status"
+      },
+      {
+        "text": "TN",
+        "lemma": "TN",
+        "pos": "PROPN",
+        "dep": "compound",
+        "head": "Kulon"
+      },
+      {
+        "text": "Ujung",
+        "lemma": "Ujung",
+        "pos": "PROPN",
+        "dep": "compound",
+        "head": "Kulon"
+      },
+      {
+        "text": "Kulon",
+        "lemma": "Kulon",
+        "pos": "PROPN",
+        "dep": "compound",
+        "head": "status"
+      },
+      {
+        "text": "dengan",
+        "lemma": "dengan",
+        "pos": "NOUN",
+        "dep": "compound",
+        "head": "status"
+      }
+    ],
+    "transformer_raw_entities": [
+      {
+        "text": "jawa",
+        "start": 12,
+        "end": 16,
+        "label": "WOA",
+        "score": 0.2695
+      },
+      {
+        "text": "TN Ujung Kulon",
+        "start": 66,
+        "end": 80,
+        "label": "LOC",
+        "score": 0.9792
+      },
+      {
+        "text": "sapi banteng",
+        "start": 133,
+        "end": 145,
+        "label": "PRD",
+        "score": 0.555
+      },
+      {
+        "text": "UU No. 32 Tahun 2024",
+        "start": 233,
+        "end": 253,
+        "label": "LAW",
+        "score": 0.9899
+      }
+    ],
+    "merged_entities": [
+      {
+        "text": "Macan tutul jawa",
+        "label": "TAXON",
+        "start_char": 0,
+        "end_char": 16,
+        "sent_idx": 0
+      },
+      {
+        "text": "macan kumbang",
+        "label": "TAXON",
+        "start_char": 43,
+        "end_char": 56,
+        "sent_idx": 0
+      },
+      {
+        "text": "TN Ujung Kulon",
+        "label": "PROTECTED_AREA",
+        "start_char": 66,
+        "end_char": 80,
+        "sent_idx": 0
+      },
+      {
+        "text": "Critically Endangered",
+        "label": "CONSERVATION_STATUS",
+        "start_char": 95,
+        "end_char": 116,
+        "sent_idx": 0
+      },
+      {
+        "text": "sapi banteng",
+        "label": "TAXON",
+        "start_char": 133,
+        "end_char": 145,
+        "sent_idx": 1
+      },
+      {
+        "text": "Endangered",
+        "label": "CONSERVATION_STATUS",
+        "start_char": 156,
+        "end_char": 166,
+        "sent_idx": 1
+      },
+      {
+        "text": "perburuan",
+        "label": "THREAT",
+        "start_char": 185,
+        "end_char": 194,
+        "sent_idx": 1
+      },
+      {
+        "text": "penyakit",
+        "label": "THREAT",
+        "start_char": 201,
+        "end_char": 209,
+        "sent_idx": 1
+      },
+      {
+        "text": "UU No. 32 Tahun 2024",
+        "label": "LEGAL_INSTRUMENT",
+        "start_char": 233,
+        "end_char": 253,
+        "sent_idx": 1
+      }
+    ]
+  },
+  {
+    "doc_id": "DOC_11",
+    "source_id": "S07",
+    "title": "Variasi Istilah Lintas Bahasa pada Sumatran Tiger dan Javan Rhino",
+    "text": "Upaya perlindungan Sumatran tiger dan Javan rhino memerlukan penegakan hukum yang tegas terhadap illegal wildlife trade. Kedua satwa tersebut terdaftar dalam CITES Appendix I dan dilindungi oleh UU No. 5 Tahun 1990.",
+    "sentences": [
+      "Upaya perlindungan Sumatran tiger dan Javan rhino memerlukan penegakan hukum yang tegas terhadap illegal wildlife trade.",
+      "Kedua satwa tersebut terdaftar dalam CITES Appendix I dan dilindungi oleh UU No. 5 Tahun 1990."
+    ],
+    "token_count": 35,
+    "sample_dependencies": [
+      {
+        "text": "Upaya",
+        "lemma": "Upaya",
+        "pos": "PROPN",
+        "dep": "nsubj",
+        "head": "perlindungan"
+      },
+      {
+        "text": "perlindungan",
+        "lemma": "perlindungan",
+        "pos": "NOUN",
+        "dep": "compound",
+        "head": "rhino"
+      },
+      {
+        "text": "Sumatran",
+        "lemma": "Sumatran",
+        "pos": "PROPN",
+        "dep": "compound",
+        "head": "tiger"
+      },
+      {
+        "text": "tiger",
+        "lemma": "tiger",
+        "pos": "NOUN",
+        "dep": "compound",
+        "head": "rhino"
+      },
+      {
+        "text": "dan",
+        "lemma": "dan",
+        "pos": "PROPN",
+        "dep": "compound",
+        "head": "Javan"
+      },
+      {
+        "text": "Javan",
+        "lemma": "Javan",
+        "pos": "PROPN",
+        "dep": "compound",
+        "head": "rhino"
+      },
+      {
+        "text": "rhino",
+        "lemma": "rhino",
+        "pos": "PROPN",
+        "dep": "ROOT",
+        "head": "rhino"
+      },
+      {
+        "text": "memerlukan",
+        "lemma": "memerlukan",
+        "pos": "PROPN",
+        "dep": "appos",
+        "head": "rhino"
+      },
+      {
+        "text": "penegakan",
+        "lemma": "penegakan",
+        "pos": "ADP",
+        "dep": "prep",
+        "head": "rhino"
+      },
+      {
+        "text": "hukum",
+        "lemma": "hukum",
+        "pos": "PROPN",
+        "dep": "compound",
+        "head": "tegas"
+      },
+      {
+        "text": "yang",
+        "lemma": "yang",
+        "pos": "PROPN",
+        "dep": "compound",
+        "head": "tegas"
+      },
+      {
+        "text": "tegas",
+        "lemma": "tegas",
+        "pos": "PROPN",
+        "dep": "compound",
+        "head": "terhadap"
+      },
+      {
+        "text": "terhadap",
+        "lemma": "terhadap",
+        "pos": "PROPN",
+        "dep": "nmod",
+        "head": "trade"
+      },
+      {
+        "text": "illegal",
+        "lemma": "illegal",
+        "pos": "ADJ",
+        "dep": "amod",
+        "head": "trade"
+      },
+      {
+        "text": "wildlife",
+        "lemma": "wildlife",
+        "pos": "NOUN",
+        "dep": "compound",
+        "head": "trade"
+      }
+    ],
+    "transformer_raw_entities": [
+      {
+        "text": "Sumatran tiger",
+        "start": 19,
+        "end": 33,
+        "label": "LOC",
+        "score": 0.5208
+      },
+      {
+        "text": "Javan rhin",
+        "start": 38,
+        "end": 48,
+        "label": "LOC",
+        "score": 0.5772
+      },
+      {
+        "text": "wildlife trade",
+        "start": 105,
+        "end": 119,
+        "label": "EVT",
+        "score": 0.2987
+      },
+      {
+        "text": "Kedua",
+        "start": 121,
+        "end": 126,
+        "label": "CRD",
+        "score": 0.7447
+      },
+      {
+        "text": "CITES Appendix I",
+        "start": 158,
+        "end": 174,
+        "label": "LAW",
+        "score": 0.6504
+      },
+      {
+        "text": "UU No. 5 Tahun 1990",
+        "start": 195,
+        "end": 214,
+        "label": "LAW",
+        "score": 0.9879
+      }
+    ],
+    "merged_entities": [
+      {
+        "text": "Sumatran tiger",
+        "label": "TAXON",
+        "start_char": 19,
+        "end_char": 33,
+        "sent_idx": 0
+      },
+      {
+        "text": "Javan rhino",
+        "label": "TAXON",
+        "start_char": 38,
+        "end_char": 49,
+        "sent_idx": 0
+      },
+      {
+        "text": "illegal wildlife trade",
+        "label": "THREAT",
+        "start_char": 97,
+        "end_char": 119,
+        "sent_idx": 0
+      },
+      {
+        "text": "CITES Appendix I",
+        "label": "CONSERVATION_STATUS",
+        "start_char": 158,
+        "end_char": 174,
+        "sent_idx": 1
+      },
+      {
+        "text": "UU No. 5 Tahun 1990",
+        "label": "LEGAL_INSTRUMENT",
+        "start_char": 195,
+        "end_char": 214,
+        "sent_idx": 1
+      }
+    ]
+  },
+  {
+    "doc_id": "DOC_12",
+    "source_id": "S23",
+    "title": "Uji Penolakan Entitas di Luar Ontologi",
+    "text": "Dalam laporan pemantauan lapangan di Papua, ditemukan catatan mengenai Cenderawasih Kuning yang berhabitat di Taman Nasional Lorentz. Namun, pengamatan lain juga mencatat keberadaan penyu sisik di KKP Raja Ampat.",
+    "sentences": [
+      "Dalam laporan pemantauan lapangan di Papua, ditemukan catatan mengenai Cenderawasih Kuning yang berhabitat di Taman Nasional Lorentz.",
+      "Namun, pengamatan lain juga mencatat keberadaan penyu sisik di KKP Raja Ampat."
+    ],
+    "token_count": 33,
+    "sample_dependencies": [
+      {
+        "text": "Dalam",
+        "lemma": "Dalam",
+        "pos": "PROPN",
+        "dep": "nsubj",
+        "head": "laporan"
+      },
+      {
+        "text": "laporan",
+        "lemma": "laporan",
+        "pos": "VERB",
+        "dep": "ROOT",
+        "head": "laporan"
+      },
+      {
+        "text": "pemantauan",
+        "lemma": "pemantauan",
+        "pos": "ADJ",
+        "dep": "amod",
+        "head": "lapangan"
+      },
+      {
+        "text": "lapangan",
+        "lemma": "lapangan",
+        "pos": "PROPN",
+        "dep": "compound",
+        "head": "Papua"
+      },
+      {
+        "text": "di",
+        "lemma": "di",
+        "pos": "PROPN",
+        "dep": "compound",
+        "head": "Papua"
+      },
+      {
+        "text": "Papua",
+        "lemma": "Papua",
+        "pos": "PROPN",
+        "dep": "dobj",
+        "head": "laporan"
+      },
+      {
+        "text": ",",
+        "lemma": ",",
+        "pos": "PUNCT",
+        "dep": "punct",
+        "head": "Papua"
+      },
+      {
+        "text": "ditemukan",
+        "lemma": "ditemukan",
+        "pos": "PROPN",
+        "dep": "compound",
+        "head": "mengenai"
+      },
+      {
+        "text": "catatan",
+        "lemma": "catatan",
+        "pos": "PROPN",
+        "dep": "compound",
+        "head": "mengenai"
+      },
+      {
+        "text": "mengenai",
+        "lemma": "mengenai",
+        "pos": "PROPN",
+        "dep": "compound",
+        "head": "yang"
+      },
+      {
+        "text": "Cenderawasih",
+        "lemma": "Cenderawasih",
+        "pos": "PROPN",
+        "dep": "compound",
+        "head": "Kuning"
+      },
+      {
+        "text": "Kuning",
+        "lemma": "Kuning",
+        "pos": "PROPN",
+        "dep": "compound",
+        "head": "yang"
+      },
+      {
+        "text": "yang",
+        "lemma": "yang",
+        "pos": "PROPN",
+        "dep": "appos",
+        "head": "Papua"
+      },
+      {
+        "text": "berhabitat",
+        "lemma": "berhabitat",
+        "pos": "PROPN",
+        "dep": "nmod",
+        "head": "Lorentz"
+      },
+      {
+        "text": "di",
+        "lemma": "di",
+        "pos": "X",
+        "dep": "compound",
+        "head": "Lorentz"
+      }
+    ],
+    "transformer_raw_entities": [
+      {
+        "text": "Papua",
+        "start": 37,
+        "end": 42,
+        "label": "GPE",
+        "score": 0.9964
+      },
+      {
+        "text": "Cenderawasih",
+        "start": 71,
+        "end": 83,
+        "label": "PRD",
+        "score": 0.3605
+      },
+      {
+        "text": "Taman Nasional Lorentz",
+        "start": 110,
+        "end": 132,
+        "label": "LOC",
+        "score": 0.9936
+      },
+      {
+        "text": "KKP Raja Ampat",
+        "start": 197,
+        "end": 211,
+        "label": "LOC",
+        "score": 0.964
+      }
+    ],
+    "merged_entities": [
+      {
+        "text": "Papua",
+        "label": "GPE",
+        "start_char": 37,
+        "end_char": 42,
+        "sent_idx": 0
+      },
+      {
+        "text": "Cenderawasih Kuning",
+        "label": "TAXON",
+        "start_char": 71,
+        "end_char": 90,
+        "sent_idx": 0
+      },
+      {
+        "text": "Taman Nasional Lorentz",
+        "label": "PROTECTED_AREA",
+        "start_char": 110,
+        "end_char": 132,
+        "sent_idx": 0
+      },
+      {
+        "text": "penyu sisik",
+        "label": "TAXON",
+        "start_char": 182,
+        "end_char": 193,
+        "sent_idx": 1
+      },
+      {
+        "text": "KKP Raja Ampat",
+        "label": "PROTECTED_AREA",
+        "start_char": 197,
+        "end_char": 211,
+        "sent_idx": 1
+      }
+    ]
+  }
+]

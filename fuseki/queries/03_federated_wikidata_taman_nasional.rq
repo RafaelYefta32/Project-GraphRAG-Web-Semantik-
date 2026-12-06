@@ -1,0 +1,35 @@
+# =============================================================================
+# 03. Federated Query (Fuseki Lokal + Wikidata):
+#     Koordinat GPS (P625), Luas (P2046), Tahun Berdiri (P571), & Foto (P18)
+#     untuk 5 Taman Nasional di Dataset Lokal
+# Catatan: VALUES di dalam SERVICE mengirim tepat 1 request ke Wikidata.
+# =============================================================================
+PREFIX ex:   <http://example.org/konservasi#>
+PREFIX owl:  <http://www.w3.org/2002/07/owl#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX wd:   <http://www.wikidata.org/entity/>
+PREFIX wdt:  <http://www.wikidata.org/prop/direct/>
+
+SELECT DISTINCT ?tamanNasional ?provinsi ?wdPark ?koordinat ?luas ?berdiri ?gambar
+WHERE {
+  SERVICE <https://query.wikidata.org/sparql> {
+    VALUES ?wdPark {
+      wd:Q4522     # TN Ujung Kulon
+      wd:Q4520     # TN Komodo
+      wd:Q1381311  # TN Bali Barat
+      wd:Q1335616  # TN Gunung Leuser
+      wd:Q1309771  # TN Bukit Barisan Selatan
+    }
+    OPTIONAL { ?wdPark wdt:P625 ?koordinat . }
+    OPTIONAL { ?wdPark wdt:P2046 ?luas . }
+    OPTIONAL { ?wdPark wdt:P571 ?berdiri . }
+    OPTIONAL { ?wdPark wdt:P18 ?gambar . }
+  }
+
+  ?pa a ex:NationalPark ;
+      owl:sameAs ?wdPark ;
+      ex:areaNameId ?tamanNasional ;
+      ex:locatedInProvince/rdfs:label ?provinsi .
+  FILTER(LANG(?provinsi) = "id")
+}
+ORDER BY ?tamanNasional

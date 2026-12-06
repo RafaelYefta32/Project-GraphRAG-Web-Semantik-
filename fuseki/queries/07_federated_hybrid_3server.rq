@@ -1,0 +1,66 @@
+# =============================================================================
+# 07. Federated Query Hybrid 3-Server (Fuseki Lokal + Wikidata + DBpedia):
+#     - Memakai variabel kunci terpisah (?wdKey, ?dbrKey) di dalam subquery
+#       SERVICE SILENT agar bebas error "Incompatible bindings" di Fuseki 2.4.1
+#       sekaligus mengirim tepat 1 HTTP request ke Wikidata & 1 ke DBpedia.
+#     - Jika salah satu server eksternal timeout/rate-limit, data dari server
+#       lain & Fuseki lokal tetap tampil.
+# =============================================================================
+PREFIX ex:   <http://example.org/konservasi#>
+PREFIX owl:  <http://www.w3.org/2002/07/owl#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX wd:   <http://www.wikidata.org/entity/>
+PREFIX wdt:  <http://www.wikidata.org/prop/direct/>
+PREFIX dbr:  <http://dbpedia.org/resource/>
+PREFIX dbo:  <http://dbpedia.org/ontology/>
+
+SELECT DISTINCT
+  ?namaLokal
+  ?statusLokal
+  ?kawasanLokal
+  ?iucnWikidata
+  ?gambarWikidata
+  (IF(BOUND(?absDbpedia), SUBSTR(?absDbpedia, 1, 200), "") AS ?ringkasanDbpedia)
+WHERE {
+  {
+    SELECT ?wdKey ?iucnWikidata ?gambarWikidata WHERE {
+      SERVICE SILENT <https://query.wikidata.org/sparql> {
+        VALUES ?wdKey { wd:Q191129 wd:Q170311 wd:Q4504 }
+        OPTIONAL { ?wdKey wdt:P18 ?gambarWikidata . }
+        OPTIONAL {
+          ?wdKey wdt:P141 ?iucnNode .
+          ?iucnNode rdfs:label ?iucnWikidata .
+          FILTER(LANG(?iucnWikidata) = "en")
+        }
+      }
+    }
+  }
+
+  {
+    SELECT ?dbrKey ?absDbpedia WHERE {
+      SERVICE SILENT <https://dbpedia.org/sparql> {
+        VALUES ?dbrKey { dbr:Sumatran_tiger dbr:Javan_rhinoceros dbr:Komodo_dragon }
+        OPTIONAL {
+          ?dbrKey dbo:abstract ?absDbpedia .
+          FILTER(LANG(?absDbpedia) = "en")
+        }
+      }
+    }
+  }
+
+  VALUES ?sp {
+    ex:Panthera_tigris_sumatrae
+    ex:Rhinoceros_sondaicus
+    ex:Varanus_komodoensis
+  }
+  ?sp ex:commonNameId ?namaLokal ;
+      ex:hasCurrentIUCNStatus/ex:iucnCode ?statusLokal ;
+      owl:sameAs ?wdEntity ;
+      owl:sameAs ?dbrEntity .
+  FILTER(STRSTARTS(STR(?wdEntity),  "http://www.wikidata.org/entity/"))
+  FILTER(STRSTARTS(STR(?dbrEntity), "http://dbpedia.org/resource/"))
+  FILTER(!BOUND(?wdKey)  || ?wdKey  = ?wdEntity)
+  FILTER(!BOUND(?dbrKey) || ?dbrKey = ?dbrEntity)
+  OPTIONAL { ?sp (ex:occursIn|ex:soleWildPopulationIn)/ex:areaNameId ?kawasanLokal . }
+}
+ORDER BY ?namaLokal

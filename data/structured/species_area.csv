@@ -1,0 +1,12 @@
+taksa,kawasan,relasi,source_id,verifikasi
+Rhinoceros_sondaicus,TN_Ujung_Kulon,soleWildPopulationIn,S06,V
+Panthera_pardus_melas,TN_Ujung_Kulon,occursIn,S08,V
+Bos_javanicus,TN_Ujung_Kulon,occursIn,S08,V
+Varanus_komodoensis,TN_Komodo,occursIn,S11,V
+Leucopsar_rothschildi,TN_Bali_Barat,occursIn,S15,V
+Elephas_maximus_sumatranus,TN_Bukit_Barisan_Selatan,occursIn,S29,V
+Pongo_abelii,TN_Gunung_Leuser,occursIn,S43,V
+Rhincodon_typus,KKP_Raja_Ampat,occursIn,S22,V
+Rhincodon_typus,KKP_Kaimana,occursIn,S22,V
+Chelonia_mydas,KKP_Raja_Ampat,occursIn,S20,V
+Eretmochelys_imbricata,KKP_Raja_Ampat,occursIn,S20,K

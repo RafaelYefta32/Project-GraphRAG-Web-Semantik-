@@ -1,0 +1,9 @@
+spacy>=3.8,<3.9
+transformers>=4.45
+sentence-transformers>=3.0
+torch>=2.2
+rdflib>=7.0
+owlrl>=7.0
+pandas>=2.2
+scikit-learn>=1.5
+numpy>=1.26,<2.0

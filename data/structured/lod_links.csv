@@ -1,0 +1,95 @@
+local_id,entity_category,rdf_type,label_id,link_predicate,wikidata_qid,wikidata_label_en,dbpedia_resource,verification_status,notes
+Panthera_tigris_sumatrae,Species/Subspecies,ex:Subspecies,Harimau Sumatera,owl:sameAs,Q191129,Sumatran tiger,Sumatran_tiger,verified,Exact P225 taxon match (Panthera tigris sumatrae)
+Pongo_abelii,Species/Subspecies,ex:MammalSpecies,Orangutan Sumatera,owl:sameAs,Q543424,Sumatran orangutan,Sumatran_orangutan,verified,Exact P225 taxon match (Pongo abelii)
+Pongo_pygmaeus,Species/Subspecies,ex:MammalSpecies,Orangutan Kalimantan,owl:sameAs,Q599672,Bornean orangutan,Bornean_orangutan,verified,Exact P225 taxon match (Pongo pygmaeus)
+Pongo_tapanuliensis,Species/Subspecies,ex:MammalSpecies,Orangutan Tapanuli,owl:sameAs,Q42564025,Tapanuli orangutan,Tapanuli_orangutan,verified,Exact P225 taxon match (Pongo tapanuliensis)
+Rhinoceros_sondaicus,Species/Subspecies,ex:MammalSpecies,Badak Jawa,owl:sameAs,Q170311,Javan rhinoceros,Javan_rhinoceros,verified,Exact P225 taxon match (Rhinoceros sondaicus)
+Dicerorhinus_sumatrensis,Species/Subspecies,ex:MammalSpecies,Badak Sumatera,owl:sameAs,Q29220,Sumatran rhinoceros,Sumatran_rhinoceros,verified,Exact P225 taxon match (Dicerorhinus sumatrensis)
+Elephas_maximus_sumatranus,Species/Subspecies,ex:Subspecies,Gajah Sumatera,owl:sameAs,Q1926485,Sumatran elephant,Sumatran_elephant,verified,Exact P225 taxon match (Elephas maximus sumatranus)
+Panthera_pardus_melas,Species/Subspecies,ex:Subspecies,Macan Tutul Jawa,owl:sameAs,Q841950,Javan leopard,Javan_leopard,verified,Exact P225 taxon match (Panthera pardus melas)
+Leucopsar_rothschildi,Species/Subspecies,ex:BirdSpecies,Jalak Bali,owl:sameAs,Q756868,Bali myna,Bali_myna,verified,Exact P225 match; dbr:Bali_starling me-redirect ke dbr:Bali_myna (kanonik)
+Varanus_komodoensis,Species/Subspecies,ex:ReptileSpecies,Komodo,owl:sameAs,Q4504,Komodo dragon,Komodo_dragon,verified,Exact P225 taxon match (Varanus komodoensis)
+Eretmochelys_imbricata,Species/Subspecies,ex:ReptileSpecies,Penyu Sisik,owl:sameAs,Q203538,Hawksbill sea turtle,Hawksbill_sea_turtle,verified,Exact P225 taxon match (Eretmochelys imbricata)
+Chelonia_mydas,Species/Subspecies,ex:ReptileSpecies,Penyu Hijau,owl:sameAs,Q199458,Green sea turtle,Green_sea_turtle,verified,Exact P225 taxon match (Chelonia mydas)
+Rhincodon_typus,Species/Subspecies,ex:FishSpecies,Hiu Paus,owl:sameAs,Q80378,Whale shark,Whale_shark,verified,Exact P225 taxon match (Rhincodon typus)
+Bos_javanicus,Species/Subspecies,ex:MammalSpecies,Banteng,owl:sameAs,Q183035,Banteng,Banteng,verified,Exact P225 taxon match (Bos javanicus)
+Panthera_tigris,Species/Subspecies,ex:MammalSpecies,Panthera tigris,owl:sameAs,Q19939,Tiger,Tiger,verified,Spesies induk Harimau Sumatera; exact P225 match
+Elephas_maximus,Species/Subspecies,ex:MammalSpecies,Elephas maximus,owl:sameAs,Q133006,Asian elephant,Asian_elephant,verified,Spesies induk Gajah Sumatera; exact P225 match
+Panthera_pardus,Species/Subspecies,ex:MammalSpecies,Panthera pardus,owl:sameAs,Q34706,Leopard,Leopard,verified,Spesies induk Macan Tutul Jawa; exact P225 match
+Mammalia,HigherTaxon,ex:TaxonomicClass,Mammalia,owl:sameAs,Q7377,Mammal,Mammal,verified,Exact P225 match (Class Mammalia)
+Aves,HigherTaxon,ex:TaxonomicClass,Aves,owl:sameAs,Q5113,Bird,Bird,verified,Exact P225 match (Class Aves)
+Reptilia,HigherTaxon,ex:TaxonomicClass,Reptilia,owl:sameAs,Q10811,Reptile,Reptile,verified,Exact P225 match (Class Reptilia)
+Chondrichthyes,HigherTaxon,ex:TaxonomicClass,Chondrichthyes,owl:sameAs,Q25371,Chondrichthyes,Chondrichthyes,verified,Exact P225 match (Class Chondrichthyes)
+Carnivora,HigherTaxon,ex:TaxonomicOrder,Carnivora,owl:sameAs,Q25306,Carnivora,Carnivora,verified,Exact P225 match (Order Carnivora)
+Primates,HigherTaxon,ex:TaxonomicOrder,Primates,owl:sameAs,Q7380,Primate,Primate,verified,Exact P225 match (Order Primates)
+Perissodactyla,HigherTaxon,ex:TaxonomicOrder,Perissodactyla,owl:sameAs,Q25374,Perissodactyla,Perissodactyla,verified,Exact P225 match; di DBpedia juga memiliki redirect ke Odd-toed_ungulate
+Proboscidea,HigherTaxon,ex:TaxonomicOrder,Proboscidea,owl:sameAs,Q26308,Proboscidea,Proboscidea,verified,Exact P225 match (Order Proboscidea)
+Passeriformes,HigherTaxon,ex:TaxonomicOrder,Passeriformes,owl:sameAs,Q25341,Passerine,Passerine,verified,Exact P225 match (Order Passeriformes)
+Squamata,HigherTaxon,ex:TaxonomicOrder,Squamata,owl:sameAs,Q122422,Squamata,Squamata,verified,Exact P225 match (Order Squamata)
+Testudines,HigherTaxon,ex:TaxonomicOrder,Testudines,owl:sameAs,Q223044,Turtle,Turtle,verified,Exact P225 match (Order Testudines)
+Orectolobiformes,HigherTaxon,ex:TaxonomicOrder,Orectolobiformes,owl:sameAs,Q260031,Carpet shark,Carpet_shark,verified,Exact P225 match (Order Orectolobiformes)
+Artiodactyla,HigherTaxon,ex:TaxonomicOrder,Artiodactyla,owl:sameAs,Q25329,Artiodactyla,Artiodactyla,verified,Exact P225 match (Order Artiodactyla)
+Felidae,HigherTaxon,ex:TaxonomicFamily,Felidae,owl:sameAs,Q25265,Felidae,Felidae,verified,Exact P225 match (Family Felidae)
+Hominidae,HigherTaxon,ex:TaxonomicFamily,Hominidae,owl:sameAs,Q635162,Hominidae,Hominidae,verified,Exact P225 match (Family Hominidae)
+Rhinocerotidae,HigherTaxon,ex:TaxonomicFamily,Rhinocerotidae,owl:sameAs,Q34718,Rhinoceros,Rhinoceros,verified,Exact P225 match (Family Rhinocerotidae)
+Elephantidae,HigherTaxon,ex:TaxonomicFamily,Elephantidae,owl:sameAs,Q2372824,Elephantidae,Elephantidae,verified,Exact P225 match (Family Elephantidae)
+Sturnidae,HigherTaxon,ex:TaxonomicFamily,Sturnidae,owl:sameAs,Q185237,Starling,Starling,verified,Exact P225 match (Family Sturnidae)
+Varanidae,HigherTaxon,ex:TaxonomicFamily,Varanidae,owl:sameAs,Q3082684,Varanidae,Varanidae,verified,Exact P225 match (Family Varanidae; dipisah dari genus Varanus Q81228)
+Cheloniidae,HigherTaxon,ex:TaxonomicFamily,Cheloniidae,owl:sameAs,Q30143,Cheloniidae,Cheloniidae,verified,Exact P225 match (Family Cheloniidae)
+Rhincodontidae,HigherTaxon,ex:TaxonomicFamily,Rhincodontidae,owl:sameAs,Q2803916,Rhincodontidae,,verified,Exact P225 Wikidata; dbr dikosongkan karena me-redirect ke dbr:Whale_shark (hindari kolisi)
+Bovidae,HigherTaxon,ex:TaxonomicFamily,Bovidae,owl:sameAs,Q25497,Bovidae,Bovidae,verified,Exact P225 match (Family Bovidae)
+Panthera,HigherTaxon,ex:TaxonomicGenus,Panthera,owl:sameAs,Q127960,Panthera,Panthera,verified,Exact P225 match (Genus Panthera)
+Pongo,HigherTaxon,ex:TaxonomicGenus,Pongo,owl:sameAs,Q41050,Orangutan,Orangutan,verified,Exact P225 match (Genus Pongo)
+Rhinoceros,HigherTaxon,ex:TaxonomicGenus,Rhinoceros,owl:sameAs,Q134657,Rhinoceros,Rhinoceros_(genus),verified,Exact P225 match (Genus Rhinoceros; dipisah dari famili dbr:Rhinoceros)
+Dicerorhinus,HigherTaxon,ex:TaxonomicGenus,Dicerorhinus,owl:sameAs,Q534913,Dicerorhinus,Dicerorhinus,verified,Exact P225 match (Genus Dicerorhinus)
+Elephas,HigherTaxon,ex:TaxonomicGenus,Elephas,owl:sameAs,Q310746,Elephas,Elephas,verified,Exact P225 match (Genus Elephas)
+Leucopsar,HigherTaxon,ex:TaxonomicGenus,Leucopsar,owl:sameAs,Q10785968,Leucopsar,,verified,Exact P225 Wikidata (genus monotipik; tanpa artikel terpisah di enwiki/DBpedia)
+Varanus,HigherTaxon,ex:TaxonomicGenus,Varanus,owl:sameAs,Q81228,Varanus,Monitor_lizard,verified,Exact P225 match (Genus Varanus)
+Eretmochelys,HigherTaxon,ex:TaxonomicGenus,Eretmochelys,owl:sameAs,Q14566111,Eretmochelys,,verified,Exact P225 Wikidata (genus monotipik; tanpa artikel terpisah di enwiki/DBpedia)
+Chelonia,HigherTaxon,ex:TaxonomicGenus,Chelonia,owl:sameAs,Q14566112,Chelonia,,verified,Exact P225 Wikidata (genus monotipik; tanpa artikel terpisah di enwiki/DBpedia)
+Rhincodon,HigherTaxon,ex:TaxonomicGenus,Rhincodon,owl:sameAs,Q17284129,Rhincodon,,verified,Exact P225 Wikidata (genus monotipik; dbr me-redirect ke dbr:Whale_shark)
+Bos,HigherTaxon,ex:TaxonomicGenus,Bos,owl:sameAs,Q237993,Bos,Bos,verified,Exact P225 match (Genus Bos)
+TN_Ujung_Kulon,ProtectedArea,ex:NationalPark,Taman Nasional Ujung Kulon,owl:sameAs,Q4522,Ujung Kulon National Park,Ujung_Kulon_National_Park,verified,Taman nasional di Banten; memiliki koordinat P625 & citra P18 di Wikidata
+TN_Komodo,ProtectedArea,ex:NationalPark,Taman Nasional Komodo,owl:sameAs,Q4520,Komodo National Park,Komodo_National_Park,verified,Taman nasional di NTT; memiliki koordinat P625 & citra P18 di Wikidata
+TN_Bali_Barat,ProtectedArea,ex:NationalPark,Taman Nasional Bali Barat,owl:sameAs,Q1381311,West Bali National Park,West_Bali_National_Park,verified,Taman nasional di Bali; memiliki koordinat P625 & citra P18 di Wikidata
+TN_Gunung_Leuser,ProtectedArea,ex:NationalPark,Taman Nasional Gunung Leuser,owl:sameAs,Q1335616,Gunung Leuser National Park,Gunung_Leuser_National_Park,verified,Taman nasional di Aceh/Sumut; di DBpedia juga terkait redirect Mount_Leuser_National_Park
+TN_Bukit_Barisan_Selatan,ProtectedArea,ex:NationalPark,Taman Nasional Bukit Barisan Selatan,owl:sameAs,Q1309771,Bukit Barisan Selatan National Park,Bukit_Barisan_Selatan_National_Park,verified,Taman nasional di Lampung/Sumatera; memiliki koordinat P625 di Wikidata
+KKP_Raja_Ampat,ProtectedArea,ex:MarineProtectedArea,Kawasan Konservasi Perairan Kepulauan Raja Ampat,rdfs:seeAlso,Q15088317,Raja Ampat Islands,Raja_Ampat_Islands,verified,Belum ada Q-ID khusus KKP; ditautkan dengan rdfs:seeAlso ke kepulauan terkait (bukan owl:sameAs agar identitas presisi)
+KKP_Kaimana,ProtectedArea,ex:MarineProtectedArea,Kawasan Konservasi Perairan Kaimana,rdfs:seeAlso,Q26739,Kaimana Regency,Kaimana_Regency,verified,Belum ada Q-ID khusus KKP; ditautkan dengan rdfs:seeAlso ke wilayah kabupaten terkait (bukan owl:sameAs agar identitas presisi)
+Province_Aceh,Province,ex:Province,Aceh,owl:sameAs,Q1823,Aceh,Aceh,verified,Provinsi di Indonesia
+Province_Bali,Province,ex:Province,Bali,owl:sameAs,Q3125978,Bali,Bali,verified,Provinsi Bali (Q3125978 berbeda dari pulau Bali Q4648)
+Province_Banten,Province,ex:Province,Banten,owl:sameAs,Q3540,Banten,Banten,verified,Provinsi di Indonesia
+Province_Lampung,Province,ex:Province,Lampung,owl:sameAs,Q2110,Lampung,Lampung,verified,Provinsi di Indonesia
+Province_Nusa_Tenggara_Timur,Province,ex:Province,Nusa Tenggara Timur,owl:sameAs,Q5061,East Nusa Tenggara,East_Nusa_Tenggara,verified,Provinsi di Indonesia
+Province_Papua_Barat,Province,ex:Province,Papua Barat,owl:sameAs,Q5096,West Papua,West_Papua_(province),verified,Provinsi di Indonesia
+Province_Papua_Barat_Daya,Province,ex:Province,Papua Barat Daya,owl:sameAs,Q115253263,Southwest Papua,Southwest_Papua,verified,Provinsi di Indonesia (dimekarkan 2022)
+Realm_Marine,EcosystemRealm,ex:EcosystemRealm,Ekosistem Laut (Marine),owl:sameAs,Q3304561,marine ecosystem,Marine_ecosystem,verified,Ranah ekosistem perairan laut (terkait SDG 14)
+Realm_Terrestrial,EcosystemRealm,ex:EcosystemRealm,Ekosistem Darat (Terrestrial),owl:sameAs,Q3718755,terrestrial ecosystem,Terrestrial_ecosystem,verified,Ranah ekosistem daratan (terkait SDG 15)
+Threat_Poaching,Threat,ex:Poaching,Perburuan liar,owl:sameAs,Q34577,poaching,Poaching,verified,Konsep perburuan liar ilegal
+Threat_IllegalTrade,Threat,ex:IllegalWildlifeTrade,Perdagangan satwa liar ilegal,owl:sameAs,Q8001464,wildlife smuggling,Wildlife_smuggling,verified,Konsep perdagangan/penyelundupan satwa liar ilegal
+Threat_HabitatLoss,Threat,ex:HabitatLoss,Kehilangan dan fragmentasi habitat,owl:sameAs,Q552431,habitat destruction,Habitat_destruction,verified,Konsep kerusakan dan kehilangan habitat
+Threat_Overfishing,Threat,ex:Overfishing,Penangkapan berlebih dan interaksi perikanan,owl:sameAs,Q331828,overfishing,Overfishing,verified,Konsep penangkapan ikan berlebih
+Threat_MarinePollution,Threat,ex:MarinePollution,Pencemaran laut dan sampah plastik,owl:sameAs,Q1058325,marine pollution,Marine_pollution,verified,Konsep pencemaran perairan laut
+Threat_Infrastructure,Threat,ex:InfrastructureDevelopment,Pembangunan infrastruktur di habitat,owl:sameAs,Q121359,infrastructure,Infrastructure,verified,Konsep infrastruktur fisik terkait tekanan habitat
+Threat_Disease,Threat,ex:Disease,Penyakit (mis. septicemia epizootica pada kerbau),owl:sameAs,Q2570736,wildlife disease,Wildlife_disease,verified,Konsep penyakit pada satwa liar sesuai kelas ex:Disease
+Threat_Climate,Threat,ex:ClimateChangeImpact,Perubahan iklim dan kenaikan muka laut,owl:sameAs,Q125928,climate change,Climate_change,verified,Konsep perubahan iklim global
+Threat_SmallPop,Threat,ex:SmallPopulationEffect,"Populasi kecil, inbreeding, rentang sempit",owl:sameAs,Q7543566,small population size,Small_population_size,verified,Konsep efek demografis & genetik populasi kecil
+CITES,LegalInstrument,ex:InternationalConvention,Konvensi Perdagangan Internasional Spesies Flora dan Fauna Liar yang Terancam Punah (CITES),owl:sameAs,Q191836,CITES,CITES,verified,Konvensi multilateral perdagangan satwa terancam punah (1973)
+UU_5_1990,LegalInstrument,ex:NationalLaw,UU No. 5 Tahun 1990 tentang Konservasi Sumber Daya Alam Hayati dan Ekosistemnya,owl:sameAs,Q33113030,Law of the Republic of Indonesia Number 5 of 1990,,verified,Entri Wikidata resmi UU No. 5 Tahun 1990 (belum ada artikel enwiki/DBpedia)
+UU_32_2024,LegalInstrument,ex:NationalLaw,UU No. 32 Tahun 2024 tentang Perubahan atas UU No. 5 Tahun 1990,owl:sameAs,Q130294033,Law of the Republic of Indonesia Number 32 of 2024,,verified,Entri Wikidata resmi UU No. 32 Tahun 2024 (belum ada artikel enwiki/DBpedia)
+PP_7_1999,LegalInstrument,ex:GovernmentRegulation,PP No. 7 Tahun 1999 tentang Pengawetan Jenis Tumbuhan dan Satwa,owl:sameAs,Q129569233,Indonesian Government Regulation Number 7 of 1999,,verified,Entri Wikidata resmi PP No. 7 Tahun 1999 (belum ada artikel enwiki/DBpedia)
+Permen_LHK_P20_2018,LegalInstrument,ex:MinisterialRegulation,Permen LHK No. P.20/MENLHK/SETJEN/KUM.1/6/2018 tentang Jenis Tumbuhan dan Satwa yang Dilindungi,NONE,,,,unmapped,Belum memiliki entri di Wikidata maupun DBpedia
+Permen_LHK_P92_2018,LegalInstrument,ex:MinisterialRegulation,Permen LHK No. P.92/MENLHK/KUM.1/8/2018 (perubahan P.20/2018),NONE,,,,unmapped,Belum memiliki entri di Wikidata maupun DBpedia
+Permen_LHK_P106_2018,LegalInstrument,ex:MinisterialRegulation,Permen LHK No. P.106/MENLHK/SETJEN/KUM.1/12/2018 tentang Jenis Tumbuhan dan Satwa yang Dilindungi,NONE,,,,unmapped,Belum memiliki entri di Wikidata maupun DBpedia
+Kepmen_KP_18_2013,LegalInstrument,ex:MinisterialRegulation,Kepmen KP No. 18/KEPMEN-KP/2013 tentang Penetapan Status Perlindungan Penuh Ikan Hiu Paus,NONE,,,,unmapped,Belum memiliki entri di Wikidata maupun DBpedia
+IUCN_CR,ConservationStatus,ex:ThreatenedCategory,Kritis (Critically Endangered),owl:sameAs,Q219127,critically endangered,Critically_Endangered,verified,Target resmi wdt:P141 Wikidata; dbr:Critically_Endangered adalah URI kanonik DBpedia
+IUCN_EN,ConservationStatus,ex:ThreatenedCategory,Genting / Terancam Punah (Endangered),owl:sameAs,Q96377276,endangered,Endangered_species_(IUCN_status),verified,Target resmi wdt:P141 Wikidata (berbeda dari konsep umum Q11394)
+IUCN_VU,ConservationStatus,ex:ThreatenedCategory,Rentan (Vulnerable),owl:sameAs,Q278113,vulnerable,Vulnerable_species,verified,Target resmi wdt:P141 Wikidata
+IUCN_NT,ConservationStatus,ex:NonThreatenedCategory,Hampir Terancam (Near Threatened),owl:sameAs,Q719675,near threatened,Near-threatened_species,verified,Target resmi wdt:P141 Wikidata
+IUCN_LC,ConservationStatus,ex:NonThreatenedCategory,Risiko Rendah (Least Concern),owl:sameAs,Q211005,least concern,Least-concern_species,verified,Target resmi wdt:P141 Wikidata
+CITES_Appendix_I,ConservationStatus,ex:CITESAppendix,Apendiks I CITES,owl:sameAs,Q2851528,Appendix I of CITES,List_of_species_protected_by_CITES_Appendix_I,verified,Nilai resmi properti wdt:P7603 (CITES Appendix) di Wikidata
+CITES_Appendix_II,ConservationStatus,ex:CITESAppendix,Apendiks II CITES,owl:sameAs,Q2851527,Appendix II of CITES,List_of_species_protected_by_CITES_Appendix_II,verified,Nilai resmi properti wdt:P7603 (CITES Appendix) di Wikidata
+CITES_Appendix_III,ConservationStatus,ex:CITESAppendix,Apendiks III CITES,owl:sameAs,Q2851523,Appendix III of CITES,List_of_species_protected_by_CITES_Appendix_III,verified,Nilai resmi properti wdt:P7603 (CITES Appendix) di Wikidata
+Org_IUCN,Organization,ex:ConservationOrganization,IUCN,owl:sameAs,Q48268,International Union for Conservation of Nature,International_Union_for_Conservation_of_Nature,verified,Lembaga penilai Daftar Merah IUCN
+SDG14,SDGGoal,ex:SDGGoal,SDG 14: Ekosistem Laut,owl:sameAs,Q53581239,Sustainable Development Goal 14,Sustainable_Development_Goal_14,verified,Target SDGs PBB: Life Below Water
+SDG15,SDGGoal,ex:SDGGoal,SDG 15: Ekosistem Darat,owl:sameAs,Q53581245,Sustainable Development Goal 15,Sustainable_Development_Goal_15,verified,Target SDGs PBB: Life on Land

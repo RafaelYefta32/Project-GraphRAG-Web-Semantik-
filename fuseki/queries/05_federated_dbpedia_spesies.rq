@@ -1,0 +1,31 @@
+# =============================================================================
+# 05. Federated Query (Fuseki Lokal + DBpedia):
+#     Penarikan Abstrak Deskripsi (dbo:abstract) & Thumbnail (dbo:thumbnail)
+#     untuk Satwa Terancam Punah
+# Catatan: VALUES di dalam SERVICE mengirim tepat 1 request terikat ke DBpedia.
+# =============================================================================
+PREFIX ex:  <http://example.org/konservasi#>
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+PREFIX dbr: <http://dbpedia.org/resource/>
+PREFIX dbo: <http://dbpedia.org/ontology/>
+
+SELECT DISTINCT ?namaLokal ?namaIlmiah ?statusLokal ?dbrEntity ?thumbnail (SUBSTR(?abstrakFull, 1, 280) AS ?ringkasanEn)
+WHERE {
+  SERVICE <https://dbpedia.org/sparql> {
+    VALUES ?dbrEntity {
+      dbr:Sumatran_tiger
+      dbr:Komodo_dragon
+      dbr:Bali_myna
+      dbr:Whale_shark
+    }
+    ?dbrEntity dbo:abstract ?abstrakFull .
+    FILTER(LANG(?abstrakFull) = "en")
+    OPTIONAL { ?dbrEntity dbo:thumbnail ?thumbnail . }
+  }
+
+  ?sp owl:sameAs ?dbrEntity ;
+      ex:commonNameId ?namaLokal ;
+      ex:scientificName ?namaIlmiah ;
+      ex:hasCurrentIUCNStatus/ex:iucnCode ?statusLokal .
+}
+ORDER BY ?namaLokal

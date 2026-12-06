@@ -1,0 +1,18 @@
+# =============================================================================
+# 01. Verifikasi Dataset Lokal (14 Satwa Target + Tautan owl:sameAs)
+# Endpoint: http://localhost:3030/konservasi/sparql
+# =============================================================================
+PREFIX ex:  <http://example.org/konservasi#>
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+
+SELECT DISTINCT ?namaIndonesia ?namaIlmiah ?statusLokal ?wdEntity ?dbrEntity
+WHERE {
+  ?sp ex:commonNameId ?namaIndonesia ;
+      ex:scientificName ?namaIlmiah ;
+      ex:hasCurrentIUCNStatus/ex:iucnCode ?statusLokal ;
+      owl:sameAs ?wdEntity ;
+      owl:sameAs ?dbrEntity .
+  FILTER(STRSTARTS(STR(?wdEntity),  "http://www.wikidata.org/entity/"))
+  FILTER(STRSTARTS(STR(?dbrEntity), "http://dbpedia.org/resource/"))
+}
+ORDER BY ?namaIndonesia

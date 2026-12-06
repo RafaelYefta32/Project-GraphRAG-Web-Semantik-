@@ -1,0 +1,41 @@
+{
+  "total_catalog_rows": 94,
+  "entities_linked_sameAs": 88,
+  "entities_linked_seeAlso": 2,
+  "entities_unmapped": 4,
+  "sameAs_triples_total": 168,
+  "sameAs_wikidata_triples": 88,
+  "sameAs_dbpedia_triples": 80,
+  "seeAlso_triples_total": 4,
+  "seeAlso_wikidata_triples": 2,
+  "seeAlso_dbpedia_triples": 2,
+  "total_lod_triples": 172,
+  "sameAs_by_category": {
+    "ConservationStatus": 8,
+    "EcosystemRealm": 2,
+    "HigherTaxon": 33,
+    "LegalInstrument": 4,
+    "Organization": 1,
+    "ProtectedArea": 5,
+    "Province": 7,
+    "SDGGoal": 2,
+    "Species/Subspecies": 17,
+    "Threat": 9
+  },
+  "validation_stats": {
+    "tbox_triples": 944,
+    "abox_triples": 2830,
+    "classes": 61,
+    "object_properties": 45,
+    "datatype_properties": 26,
+    "subproperty_axioms": 34,
+    "individuals": 272,
+    "search_terms_triples": 281,
+    "functional_violations": 0,
+    "stage4_leakage": 0,
+    "sameas_triples": 168,
+    "sameas_individuals": 88,
+    "sameas_collisions": 0,
+    "seealso_lod_triples": 4
+  }
+}

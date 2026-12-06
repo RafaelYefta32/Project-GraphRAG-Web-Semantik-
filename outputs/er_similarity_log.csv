@@ -1,0 +1,86 @@
+doc_id,mention,ner_label,status,resolved_uri,cosine_score,closest_search_term,closest_candidate_uri
+DOC_01,Badak bercula satu,TAXON,RESOLVED,ex:Rhinoceros_sondaicus,1.0,badak bercula satu,ex:Rhinoceros_sondaicus
+DOC_01,Critically Endangered,CONSERVATION_STATUS,RESOLVED,ex:IUCN_CR,1.0,critically endangered,ex:IUCN_CR
+DOC_01,perburuan liar,THREAT,RESOLVED,ex:Threat_Poaching,1.0,perburuan liar,ex:Threat_Poaching
+DOC_01,penyakit,THREAT,RESOLVED,ex:Threat_Disease,1.0,penyakit,ex:Threat_Disease
+DOC_01,Rhinoceros sondaicus,TAXON,RESOLVED,ex:Rhinoceros_sondaicus,1.0,Rhinoceros sondaicus,ex:Rhinoceros_sondaicus
+DOC_01,TN Ujung Kulon,PROTECTED_AREA,RESOLVED,ex:TN_Ujung_Kulon,1.0,tn ujung kulon,ex:TN_Ujung_Kulon
+DOC_01,UU No. 5 Tahun 1990,LEGAL_INSTRUMENT,RESOLVED,ex:UU_5_1990,1.0,uu no. 5 tahun 1990,ex:UU_5_1990
+DOC_01,Permen LHK P.106/2018,LEGAL_INSTRUMENT,RESOLVED,ex:Permen_LHK_P106_2018,1.0,permen lhk p.106/2018,ex:Permen_LHK_P106_2018
+DOC_02,Macan loreng sumatera,TAXON,RESOLVED,ex:Panthera_tigris_sumatrae,1.0,macan loreng sumatera,ex:Panthera_tigris_sumatrae
+DOC_02,alih fungsi lahan,THREAT,RESOLVED,ex:Threat_HabitatLoss,1.0,alih fungsi lahan,ex:Threat_HabitatLoss
+DOC_02,perburuan liar,THREAT,RESOLVED,ex:Threat_Poaching,1.0,perburuan liar,ex:Threat_Poaching
+DOC_02,hutan Sumatra,LOC,NEEDS_REVIEW,,0.5194,banten,ex:Province_Banten
+DOC_02,TN Gunung Leuser,PROTECTED_AREA,RESOLVED,ex:TN_Gunung_Leuser,1.0,tn gunung leuser,ex:TN_Gunung_Leuser
+DOC_02,mawas sumatera,TAXON,RESOLVED,ex:Pongo_abelii,1.0,mawas sumatera,ex:Pongo_abelii
+DOC_02,deforestasi,THREAT,RESOLVED,ex:Threat_HabitatLoss,1.0,deforestasi,ex:Threat_HabitatLoss
+DOC_02,perdagangan satwa ilegal,THREAT,RESOLVED,ex:Threat_IllegalTrade,1.0,perdagangan satwa ilegal,ex:Threat_IllegalTrade
+DOC_02,Apendiks I CITES,CONSERVATION_STATUS,RESOLVED,ex:CITES_Appendix_I,0.903,apendiks i,ex:CITES_Appendix_I
+DOC_03,Curik bali,TAXON,RESOLVED,ex:Leucopsar_rothschildi,1.0,curik bali,ex:Leucopsar_rothschildi
+DOC_03,Taman Nasional Bali Barat,PROTECTED_AREA,RESOLVED,ex:TN_Bali_Barat,1.0,Taman Nasional Bali Barat,ex:TN_Bali_Barat
+DOC_03,Apendiks I CITES,CONSERVATION_STATUS,RESOLVED,ex:CITES_Appendix_I,0.903,apendiks i,ex:CITES_Appendix_I
+DOC_03,Leucopsar rothschildi,TAXON,RESOLVED,ex:Leucopsar_rothschildi,1.0,Leucopsar rothschildi,ex:Leucopsar_rothschildi
+DOC_03,cagebird trade,THREAT,RESOLVED,ex:Threat_IllegalTrade,1.0,cagebird trade,ex:Threat_IllegalTrade
+DOC_03,populasi kecil,THREAT,RESOLVED,ex:Threat_SmallPop,1.0,populasi kecil,ex:Threat_SmallPop
+DOC_03,Critically Endangered,CONSERVATION_STATUS,RESOLVED,ex:IUCN_CR,1.0,critically endangered,ex:IUCN_CR
+DOC_04,Biawak komodo,TAXON,RESOLVED,ex:Varanus_komodoensis,1.0,biawak komodo,ex:Varanus_komodoensis
+DOC_04,Taman Nasional Komodo,PROTECTED_AREA,RESOLVED,ex:TN_Komodo,1.0,Taman Nasional Komodo,ex:TN_Komodo
+DOC_04,Endangered,CONSERVATION_STATUS,RESOLVED,ex:IUCN_EN,1.0,endangered,ex:IUCN_EN
+DOC_04,Kenaikan muka laut,THREAT,RESOLVED,ex:Threat_Climate,1.0,kenaikan muka laut,ex:Threat_Climate
+DOC_04,perubahan iklim,THREAT,RESOLVED,ex:Threat_Climate,1.0,perubahan iklim,ex:Threat_Climate
+DOC_04,pembangunan infrastruktur,THREAT,RESOLVED,ex:Threat_Infrastructure,1.0,pembangunan infrastruktur,ex:Threat_Infrastructure
+DOC_04,Varanus komodoensis,TAXON,RESOLVED,ex:Varanus_komodoensis,1.0,Varanus komodoensis,ex:Varanus_komodoensis
+DOC_05,Hiu tutul,TAXON,RESOLVED,ex:Rhincodon_typus,1.0,hiu tutul,ex:Rhincodon_typus
+DOC_05,KKP Kaimana,PROTECTED_AREA,RESOLVED,ex:KKP_Kaimana,1.0,kkp kaimana,ex:KKP_Kaimana
+DOC_05,Kepulauan Raja Ampat,PROTECTED_AREA,RESOLVED,ex:KKP_Raja_Ampat,1.0,kepulauan raja ampat,ex:KKP_Raja_Ampat
+DOC_05,Rhincodon typus,TAXON,RESOLVED,ex:Rhincodon_typus,1.0,Rhincodon typus,ex:Rhincodon_typus
+DOC_05,interaksi perikanan,THREAT,RESOLVED,ex:Threat_Overfishing,1.0,interaksi perikanan,ex:Threat_Overfishing
+DOC_05,sampah plastik,THREAT,RESOLVED,ex:Threat_MarinePollution,1.0,sampah plastik,ex:Threat_MarinePollution
+DOC_05,Kepmen KP No. 18/KEPMEN-KP/2013,LEGAL_INSTRUMENT,RESOLVED,ex:Kepmen_KP_18_2013,0.9167,kepmen kp 18/2013,ex:Kepmen_KP_18_2013
+DOC_06,Penyu sisik,TAXON,RESOLVED,ex:Eretmochelys_imbricata,1.0,Penyu Sisik,ex:Eretmochelys_imbricata
+DOC_06,KKP Raja Ampat,PROTECTED_AREA,RESOLVED,ex:KKP_Raja_Ampat,1.0,kkp raja ampat,ex:KKP_Raja_Ampat
+DOC_06,Critically Endangered,CONSERVATION_STATUS,RESOLVED,ex:IUCN_CR,1.0,critically endangered,ex:IUCN_CR
+DOC_06,pencemaran laut,THREAT,RESOLVED,ex:Threat_MarinePollution,1.0,pencemaran laut,ex:Threat_MarinePollution
+DOC_06,perburuan liar,THREAT,RESOLVED,ex:Threat_Poaching,1.0,perburuan liar,ex:Threat_Poaching
+DOC_06,penyu hijau,TAXON,RESOLVED,ex:Chelonia_mydas,1.0,Penyu Hijau,ex:Chelonia_mydas
+DOC_06,Least Concern,CONSERVATION_STATUS,RESOLVED,ex:IUCN_LC,1.0,least concern,ex:IUCN_LC
+DOC_06,PP No. 7 Tahun 1999,LEGAL_INSTRUMENT,RESOLVED,ex:PP_7_1999,1.0,pp no. 7 tahun 1999,ex:PP_7_1999
+DOC_07,Orangutan borneo,TAXON,RESOLVED,ex:Pongo_pygmaeus,1.0,orangutan borneo,ex:Pongo_pygmaeus
+DOC_07,fragmentasi habitat,THREAT,RESOLVED,ex:Threat_HabitatLoss,1.0,fragmentasi habitat,ex:Threat_HabitatLoss
+DOC_07,perburuan,THREAT,RESOLVED,ex:Threat_Poaching,1.0,perburuan,ex:Threat_Poaching
+DOC_07,Pulau Kalimantan,GPE,NEEDS_REVIEW,,0.7424,provinsi banten,ex:Province_Banten
+DOC_07,Sumatra Utara,GPE,NEEDS_REVIEW,,0.8481,nusa tenggara timur,ex:Province_Nusa_Tenggara_Timur
+DOC_07,Pongo tapanuliensis,TAXON,RESOLVED,ex:Pongo_tapanuliensis,1.0,Pongo tapanuliensis,ex:Pongo_tapanuliensis
+DOC_07,Critically Endangered,CONSERVATION_STATUS,RESOLVED,ex:IUCN_CR,1.0,critically endangered,ex:IUCN_CR
+DOC_07,pembangunan infrastruktur,THREAT,RESOLVED,ex:Threat_Infrastructure,1.0,pembangunan infrastruktur,ex:Threat_Infrastructure
+DOC_07,perkawinan sedarah,THREAT,RESOLVED,ex:Threat_SmallPop,1.0,perkawinan sedarah,ex:Threat_SmallPop
+DOC_08,Gajah sumatera,TAXON,RESOLVED,ex:Elephas_maximus_sumatranus,1.0,Gajah Sumatera,ex:Elephas_maximus_sumatranus
+DOC_08,TN Bukit Barisan Selatan,PROTECTED_AREA,RESOLVED,ex:TN_Bukit_Barisan_Selatan,0.998,bukit barisan selatan,ex:TN_Bukit_Barisan_Selatan
+DOC_08,alih fungsi hutan,THREAT,RESOLVED,ex:Threat_HabitatLoss,1.0,alih fungsi hutan,ex:Threat_HabitatLoss
+DOC_08,Elephas maximus sumatranus,TAXON,RESOLVED,ex:Elephas_maximus_sumatranus,1.0,Elephas maximus sumatranus,ex:Elephas_maximus_sumatranus
+DOC_08,Apendiks I CITES,CONSERVATION_STATUS,RESOLVED,ex:CITES_Appendix_I,0.903,apendiks i,ex:CITES_Appendix_I
+DOC_08,Permen LHK P.20/2018,LEGAL_INSTRUMENT,RESOLVED,ex:Permen_LHK_P20_2018,1.0,permen lhk p.20/2018,ex:Permen_LHK_P20_2018
+DOC_09,Badak bercula dua,TAXON,RESOLVED,ex:Dicerorhinus_sumatrensis,1.0,badak bercula dua,ex:Dicerorhinus_sumatrensis
+DOC_09,Sumatra,GPE,NEEDS_REVIEW,,0.7414,banten,ex:Province_Banten
+DOC_09,Taman Nasional Gunung Leuser,PROTECTED_AREA,RESOLVED,ex:TN_Gunung_Leuser,1.0,Taman Nasional Gunung Leuser,ex:TN_Gunung_Leuser
+DOC_09,Dicerorhinus sumatrensis,TAXON,RESOLVED,ex:Dicerorhinus_sumatrensis,1.0,Dicerorhinus sumatrensis,ex:Dicerorhinus_sumatrensis
+DOC_09,small population,THREAT,RESOLVED,ex:Threat_SmallPop,1.0,small population,ex:Threat_SmallPop
+DOC_10,Macan tutul jawa,TAXON,RESOLVED,ex:Panthera_pardus_melas,1.0,Macan Tutul Jawa,ex:Panthera_pardus_melas
+DOC_10,macan kumbang,TAXON,RESOLVED,ex:Panthera_pardus_melas,1.0,macan kumbang,ex:Panthera_pardus_melas
+DOC_10,TN Ujung Kulon,PROTECTED_AREA,RESOLVED,ex:TN_Ujung_Kulon,1.0,tn ujung kulon,ex:TN_Ujung_Kulon
+DOC_10,Critically Endangered,CONSERVATION_STATUS,RESOLVED,ex:IUCN_CR,1.0,critically endangered,ex:IUCN_CR
+DOC_10,sapi banteng,TAXON,RESOLVED,ex:Bos_javanicus,1.0,sapi banteng,ex:Bos_javanicus
+DOC_10,Endangered,CONSERVATION_STATUS,RESOLVED,ex:IUCN_EN,1.0,endangered,ex:IUCN_EN
+DOC_10,perburuan,THREAT,RESOLVED,ex:Threat_Poaching,1.0,perburuan,ex:Threat_Poaching
+DOC_10,penyakit,THREAT,RESOLVED,ex:Threat_Disease,1.0,penyakit,ex:Threat_Disease
+DOC_10,UU No. 32 Tahun 2024,LEGAL_INSTRUMENT,RESOLVED,ex:UU_32_2024,1.0,uu no. 32 tahun 2024,ex:UU_32_2024
+DOC_11,Sumatran tiger,TAXON,RESOLVED,ex:Panthera_tigris_sumatrae,1.0,sumatran tiger,ex:Panthera_tigris_sumatrae
+DOC_11,Javan rhino,TAXON,RESOLVED,ex:Rhinoceros_sondaicus,1.0,javan rhino,ex:Rhinoceros_sondaicus
+DOC_11,illegal wildlife trade,THREAT,RESOLVED,ex:Threat_IllegalTrade,1.0,illegal wildlife trade,ex:Threat_IllegalTrade
+DOC_11,CITES Appendix I,CONSERVATION_STATUS,RESOLVED,ex:CITES_Appendix_I,1.0,cites appendix i,ex:CITES_Appendix_I
+DOC_11,UU No. 5 Tahun 1990,LEGAL_INSTRUMENT,RESOLVED,ex:UU_5_1990,1.0,uu no. 5 tahun 1990,ex:UU_5_1990
+DOC_12,Papua,GPE,RESOLVED,ex:Province_Papua_Barat,0.9055,papua barat,ex:Province_Papua_Barat
+DOC_12,Cenderawasih Kuning,TAXON,NEEDS_REVIEW,,0.8011,Orangutan Kalimantan,ex:Pongo_pygmaeus
+DOC_12,Taman Nasional Lorentz,PROTECTED_AREA,NEEDS_REVIEW,,0.7671,Kawasan Konservasi Perairan Kaimana,ex:KKP_Kaimana
+DOC_12,penyu sisik,TAXON,RESOLVED,ex:Eretmochelys_imbricata,1.0,Penyu Sisik,ex:Eretmochelys_imbricata
+DOC_12,KKP Raja Ampat,PROTECTED_AREA,RESOLVED,ex:KKP_Raja_Ampat,1.0,kkp raja ampat,ex:KKP_Raja_Ampat

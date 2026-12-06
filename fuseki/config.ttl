@@ -1,0 +1,93 @@
+# =============================================================================
+# Apache Jena Fuseki Configuration — Tahap 3 (Capstone IN264 Web Semantik)
+# Topik 16: GraphRAG Pengetahuan Konservasi & Taksonomi Satwa Terancam Punah
+#
+# Fitur:
+#   1. Basis data graf persisten TDB2 (fuseki/databases/konservasi)
+#   2. Federated Query SPARQL (SERVICE) diaktifkan via arq:serviceAllowed
+#      dan arq:httpServiceAllowed (kompatibel Fuseki 4.x & 5.x)
+#   3. Timeout kueri 60 detik (hasil pertama) / 120 detik (total) agar kueri
+#      lintas-server ke Wikidata & DBpedia tidak cepat putus
+#   4. Endpoint lengkap: /sparql, /query, /update, /data, /get, /upload
+#
+# Cara jalankan dari root proyek:
+#   .\fuseki\start_fuseki.ps1 -FusekiHome "D:\tools\apache-jena-fuseki"
+# =============================================================================
+
+@prefix :       <#> .
+@prefix fuseki: <http://jena.apache.org/fuseki#> .
+@prefix rdf:    <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs:   <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix tdb2:   <http://jena.apache.org/2016/tdb#> .
+@prefix ja:     <http://jena.hpl.hp.com/2005/11/Assembler#> .
+@prefix arq:    <http://jena.apache.org/ARQ#> .
+
+[] rdf:type fuseki:Server ;
+   # Aktifkan Federated Query (SERVICE <...>) tingkat server
+   # - arq:serviceAllowed     : nama simbol sesuai modul/Jena klasik
+   # - arq:httpServiceAllowed : nama simbol standar Jena ARQ 4.3+ / 5.x
+   ja:context [
+       ja:cxtName  "arq:serviceAllowed" ;
+       ja:cxtValue true
+   ] ;
+   ja:context [
+       ja:cxtName  "arq:httpServiceAllowed" ;
+       ja:cxtValue true
+   ] ;
+   # Batas waktu kueri (ms): 60 detik hasil pertama, 120 detik total
+   ja:context [
+       ja:cxtName  "arq:queryTimeout" ;
+       ja:cxtValue "60000,120000"
+   ] ;
+   fuseki:services (
+       <#service_konservasi>
+   ) .
+
+<#service_konservasi> rdf:type fuseki:Service ;
+   rdfs:label "Konservasi & Taksonomi Satwa Terancam Punah (TDB2 Persisten)" ;
+   fuseki:name "konservasi" ;
+
+   # SPARQL Query endpoints: http://localhost:3030/konservasi/sparql & /query
+   fuseki:endpoint [
+       fuseki:operation fuseki:query ;
+       fuseki:name "sparql"
+   ] ;
+   fuseki:endpoint [
+       fuseki:operation fuseki:query ;
+       fuseki:name "query"
+   ] ;
+   # SPARQL Update endpoint: http://localhost:3030/konservasi/update
+   fuseki:endpoint [
+       fuseki:operation fuseki:update ;
+       fuseki:name "update"
+   ] ;
+   # Graph Store Protocol (Read-Write): http://localhost:3030/konservasi/data
+   fuseki:endpoint [
+       fuseki:operation fuseki:gsp-rw ;
+       fuseki:name "data"
+   ] ;
+   # Graph Store Protocol (Read-Only): http://localhost:3030/konservasi/get
+   fuseki:endpoint [
+       fuseki:operation fuseki:gsp-r ;
+       fuseki:name "get"
+   ] ;
+   # HTML File Upload endpoint (untuk tab Add Data di Fuseki Web UI)
+   fuseki:endpoint [
+       fuseki:operation fuseki:upload ;
+       fuseki:name "upload"
+   ] ;
+
+   fuseki:dataset <#dataset_tdb2> .
+
+<#dataset_tdb2> rdf:type tdb2:DatasetTDB2 ;
+   # Lokasi penyimpanan persisten di disk (relatif terhadap root proyek)
+   tdb2:location "fuseki/databases/konservasi" ;
+   # Pastikan Federated Query juga aktif pada level dataset
+   ja:context [
+       ja:cxtName  "arq:serviceAllowed" ;
+       ja:cxtValue true
+   ] ;
+   ja:context [
+       ja:cxtName  "arq:httpServiceAllowed" ;
+       ja:cxtValue true
+   ] .

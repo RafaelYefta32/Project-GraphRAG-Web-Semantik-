@@ -1,0 +1,275 @@
+# =============================================================================
+# Stage 3 Linked Open Data (LOD) Entity Linking
+# Predikat: owl:sameAs (identitas 1-ke-1) & rdfs:seeAlso (referensi spasial)
+# Target  : Wikidata (wd:Q-ID) & DBpedia (dbr:Resource)
+# Sumber  : data/structured/lod_links.csv (dihasilkan oleh src/lod/link_entities.py)
+# =============================================================================
+
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix ex: <http://example.org/konservasi#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+ex:Artiodactyla owl:sameAs dbr:Artiodactyla,
+        wd:Q25329 .
+
+ex:Aves owl:sameAs dbr:Bird,
+        wd:Q5113 .
+
+ex:Bos owl:sameAs dbr:Bos,
+        wd:Q237993 .
+
+ex:Bos_javanicus owl:sameAs dbr:Banteng,
+        wd:Q183035 .
+
+ex:Bovidae owl:sameAs dbr:Bovidae,
+        wd:Q25497 .
+
+ex:CITES owl:sameAs dbr:CITES,
+        wd:Q191836 .
+
+ex:CITES_Appendix_I owl:sameAs dbr:List_of_species_protected_by_CITES_Appendix_I,
+        wd:Q2851528 .
+
+ex:CITES_Appendix_II owl:sameAs dbr:List_of_species_protected_by_CITES_Appendix_II,
+        wd:Q2851527 .
+
+ex:CITES_Appendix_III owl:sameAs dbr:List_of_species_protected_by_CITES_Appendix_III,
+        wd:Q2851523 .
+
+ex:Carnivora owl:sameAs dbr:Carnivora,
+        wd:Q25306 .
+
+ex:Chelonia owl:sameAs wd:Q14566112 .
+
+ex:Chelonia_mydas owl:sameAs dbr:Green_sea_turtle,
+        wd:Q199458 .
+
+ex:Cheloniidae owl:sameAs dbr:Cheloniidae,
+        wd:Q30143 .
+
+ex:Chondrichthyes owl:sameAs dbr:Chondrichthyes,
+        wd:Q25371 .
+
+ex:Dicerorhinus owl:sameAs dbr:Dicerorhinus,
+        wd:Q534913 .
+
+ex:Dicerorhinus_sumatrensis owl:sameAs dbr:Sumatran_rhinoceros,
+        wd:Q29220 .
+
+ex:Elephantidae owl:sameAs dbr:Elephantidae,
+        wd:Q2372824 .
+
+ex:Elephas owl:sameAs dbr:Elephas,
+        wd:Q310746 .
+
+ex:Elephas_maximus owl:sameAs dbr:Asian_elephant,
+        wd:Q133006 .
+
+ex:Elephas_maximus_sumatranus owl:sameAs dbr:Sumatran_elephant,
+        wd:Q1926485 .
+
+ex:Eretmochelys owl:sameAs wd:Q14566111 .
+
+ex:Eretmochelys_imbricata owl:sameAs dbr:Hawksbill_sea_turtle,
+        wd:Q203538 .
+
+ex:Felidae owl:sameAs dbr:Felidae,
+        wd:Q25265 .
+
+ex:Hominidae owl:sameAs dbr:Hominidae,
+        wd:Q635162 .
+
+ex:IUCN_CR owl:sameAs dbr:Critically_Endangered,
+        wd:Q219127 .
+
+ex:IUCN_EN owl:sameAs dbr:Endangered_species_\(IUCN_status\),
+        wd:Q96377276 .
+
+ex:IUCN_LC owl:sameAs dbr:Least-concern_species,
+        wd:Q211005 .
+
+ex:IUCN_NT owl:sameAs dbr:Near-threatened_species,
+        wd:Q719675 .
+
+ex:IUCN_VU owl:sameAs dbr:Vulnerable_species,
+        wd:Q278113 .
+
+ex:KKP_Kaimana rdfs:seeAlso dbr:Kaimana_Regency,
+        wd:Q26739 .
+
+ex:KKP_Raja_Ampat rdfs:seeAlso dbr:Raja_Ampat_Islands,
+        wd:Q15088317 .
+
+ex:Leucopsar owl:sameAs wd:Q10785968 .
+
+ex:Leucopsar_rothschildi owl:sameAs dbr:Bali_myna,
+        wd:Q756868 .
+
+ex:Mammalia owl:sameAs dbr:Mammal,
+        wd:Q7377 .
+
+ex:Orectolobiformes owl:sameAs dbr:Carpet_shark,
+        wd:Q260031 .
+
+ex:Org_IUCN owl:sameAs dbr:International_Union_for_Conservation_of_Nature,
+        wd:Q48268 .
+
+ex:PP_7_1999 owl:sameAs wd:Q129569233 .
+
+ex:Panthera owl:sameAs dbr:Panthera,
+        wd:Q127960 .
+
+ex:Panthera_pardus owl:sameAs dbr:Leopard,
+        wd:Q34706 .
+
+ex:Panthera_pardus_melas owl:sameAs dbr:Javan_leopard,
+        wd:Q841950 .
+
+ex:Panthera_tigris owl:sameAs dbr:Tiger,
+        wd:Q19939 .
+
+ex:Panthera_tigris_sumatrae owl:sameAs dbr:Sumatran_tiger,
+        wd:Q191129 .
+
+ex:Passeriformes owl:sameAs dbr:Passerine,
+        wd:Q25341 .
+
+ex:Perissodactyla owl:sameAs dbr:Perissodactyla,
+        wd:Q25374 .
+
+ex:Pongo owl:sameAs dbr:Orangutan,
+        wd:Q41050 .
+
+ex:Pongo_abelii owl:sameAs dbr:Sumatran_orangutan,
+        wd:Q543424 .
+
+ex:Pongo_pygmaeus owl:sameAs dbr:Bornean_orangutan,
+        wd:Q599672 .
+
+ex:Pongo_tapanuliensis owl:sameAs dbr:Tapanuli_orangutan,
+        wd:Q42564025 .
+
+ex:Primates owl:sameAs dbr:Primate,
+        wd:Q7380 .
+
+ex:Proboscidea owl:sameAs dbr:Proboscidea,
+        wd:Q26308 .
+
+ex:Province_Aceh owl:sameAs dbr:Aceh,
+        wd:Q1823 .
+
+ex:Province_Bali owl:sameAs dbr:Bali,
+        wd:Q3125978 .
+
+ex:Province_Banten owl:sameAs dbr:Banten,
+        wd:Q3540 .
+
+ex:Province_Lampung owl:sameAs dbr:Lampung,
+        wd:Q2110 .
+
+ex:Province_Nusa_Tenggara_Timur owl:sameAs dbr:East_Nusa_Tenggara,
+        wd:Q5061 .
+
+ex:Province_Papua_Barat owl:sameAs dbr:West_Papua_\(province\),
+        wd:Q5096 .
+
+ex:Province_Papua_Barat_Daya owl:sameAs dbr:Southwest_Papua,
+        wd:Q115253263 .
+
+ex:Realm_Marine owl:sameAs dbr:Marine_ecosystem,
+        wd:Q3304561 .
+
+ex:Realm_Terrestrial owl:sameAs dbr:Terrestrial_ecosystem,
+        wd:Q3718755 .
+
+ex:Reptilia owl:sameAs dbr:Reptile,
+        wd:Q10811 .
+
+ex:Rhincodon owl:sameAs wd:Q17284129 .
+
+ex:Rhincodon_typus owl:sameAs dbr:Whale_shark,
+        wd:Q80378 .
+
+ex:Rhincodontidae owl:sameAs wd:Q2803916 .
+
+ex:Rhinoceros owl:sameAs dbr:Rhinoceros_\(genus\),
+        wd:Q134657 .
+
+ex:Rhinoceros_sondaicus owl:sameAs dbr:Javan_rhinoceros,
+        wd:Q170311 .
+
+ex:Rhinocerotidae owl:sameAs dbr:Rhinoceros,
+        wd:Q34718 .
+
+ex:SDG14 owl:sameAs dbr:Sustainable_Development_Goal_14,
+        wd:Q53581239 .
+
+ex:SDG15 owl:sameAs dbr:Sustainable_Development_Goal_15,
+        wd:Q53581245 .
+
+ex:Squamata owl:sameAs dbr:Squamata,
+        wd:Q122422 .
+
+ex:Sturnidae owl:sameAs dbr:Starling,
+        wd:Q185237 .
+
+ex:TN_Bali_Barat owl:sameAs dbr:West_Bali_National_Park,
+        wd:Q1381311 .
+
+ex:TN_Bukit_Barisan_Selatan owl:sameAs dbr:Bukit_Barisan_Selatan_National_Park,
+        wd:Q1309771 .
+
+ex:TN_Gunung_Leuser owl:sameAs dbr:Gunung_Leuser_National_Park,
+        wd:Q1335616 .
+
+ex:TN_Komodo owl:sameAs dbr:Komodo_National_Park,
+        wd:Q4520 .
+
+ex:TN_Ujung_Kulon owl:sameAs dbr:Ujung_Kulon_National_Park,
+        wd:Q4522 .
+
+ex:Testudines owl:sameAs dbr:Turtle,
+        wd:Q223044 .
+
+ex:Threat_Climate owl:sameAs dbr:Climate_change,
+        wd:Q125928 .
+
+ex:Threat_Disease owl:sameAs dbr:Wildlife_disease,
+        wd:Q2570736 .
+
+ex:Threat_HabitatLoss owl:sameAs dbr:Habitat_destruction,
+        wd:Q552431 .
+
+ex:Threat_IllegalTrade owl:sameAs dbr:Wildlife_smuggling,
+        wd:Q8001464 .
+
+ex:Threat_Infrastructure owl:sameAs dbr:Infrastructure,
+        wd:Q121359 .
+
+ex:Threat_MarinePollution owl:sameAs dbr:Marine_pollution,
+        wd:Q1058325 .
+
+ex:Threat_Overfishing owl:sameAs dbr:Overfishing,
+        wd:Q331828 .
+
+ex:Threat_Poaching owl:sameAs dbr:Poaching,
+        wd:Q34577 .
+
+ex:Threat_SmallPop owl:sameAs dbr:Small_population_size,
+        wd:Q7543566 .
+
+ex:UU_32_2024 owl:sameAs wd:Q130294033 .
+
+ex:UU_5_1990 owl:sameAs wd:Q33113030 .
+
+ex:Varanidae owl:sameAs dbr:Varanidae,
+        wd:Q3082684 .
+
+ex:Varanus owl:sameAs dbr:Monitor_lizard,
+        wd:Q81228 .
+
+ex:Varanus_komodoensis owl:sameAs dbr:Komodo_dragon,
+        wd:Q4504 .
+

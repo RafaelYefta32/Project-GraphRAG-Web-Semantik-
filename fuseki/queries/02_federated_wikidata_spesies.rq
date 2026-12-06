@@ -1,0 +1,38 @@
+# =============================================================================
+# 02. Federated Query (Fuseki Lokal + Wikidata):
+#     Perbandingan Status IUCN Lokal vs Wikidata (P141), Gambar (P18),
+#     & CITES Species+ ID (P2040)
+# Catatan: VALUES diletakkan DI DALAM blok SERVICE agar Fuseki 2.x/4.x/5.x
+#          mengirim 1 HTTP request terikat (hanya 5 Q-ID), bukan scan seluruh
+#          Wikidata (mencegah HTTP 504 Gateway Timeout & HTTP 429 rate-limit).
+# =============================================================================
+PREFIX ex:   <http://example.org/konservasi#>
+PREFIX owl:  <http://www.w3.org/2002/07/owl#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX wd:   <http://www.wikidata.org/entity/>
+PREFIX wdt:  <http://www.wikidata.org/prop/direct/>
+
+SELECT DISTINCT ?namaLokal ?iucnLokal ?wdEntity ?iucnWikidata ?citesId ?gambar
+WHERE {
+  SERVICE <https://query.wikidata.org/sparql> {
+    VALUES ?wdEntity {
+      wd:Q191129   # Harimau Sumatera (Panthera tigris sumatrae)
+      wd:Q170311   # Badak Jawa (Rhinoceros sondaicus)
+      wd:Q4504     # Komodo (Varanus komodoensis)
+      wd:Q80378    # Hiu Paus (Rhincodon typus)
+      wd:Q183035   # Banteng (Bos javanicus)
+    }
+    OPTIONAL { ?wdEntity wdt:P18 ?gambar . }
+    OPTIONAL { ?wdEntity wdt:P2040 ?citesId . }
+    OPTIONAL {
+      ?wdEntity wdt:P141 ?iucnWdNode .
+      ?iucnWdNode rdfs:label ?iucnWikidata .
+      FILTER(LANG(?iucnWikidata) = "en")
+    }
+  }
+
+  ?sp owl:sameAs ?wdEntity ;
+      ex:commonNameId ?namaLokal ;
+      ex:hasCurrentIUCNStatus/ex:iucnCode ?iucnLokal .
+}
+ORDER BY ?namaLokal
