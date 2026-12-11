@@ -1,0 +1,117 @@
+
+# Aturan Penalaran Logika (RDFS / OWL / SWRL-equivalent) — Tahap 4
+# Topik 16: GraphRAG Pengetahuan Konservasi & Taksonomi Satwa Terancam Punah
+# Mesin: Apache Jena GenericRuleReason
+
+@prefix rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl:  <http://www.w3.org/2002/07/owl#> .
+@prefix ex:   <http://example.org/konservasi#> .
+
+# R1: Pewarisan Sub-Kelas (rdfs9) & Sub-Properti (rdfs7)
+[R1_subClassOf:
+    (?x rdf:type ?c),
+    (?c rdfs:subClassOf ?d)
+    ->
+    (?x rdf:type ?d)
+]
+
+[R1_subPropertyOf:
+    (?x ?p ?y),
+    (?p rdfs:subPropertyOf ?q)
+    ->
+    (?x ?q ?y)
+]
+
+# R2: Relasi Transitif (owl:TransitiveProperty)
+#     Berlaku pada ex:hasParentTaxon, ex:amendedBy, dan ex:locatedIn
+[R2_transitive:
+    (?p rdf:type owl:TransitiveProperty),
+    (?a ?p ?b),
+    (?b ?p ?c)
+    ->
+    (?a ?p ?c)
+]
+
+# R3: Relasi Kebalikan (owl:inverseOf)
+#     Menurunkan ex:threatens, ex:hostsTaxon, ex:protectsTaxon, ex:hasChildTaxon
+[R3_inverse_fwd:
+    (?p owl:inverseOf ?q),
+    (?x ?p ?y)
+    ->
+    (?y ?q ?x)
+]
+
+[R3_inverse_rev:
+    (?p owl:inverseOf ?q),
+    (?x ?q ?y)
+    ->
+    (?y ?p ?x)
+]
+
+# R4: Klasifikasi Takson Terancam Punah (CR, EN, atau VU -> ex:ThreatenedTaxon)
+[R4_threatenedTaxon:
+    (?t rdf:type ex:Taxon),
+    (?t ex:hasCurrentIUCNStatus ?c),
+    (?c rdf:type ex:ThreatenedCategory)
+    ->
+    (?t rdf:type ex:ThreatenedTaxon)
+]
+
+# R5: Ancaman pada Takson Kritis (IUCN CR -> ex:criticallyThreatenedBy)
+[R5_criticallyThreatenedBy:
+    (?t rdf:type ex:Taxon),
+    (?t ex:hasCurrentIUCNStatus ex:IUCN_CR),
+    (?t ex:threatenedBy ?a)
+    ->
+    (?t ex:criticallyThreatenedBy ?a)
+]
+
+# R6: Kawasan Konservasi Prioritas (habitat >= 1 takson CR)
+[R6_priorityProtectedArea:
+    (?k rdf:type ex:ProtectedArea),
+    (?t ex:occursIn ?k),
+    (?t ex:hasCurrentIUCNStatus ex:IUCN_CR)
+    ->
+    (?k rdf:type ex:PriorityProtectedArea)
+]
+
+# R7: Takson Prioritas Konservasi Mendesak
+#     (ThreatenedTaxon + IUCN CR + DirectExploitationThreat + SmallPopulationEffect)
+[R7_urgentConservationPriority:
+    (?t rdf:type ex:ThreatenedTaxon),
+    (?t ex:hasCurrentIUCNStatus ex:IUCN_CR),
+    (?t ex:threatenedBy ?a1),
+    (?a1 rdf:type ex:DirectExploitationThreat),
+    (?t ex:threatenedBy ?a2),
+    (?a2 rdf:type ex:SmallPopulationEffect)
+    ->
+    (?t rdf:type ex:UrgentConservationPriorityTaxon)
+]
+
+# R8: Takson Rentan Perdagangan Ilegal (Apendiks I CITES + IllegalWildlifeTrade)
+[R8_tradeSensitiveTaxon:
+    (?t rdf:type ex:Taxon),
+    (?t ex:listedInCITES ex:CITES_Appendix_I),
+    (?t ex:threatenedBy ?a),
+    (?a rdf:type ex:IllegalWildlifeTrade)
+    ->
+    (?t rdf:type ex:TradeSensitiveTaxon)
+]
+
+# R9: Deteksi Konflik Estimasi Populasi (built-in lessThan + sifat simetris)
+#     Dua estimasi takson & tahun sama dengan rentang tidak beririsan (max1 < min2)
+[R9_populationConflict:
+    (?e1 rdf:type ex:PopulationEstimate),
+    (?e2 rdf:type ex:PopulationEstimate),
+    (?e1 ex:estimatesTaxon ?t),
+    (?e2 ex:estimatesTaxon ?t),
+    (?e1 ex:estimateYear ?y),
+    (?e2 ex:estimateYear ?y),
+    (?e1 ex:populationMax ?max1),
+    (?e2 ex:populationMin ?min2),
+    lessThan(?max1, ?min2)
+    ->
+    (?e1 ex:potentialConflictWith ?e2),
+    (?e2 ex:potentialConflictWith ?e1)
+]
